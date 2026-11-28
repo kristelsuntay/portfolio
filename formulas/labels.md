@@ -8,7 +8,7 @@ Sizes are from Canva (pixels ÷ 96 = inches).
 |---|---|---|---|
 | Candle 150g | Signature Candle Labels | 2.5 × 2.75 in | To confirm |
 | Candle 95g | Small Candle Label | 1.97 × 1.58 in (5 × 4 cm) | To confirm |
-| Room spray 100ml | Room Spray Label (Dec 2024) | 1.75 × 2.5 in | **Bottle changed, new size pending** |
+| Room spray 100ml | 100ml Room Spray (1.77165 width) | 1.78 × 3.16 in (45 × 80 mm) | Confirmed 28 Nov 2026. 8 per sheet (rotated, 2 across × 4 down) |
 | Handwash 300ml | Signature Candle Labels, pages 25–28 | 2.25 × 3.75 in | Confirmed |
 
 ## Cricut
