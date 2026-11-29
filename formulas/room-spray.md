@@ -1,8 +1,76 @@
-# Room & Linen Spray: Base + Oil
+# Room & Linen Spray: Formula
 
-The Ritual Edit · 100ml room & linen spray · updated 26 November 2026
+The Ritual Edit · 100ml room & linen spray · updated 29 November 2026
 
-## How it works
+## Final formula (use this one)
+
+High-ethanol spray. Tested clear by Kristel. Make it from fresh ingredients only.
+
+| Ingredient | Per 100 g |
+|---|---|
+| Ethanol 95% (cosmetic grade) | 70 g |
+| Distilled water | 25 g |
+| Fragrance oil | 4 g |
+| DPG | 1 g |
+| **Total** | **100 g** |
+
+Mix: oil + DPG into the ethanol first, stir. Then add the water slowly while stirring. No polysorbate needed.
+
+## Per bottle (95 g fill)
+
+| Ingredient | Per bottle |
+|---|---|
+| Ethanol 95% | 66.5 g |
+| Distilled water | 23.75 g |
+| Fragrance oil | 3.8 g |
+| DPG | 0.95 g |
+| **Total** | **95 g** |
+
+## Pitcher batch (max 800 g)
+
+| Bottles | Ethanol 95% | Water | Oil | DPG | Total |
+|---|---|---|---|---|---|
+| 4 | 266 g | 95 g | 15.2 g | 3.8 g | 380 g |
+| 8 | 532 g | 190 g | 30.4 g | 7.6 g | 760 g |
+
+## Test every new scent first
+
+1. Make 100 g with the formula above.
+2. Check after 1 hour and the next day. It must stay clear.
+3. Only then make the full batch.
+
+## Cost per bottle
+
+| Item | Per bottle |
+|---|---|
+| Ethanol 95% (about ₱0.26/g) | ₱17 |
+| Fragrance oil (₱5/g) | ₱19 |
+| DPG | ₱0.30 |
+| Water | ₱0.25 |
+| **Liquid** | **≈ ₱37** |
+| Spray bottle | ₱20–22.50 |
+| Label | ₱2 |
+| **Total** | **≈ ₱60** |
+
+Oil and DPG are kept low so it does not leave oily marks on fabric. Spray white cotton from 30 cm, let it dry, and check before selling.
+
+## Safety
+
+- **Flammable.** Label "Flammable. Keep away from flames and heat." Do not spray near lit candles.
+- **IFRA.** Check each fragrance oil's IFRA certificate. Room sprays are Category 10B; sprays used on fabric may fall under a stricter category (often 11A/11B). Use the lower limit for "room & linen".
+- Do not spray on skin or near the face.
+
+## Test before selling
+
+1. Check clarity after 48 hours at room temperature and after one night in the fridge.
+2. Spray white cotton, let it dry, and check for marks or stickiness.
+3. Watch the bottle for 4 weeks. Cloudiness, a change in smell or floating bits mean something is wrong.
+
+## History (do not use)
+
+The polysorbate 20 base below went cloudy with fragrance oil. Kept only as a record.
+
+### How it works
 
 You make one **unscented base** (with polysorbate 20 already in it), then add fragrance oil per scent.
 
@@ -14,7 +82,7 @@ With about 30% alcohol in the finished spray, it needs no added preservative.
 
 **Pitcher limit: 800 g per batch.**
 
-## 1. Room spray base (one 800 g batch)
+### 1. Room spray base (one 800 g batch)
 
 | Ingredient | % of base | Per 800 g batch |
 |---|---|---|
@@ -28,7 +96,7 @@ Mix: polysorbate 20 + DPG + ethanol first, stir until clear. Add the water slowl
 
 One 800 g batch of base = about **8.8 bottles**.
 
-## 2. Add the scent
+### 2. Add the scent
 
 | Per | Base | Fragrance oil | Total |
 |---|---|---|---|
@@ -42,11 +110,11 @@ Add the oil slowly into the base while stirring. Stir 2 minutes. If it is still 
 
 Rest 24 hours before bottling.
 
-## Fill weight
+### Fill weight
 
 Fill each bottle with **95 g** total (91 g base + 4 g oil). Updated 28 Nov 2026.
 
-## Finished spray (per 96 g bottle)
+### Finished spray (per 96 g bottle)
 
 | Ingredient | Per bottle |
 |---|---|
@@ -56,7 +124,7 @@ Fill each bottle with **95 g** total (91 g base + 4 g oil). Updated 28 Nov 2026.
 | Fragrance oil | 4.8 g |
 | DPG | 1.9 g |
 
-## Cost per 100ml bottle
+### Cost per 100ml bottle
 
 | Ingredient | Per bottle |
 |---|---|
@@ -70,7 +138,7 @@ Fill each bottle with **95 g** total (91 g base + 4 g oil). Updated 28 Nov 2026.
 | Label | ₱2 |
 | **Total** | **≈ ₱65–70** |
 
-## On hand (not in use)
+### On hand (not in use)
 
 Two batches of the old 30% ethanol base with polysorbate 20 added (26 Nov 2026). They turn cloudy with fragrance oil, so they are set aside for now.
 
@@ -84,7 +152,7 @@ Two batches of the old 30% ethanol base with polysorbate 20 added (26 Nov 2026).
 | Converted 28 Nov | −381 g | |
 | **Left now** | **≈ 505 g** | |
 
-### Conversion batch, 28 Nov 2026
+#### Conversion batch, 28 Nov 2026
 
 | In the pitcher | Amount |
 |---|---|
@@ -99,28 +167,3 @@ Full conversion would need 119 g more ethanol (381 × 1.3125 = 500 g). Add it on
 
 Old base left: about 505 g.
 
-## High-ethanol room & linen spray (clear, 100 g)
-
-| Ingredient | Amount |
-|---|---|
-| Ethanol 95% | 70 g |
-| Distilled water | 25 g |
-| Fragrance oil | 4 g |
-| DPG | 1 g |
-| **Total** | **100 g** |
-
-Mix oil + DPG into the ethanol first, then add the water slowly. No polysorbate needed. Fill **95 g** per bottle (91 g base + 4 g oil).
-
-Oil and DPG are kept lower than a room-only spray so it does not leave oily marks on fabric. Spray white cotton from 30 cm, let it dry, and check before selling.
-
-## Safety
-
-- **Flammable.** Label "Flammable. Keep away from flames and heat." Do not spray near lit candles.
-- **IFRA.** Check each fragrance oil's IFRA certificate. Room sprays are Category 10B; sprays used on fabric may fall under a stricter category (often 11A/11B). Use the lower limit for "room & linen".
-- Do not spray on skin or near the face.
-
-## Test before selling
-
-1. Check clarity after 48 hours at room temperature and after one night in the fridge.
-2. Spray white cotton, let it dry, and check for marks or stickiness.
-3. Watch the bottle for 4 weeks. Cloudiness, a change in smell or floating bits mean something is wrong.
