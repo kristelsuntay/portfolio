@@ -20,18 +20,21 @@ Mix: oil + DPG into the ethanol first, stir. Then add the water slowly while sti
 
 | Ingredient | Per bottle |
 |---|---|
-| Ethanol 95% | 66.5 g |
-| Distilled water | 23.75 g |
-| Fragrance oil | 3.8 g |
-| DPG | 0.95 g |
+| Base: ethanol 95% | 66.35 g |
+| Base: distilled water | 23.70 g |
+| Base: DPG | 0.95 g |
+| **Base total** | **91 g** |
+| Fragrance oil | 4 g |
 | **Total** | **95 g** |
 
 ## Pitcher batch (max 800 g)
 
-| Bottles | Ethanol 95% | Water | Oil | DPG | Total |
-|---|---|---|---|---|---|
-| 4 | 266 g | 95 g | 15.2 g | 3.8 g | 380 g |
-| 8 | 532 g | 190 g | 30.4 g | 7.6 g | 760 g |
+| Bottles | Ethanol 95% | Water | DPG | Base | Oil | Total |
+|---|---|---|---|---|---|---|
+| 4 | 265.4 g | 94.8 g | 3.8 g | 364 g | 16 g | 380 g |
+| 8 | 530.8 g | 189.6 g | 7.6 g | 728 g | 32 g | 760 g |
+
+Rule: base = bottles × 91 g, oil = bottles × 4 g.
 
 ## Test every new scent first
 
@@ -44,10 +47,10 @@ Mix: oil + DPG into the ethanol first, stir. Then add the water slowly while sti
 | Item | Per bottle |
 |---|---|
 | Ethanol 95% (about ₱0.26/g) | ₱17 |
-| Fragrance oil (₱5/g) | ₱19 |
+| Fragrance oil (₱5/g) | ₱20 |
 | DPG | ₱0.30 |
 | Water | ₱0.25 |
-| **Liquid** | **≈ ₱37** |
+| **Liquid** | **≈ ₱38** |
 | Spray bottle | ₱20–22.50 |
 | Label | ₱2 |
 | **Total** | **≈ ₱60** |
