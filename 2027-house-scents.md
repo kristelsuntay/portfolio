@@ -1,26 +1,77 @@
 # 2027 House Scents
 
+Brand: The Ritual Edit
 Seller: ORI fragrance oils (ORI x Essential Basic Needs)
-Live page: https://claude.ai/artifact/UuuKQhYwn5Av5bC8qnzEUk
+Brand guide (labels, type, color, vessels): `ritual-edit-brand-guide.html` in this repo, live at https://claude.ai/artifact/SYfwRAkoAFToT3kRDRccqP
+Dupe check page: https://claude.ai/artifact/UuuKQhYwn5Av5bC8qnzEUk
 
-## 2027 plan by profile
+## 2027 line
 
-| Profile | Option 1 | Option 2 | Status | Why |
-|---|---|---|---|---|
-| Fresh & clean | White Tea Royale | Coastal Bamboo | New | Likely bestseller, with a luxury-hotel feel. Coastal Bamboo is the safer, more familiar spa-fresh pick. |
-| Citrus | Citrus Zen | — | New | Bright and cooling. Suits the hot climate. |
-| Floral | Wintersweet Bloom (hero) | — | New | Most original oil. Use it to tell your brand story. |
-| Floral | Daffodil + Clean Musk | — | New | A "clean laundry" feel with a more distinctive flower. |
-| Floral | Cherry Blossom | — | Approved exception | Customers love it. It's a dupe of L'Occitane Cherry Blossom, so never mention L'Occitane when marketing it. |
-| Fruity | Acai Berry & Vanilla | Very Berry | New | Acai Berry is a crowd-pleaser few others sell. Very Berry is the proven seller. |
-| Herbal & calming | Lavender & Ylang Ylang | Lavender + Vetiver (your own mix) | Old stock | Bedtime scent. Sell one lavender at a time: use up the old stock first, then launch the mix. |
-| Gourmand (sweet) | Honey & Milk | — | Old stock | The only sweet, creamy scent in the lineup. |
-| Warm & woody | Honey + Tobacco | — | New | Warm, evening, gift-for-him scent. Lead with it for the holiday season (September to December). Call it "smoky" to set it apart from the creamy Honey & Milk. |
+### Core (frosted glass, matte pewter lid, sold all year)
 
-Notes:
-- If you need a smaller line, drop Daffodil + Clean Musk first, since Floral is the biggest group.
-- Lavender & Ylang Ylang, Honey & Milk, Lavender and Vetiver were checked by name only. Send their note lists to confirm.
-- Before you commit to any oil, do a burn test (hot and cold throw) and ask the seller for its IFRA certificate.
+| Label name | Notes on label | ORI oil | Profile |
+|---|---|---|---|
+| White Tea & Osmanthus | Litchi · White tea · Honey | White Tea Royale | Fresh |
+| Blood Orange & Basil | Blood orange · Basil · Mint | Citrus Zen | Citrus |
+| Wintersweet & Beeswax | Green leaves · Wintersweet · Beeswax | Wintersweet Bloom | Floral (hero) |
+| Cherry Blossom & Freesia | Blackcurrant · Cherry blossom · Musk | Cherry Blossom | Floral (approved exception: L'Occitane Cherry Blossom dupe, never mention L'Occitane) |
+| Acai & Blueberry | Acai · Freesia · Cedar | Acai Berry & Vanilla | Fruity |
+| Tobacco & Leather | Rum · Tobacco leaf · Leather | Honey + Tobacco | Warm & woody (holiday lead) |
+
+### Seasonal (smoked glass, same lid, rotating)
+
+| Label name | Notes on label | Source |
+|---|---|---|
+| Daffodil & Jasmine | Green notes · Daffodil · Jasmine | ORI Daffodil + Clean Musk |
+| Lavender & Ylang Ylang | Lavender · Ylang ylang | Old stock (only two notes, which is fine) |
+| Honey & Milk | Honey · Milk · Oatmeal | Old stock |
+
+### Room spray (frosted bottle, pewter pump)
+
+| Label name | Notes on label | Source |
+|---|---|---|
+| Lavender & Vetiver | Sweet orange · Lavender · Vetiver | Own essential oil blend |
+
+Recipe, 100 ml: lavender 24 drops, sweet orange 10, vetiver 4, ylang ylang 2, perfumer's alcohol or 95% ethanol 25 ml, distilled water 75 ml. Mix oils into the alcohol first, then add water. Make small batches or add a cosmetic preservative. Label a pet warning (cats).
+
+### Backups (option 2 for a profile)
+- Coastal Bamboo for the fresh slot
+- Very Berry for the fruity slot
+
+Rename these with the naming logic below before using them.
+
+## Launches
+- **January:** White Tea & Osmanthus + Lavender & Vetiver room spray (New Year reset). Tease from mid-December.
+- **February:** Wintersweet & Beeswax (Lunar New Year, Feb 6, 2027; push again for Valentine's). Tease from mid-January.
+
+## Naming logic
+1. **Star first:** the note the scent is really about. Smell test beats the note list. On paper, the heart note usually defines a candle.
+2. **Partner second:** a note from a different layer (top or base) than the star.
+3. **Supplier check:** sharing one note word with ORI's name is fine if it's the star. Never the same two notes (in any order), and never their made-up words (Royale, Zen, Bloom, Coastal, Very).
+4. **Tie-breaker:** shorter word first (binomial ordering), and the second line must fit at the locked size.
+5. **Notes:** 3 by default (top, heart, base). Never add a note a scent doesn't have just to reach three.
+
+## Label spec (centered, option A1 + A2)
+- Fonts: Playfair Display (scent name), Inter (everything else). No third font.
+- Wordmark: Inter regular, uppercase, wide tracking, 7 pt.
+- Scent name: Playfair Display, always two lines, break before an italic "&". 21 pt on the 150 g label, 15 pt on the room spray.
+- Notes: Inter regular, sentence case, middots, about 6.5 pt, about 5 pt below the name.
+- Name and notes group raised about 0.1 in above true center (optical center).
+- Specs: Inter regular, 6 pt, size on line one, "Soy and beeswax candle" on line two.
+- All text 100% black (100% K only, no grey, no rich black).
+- No dividers, no scent numbers, no T/H/B markers, no "made in" line.
+- Safe margin 0.125 in. Label sizes: 150 g 2.5 × 2.75 in, 220 g 2.75 × 2.75 in, 95 g 5 × 4 cm, room spray 1.75 × 2.75 in (or 2.25 × 2.75 in if the bottle allows).
+
+## Before printing
+- Oil-resistant label material (BOPP or laminated), and rub a drop of fragrance oil on a test print.
+- Test one label on a real jar with the longest name.
+- Check DTI rules for net weight text size.
+- Export PDF Print at 300 dpi with fonts embedded. Ask the printer about CMYK.
+- In Canva, check the spacing around the italic "&" and pairs like "Te" and "Ac" at full size.
+
+## Open decisions
+- Room spray layout: S2 (stacked notes) or S5 (wider label). Options: https://claude.ai/artifact/NoxvH67onJL46YcyujzGHo
+- Burn test (hot and cold throw) and IFRA certificates for every ORI oil.
 
 ## Dupe check results (28 oils)
 
