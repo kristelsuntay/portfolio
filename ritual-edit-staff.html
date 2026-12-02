@@ -363,9 +363,14 @@ table.rnt td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
 /* ===== PACKING (shared with staff) ===== */
 .pk-sum{display:flex;flex-direction:column;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px 14px}
 .pk-sum h2{margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.pk-sum .chips{display:flex;flex-wrap:wrap;gap:6px}
-.pk-sum .chip{display:inline-flex;align-items:baseline;gap:6px;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px;color:var(--ink)}
-.pk-sum .chip b{font-variant-numeric:tabular-nums;font-weight:600}
+.pk-sum .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.pk-sum .tile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;background:var(--raise);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);cursor:pointer;font:inherit}
+.pk-sum .tile:hover{border-color:var(--line-strong)}
+.pk-sum .tile b{font-family:var(--font-display);font-weight:400;font-size:28px;line-height:1;font-variant-numeric:tabular-nums lining-nums}
+.pk-sum .tile span{font-size:12px;color:var(--muted)}
+.pk-sum .tile[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.pk-sum .tile[aria-pressed="true"] span{color:var(--accent-ink)}
+.pk-sum .hint{margin:0;font-size:12px;color:var(--muted)}
 .pk-tabs{display:flex;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:3px}
 .pk-tabs button{flex:1;border:none;border-radius:8px;padding:9px 8px;background:none;color:var(--muted);font-weight:500;display:flex;gap:7px;justify-content:center;align-items:center}
 .pk-tabs button:hover{color:var(--ink);border:none}
@@ -595,6 +600,7 @@ body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,
       <button type="button" role="tab" data-v="collect" aria-selected="false">To collect <span class="n" id="pkNCollect"></span></button>
       <button type="button" role="tab" data-v="done" aria-selected="false">Done today <span class="n" id="pkNDone"></span></button>
     </div>
+    <div class="pk-sum" id="pkSummary" hidden></div>
     <input id="pkSearch" type="search" placeholder="Search customer, item or TRE number" aria-label="Search packing orders">
     <div class="mk-tools" id="mkTools" hidden>
       <div class="mk-seg" id="mkMode" role="group" aria-label="Group the list"><button type="button" data-mode="all">All</button><button type="button" data-mode="product">By product</button><button type="button" data-mode="scent">By scent</button></div>
@@ -604,7 +610,6 @@ body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,
       <button type="button" class="link" id="mkClear">Reset</button>
       <button type="button" class="primary" id="mkTotals" style="margin-left:auto">Total ingredients</button>
     </div>
-    <div class="pk-sum" id="pkSummary" hidden></div>
     <div class="pk-list" id="pkList"><div class="skel"></div><div class="skel"></div></div>
     <div class="mk-sum" id="mkSum" hidden></div>
   </section>
@@ -2191,6 +2196,8 @@ const Pack = (() => {
   }
 
   /* Pieces per product across orders not served yet. Sets count as their parts. makeOnly leaves out what is already made. */
+  let pkProd = "";
+  const rowProds = x => { const sp = splitItem(x.cur.item); return /^(gift )?set$/i.test(sp.cat) ? setParts(sp.size).map(pt => partName(pt, x)) : [partName({ cat: sp.cat, size: sp.size }, x)]; };
   function productTotals(makeOnly){
     const m = new Map();
     live().filter(x => x.orig && !x.cur.served && !isShip(x) && String(x.cur.item||"").trim()).forEach(x => {
@@ -2209,7 +2216,11 @@ const Pack = (() => {
     const t = productTotals(sub === "make"), total = t.reduce((a,[,n]) => a + n, 0);
     if(!t.length){ box.hidden = true; return; }
     box.hidden = false;
-    box.innerHTML = `<h2>${sub === "make" ? "Still to make" : "In unserved orders"} · ${fmtNum(total)} pieces</h2><div class="chips">${t.map(([p,n]) => `<span class="chip">${esc(p)} <b>${fmtNum(n)}</b></span>`).join("")}</div>`;
+    const cur = sub === "make" ? mk.prod : pkProd;
+    if(sub === "pack" && pkProd && !t.some(([p]) => p === pkProd)) pkProd = "";
+    box.innerHTML = `<h2>${sub === "make" ? "Still to make" : "In unserved orders"} · ${fmtNum(total)} pieces</h2>
+      <div class="tiles">${t.map(([p,n]) => `<button type="button" class="tile" data-prod="${esc(p)}" aria-pressed="${p === cur}"><b>${fmtNum(n)}</b><span>${esc(p)}</span></button>`).join("")}</div>
+      <p class="hint">${cur ? `Showing ${esc(cur)} only. Tap it again to show everything.` : "Tap a number to see its list."}</p>`;
   }
 
   function render(){
@@ -2229,7 +2240,8 @@ const Pack = (() => {
     const lists = { pack: all.filter(g => g.toServe).sort(byDue), collect: all.filter(g => g.unpaidRows.length && !g.toServe).sort(byAge), done: all.filter(g => g.doneToday) };
     $("pkNPack").textContent = lists.pack.length; $("pkNCollect").textContent = lists.collect.length; $("pkNDone").textContent = lists.done.length;
     const q = $("pkSearch").value.trim().toLowerCase();
-    const list = lists[sub].filter(g => !q || [g.no, g.cust, ...g.rows.map(x=>x.cur.item)].join(" ").toLowerCase().includes(q));
+    const list = lists[sub].filter(g => (!q || [g.no, g.cust, ...g.rows.map(x=>x.cur.item)].join(" ").toLowerCase().includes(q))
+      && (sub !== "pack" || !pkProd || g.goods.some(x => rowProds(x).includes(pkProd))));
     if(!list.length){
       const m = q ? ["No matches","Try another name or TRE number."]
         : sub === "pack" ? ["Nothing to pack","Every order has been served. New orders show up here as soon as they're in the sheet."]
@@ -2261,6 +2273,9 @@ const Pack = (() => {
 
   $("pkTabs").addEventListener("click", e => { const b = e.target.closest("button[data-v]"); if(!b) return; sub = b.dataset.v; store.set("tre.pack.view", sub); render(); });
   $("pkSearch").addEventListener("input", render);
+  $("pkSummary").addEventListener("click", e => { const b = e.target.closest("[data-prod]"); if(!b) return; const p = b.dataset.prod;
+    if(sub === "make"){ mk.prod = mk.prod === p ? "" : p; } else { pkProd = pkProd === p ? "" : p; }
+    render(); $("pkList").scrollIntoView({ block:"nearest" }); });
   $("mkMode").addEventListener("click", e => { const b = e.target.closest("[data-mode]"); if(!b) return; mk.mode = b.dataset.mode; saveMk(); render(); });
   $("mkProd").addEventListener("change", e => { mk.prod = e.target.value; render(); });
   $("mkScent").addEventListener("change", e => { mk.scent = e.target.value; render(); });
