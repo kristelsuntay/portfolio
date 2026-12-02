@@ -361,6 +361,11 @@ table.rnt td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
 .cart-added{font-size:13px;font-weight:500;color:var(--ink);background:var(--accent-soft);border-radius:8px;padding:8px 10px;animation:fadeUp .25s var(--ease)}
 .modal footer .msg.cart-count{color:var(--ink);font-weight:600}
 /* ===== PACKING (shared with staff) ===== */
+.pk-sum{display:flex;flex-direction:column;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px 14px}
+.pk-sum h2{margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pk-sum .chips{display:flex;flex-wrap:wrap;gap:6px}
+.pk-sum .chip{display:inline-flex;align-items:baseline;gap:6px;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px;color:var(--ink)}
+.pk-sum .chip b{font-variant-numeric:tabular-nums;font-weight:600}
 .pk-tabs{display:flex;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:3px}
 .pk-tabs button{flex:1;border:none;border-radius:8px;padding:9px 8px;background:none;color:var(--muted);font-weight:500;display:flex;gap:7px;justify-content:center;align-items:center}
 .pk-tabs button:hover{color:var(--ink);border:none}
@@ -599,6 +604,7 @@ body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,
       <button type="button" class="link" id="mkClear">Reset</button>
       <button type="button" class="primary" id="mkTotals" style="margin-left:auto">Total ingredients</button>
     </div>
+    <div class="pk-sum" id="pkSummary" hidden></div>
     <div class="pk-list" id="pkList"><div class="skel"></div><div class="skel"></div></div>
     <div class="mk-sum" id="mkSum" hidden></div>
   </section>
@@ -2184,7 +2190,30 @@ const Pack = (() => {
       <span class="pay">${pay}</span></div>`;
   }
 
+  /* Pieces per product across orders not served yet. Sets count as their parts. makeOnly leaves out what is already made. */
+  function productTotals(makeOnly){
+    const m = new Map();
+    live().filter(x => x.orig && !x.cur.served && !isShip(x) && String(x.cur.item||"").trim()).forEach(x => {
+      const sp = splitItem(x.cur.item), mp = madeParts(x);
+      if(makeOnly && mp === null) return;
+      const isSet = /^(gift )?set$/i.test(sp.cat);
+      const parts = isSet ? setParts(sp.size) : [{ cat: sp.cat, size: sp.size }];
+      parts.forEach(pt => { const prod = partName(pt, x); if(makeOnly && isSet && mp && mp[prod]) return;
+        m.set(prod, (m.get(prod) || 0) + num(x.cur.qty) * (pt.n || 1)); });
+    });
+    return [...m].filter(([,n]) => n > 0).sort((a,b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  }
+  function renderSummary(){
+    const box = $("pkSummary");
+    if(!loaded || (sub !== "make" && sub !== "pack")){ box.hidden = true; return; }
+    const t = productTotals(sub === "make"), total = t.reduce((a,[,n]) => a + n, 0);
+    if(!t.length){ box.hidden = true; return; }
+    box.hidden = false;
+    box.innerHTML = `<h2>${sub === "make" ? "Still to make" : "In unserved orders"} · ${fmtNum(total)} pieces</h2><div class="chips">${t.map(([p,n]) => `<span class="chip">${esc(p)} <b>${fmtNum(n)}</b></span>`).join("")}</div>`;
+  }
+
   function render(){
+    renderSummary();
     $("pkTitle").textContent = COPY[sub][0]; $("pkSub").textContent = COPY[sub][1];
     $("mkTools").hidden = sub !== "make" || !loaded; $("mkSum").hidden = true;
     $("pkTabs").querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === sub));
