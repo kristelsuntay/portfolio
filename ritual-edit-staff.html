@@ -9,7 +9,7 @@
    Brand cues: letterspaced wordmark, Playfair for titles and big figures, deep sage as the single accent. */
 /* Palette from the brand: bone white, black and silver. Status is shown by fill and weight, never by colour. */
 :root{
-  --bg:#efebe3; --panel:#f8f6f1; --raise:#ffffff; --line:#dcd8cf; --line-strong:#b9bbbe; --ink:#141414; --muted:#6c6b67;
+  --bg:#f9f6ee; --panel:#fdfcf8; --raise:#ffffff; --line:#dcd8cf; --line-strong:#b9bbbe; --ink:#141414; --muted:#6c6b67;
   --accent:#141414; --accent-ink:#f4f1ea; --accent-soft:#e3dfd6; --silver:#b9bbbe; --silver-hi:#e6e7e9;
   --warn:#3d3d3b; --warn-soft:#e3e1dc; --bad:#141414; --bad-soft:#e3dfd6;
   --shadow:0 1px 2px rgba(20,20,20,.05),0 8px 24px rgba(20,20,20,.07);
@@ -863,7 +863,7 @@ function orderGroups(includeDeleted){
     const status = !lv.length ? "deleted" : due <= 0.005 ? "paid" : due < total - 0.005 ? "part" : "unpaid";
     const toServe = lv.some(x => !x.cur.served && !isShip(x)), dueBy = deliverBy(lv);
     return { ...g, total, due, first, last, status, toServe, dueBy, methods:[...new Set(lv.map(x=>x.cur.method).filter(Boolean))] };
-  }).sort((a,b)=> (b.last?.getTime()||0)-(a.last?.getTime()||0) || noNum(b.no)-noNum(a.no));
+  }).sort((a,b)=> (b.first?.getTime()||0)-(a.first?.getTime()||0) || noNum(b.no)-noNum(a.no));
 }
 
 /* ---------- data check ---------- */
