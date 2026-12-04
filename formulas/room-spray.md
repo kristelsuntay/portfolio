@@ -16,25 +16,25 @@ High-ethanol spray. Tested clear by Kristel (26 Nov and again 4 Dec 2026, fresh 
 
 Mix: oil + DPG into the ethanol first, stir. Then add the water slowly while stirring. No polysorbate needed.
 
-## Per bottle (95 g fill)
+## Per bottle (90 g fill, updated 4 Dec 2026)
 
 | Ingredient | Per bottle |
 |---|---|
-| Base: ethanol 95% | 66.35 g |
-| Base: distilled water | 23.70 g |
-| Base: DPG | 0.95 g |
-| **Base total** | **91 g** |
-| Fragrance oil | 4 g |
-| **Total** | **95 g** |
+| Ethanol 95% | 63 g |
+| Distilled water | 22.5 g |
+| Fragrance oil | 3.6 g |
+| DPG | 0.9 g |
+| **Total** | **90 g** |
 
 ## Pitcher batch (max 800 g)
 
-| Bottles | Ethanol 95% | Water | DPG | Base | Oil | Total |
-|---|---|---|---|---|---|---|
-| 4 | 265.4 g | 94.8 g | 3.8 g | 364 g | 16 g | 380 g |
-| 8 | 530.8 g | 189.6 g | 7.6 g | 728 g | 32 g | 760 g |
+| Bottles | Ethanol 95% | Water | Oil | DPG | Total |
+|---|---|---|---|---|---|
+| 2 | 126 g | 45 g | 7.2 g | 1.8 g | 180 g |
+| 4 | 252 g | 90 g | 14.4 g | 3.6 g | 360 g |
+| 8 | 504 g | 180 g | 28.8 g | 7.2 g | 720 g |
 
-Rule: base = bottles × 91 g, oil = bottles × 4 g.
+Rule: same 70 / 25 / 4 / 1 as the 100 g test, × 0.9 per bottle.
 
 ## Test every new scent first
 
