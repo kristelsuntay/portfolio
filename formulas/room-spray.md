@@ -4,7 +4,7 @@ The Ritual Edit · 100ml room & linen spray · updated 29 November 2026
 
 ## Final formula (use this one)
 
-High-ethanol spray. Tested clear by Kristel. Make it from fresh ingredients only.
+High-ethanol spray. Tested clear by Kristel (26 Nov and again 4 Dec 2026, fresh ethanol). Make it from fresh ingredients only.
 
 | Ingredient | Per 100 g |
 |---|---|
