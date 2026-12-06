@@ -44,3 +44,9 @@ Rule: wax = candle weight × 0.9 (soy = wax × 0.92, beeswax = wax × 0.08), oil
 | Date | ECO 25 | ECO 40 | Note |
 |---|---|---|---|
 | 6 Dec 2026 | 12 | 17 | Counted. Enough for the 11 candles still to make (5 × 95g, 6 × 150g). |
+
+## Jar sizes
+
+| Candle | Jar | Inner diameter | Outer diameter | Height |
+|---|---|---|---|---|
+| 95g | 100ml frosted clear jar + silver lid (Essential Basic Needs) | 4.6 cm (1.81 in) | 5.4 cm (2.13 in) | 6.4 cm (2.52 in) |
