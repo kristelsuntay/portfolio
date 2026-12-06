@@ -38,3 +38,9 @@ Rule: wax = candle weight × 0.9 (soy = wax × 0.92, beeswax = wax × 0.08), oil
 - Wick size for each jar (ECO 25 and ECO 40 are in stock).
 - Melt, fragrance-adding and pouring temperatures.
 - Cure time before selling.
+
+## Wick stock
+
+| Date | ECO 25 | ECO 40 | Note |
+|---|---|---|---|
+| 6 Dec 2026 | 12 | 17 | Counted. Enough for the 11 candles still to make (5 × 95g, 6 × 150g). |
