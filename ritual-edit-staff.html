@@ -1457,7 +1457,7 @@ function pickGroup(key, add){
   if(add === undefined){ blank = null; selIds = new Set(g.rows.map(x=>x.id)); }
   else if(add){
     const first = selRows().find(x=>!isShip(x));
-    if(!blank && first && nameKey(first.cur.cust) !== nameKey(g.customers[0])){ toast(`Only entries for ${first.cur.cust} can be combined.`); renderOrders(); return; }
+    if(!blank && first && nameKey(first.cur.cust) !== nameKey(g.customers[0])){ blank = null; selIds = new Set(g.rows.map(x=>x.id)); ensureSelection(); renderOrders(); fillEditor(); renderPaper(); return; }
     if(blank){ blank = null; selIds = new Set(); }
     g.rows.forEach(x=>selIds.add(x.id));
   } else g.rows.forEach(x=>selIds.delete(x.id));
