@@ -7,17 +7,17 @@ The Ritual Edit · soy and beeswax candles · saved 29 November 2026
 | Part | Amount |
 |---|---|
 | Wax blend | 92% soy wax (soft) + 8% beeswax (white pellets) |
-| Fragrance oil | 10% of the candle's total weight |
+| Fragrance oil | 8% of the candle's total weight (updated 7 Dec 2026) |
 
 ## Per candle
 
 | Candle | Jar | Wax total | Soy | Beeswax | Fragrance oil |
 |---|---|---|---|---|---|
-| 95g | 100ml frosted jar + silver lid | 85.5 g | 78.7 g | 6.8 g | 9.5 g |
-| 150g | 200ml frosted vessel + lid | 135 g | 124.2 g | 10.8 g | 15 g |
-| 230g | 320ml frosted vessel + lid | 207 g | 190.4 g | 16.6 g | 23 g |
+| 95g | 100ml frosted jar + silver lid | 87.4 g | 80.4 g | 7 g | 7.6 g |
+| 150g | 200ml frosted vessel + lid | 138 g | 127 g | 11 g | 12 g |
+| 230g | 320ml frosted vessel + lid | 211.6 g | 194.7 g | 16.9 g | 18.4 g |
 
-Rule: wax = candle weight × 0.9 (soy = wax × 0.92, beeswax = wax × 0.08), oil = candle weight × 0.1.
+Rule: wax = candle weight × 0.92 (soy = wax × 0.92, beeswax = wax × 0.08), oil = candle weight × 0.08.
 
 ## Packaging
 
