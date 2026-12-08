@@ -908,7 +908,10 @@ function issues(){
    AND the same order date, AND neither order is already paid in full, AND served dates don't conflict.
    A new order on another day, or after the earlier one was paid, is a separate order.
    Never merged automatically; the earlier order number wins. */
+const mergeIgnored = () => { try{ return new Set(JSON.parse(store.get("tre.merge.ignore") || "[]")); }catch(e){ return new Set(); } };
+function ignoreMerge(m){ const s = mergeIgnored(); s.add(m.keep.key + ">" + m.fold.key); store.set("tre.merge.ignore", JSON.stringify([...s])); renderLog(); toast("Kept as separate orders."); }
 function mergeSuggestions(){
+  const ignored = mergeIgnored();
   const paidUp = g => g.rows.length && g.rows.every(x => isPaid(x.cur));
   const gs = orderGroups().filter(g => g.status !== "deleted" && g.first && !paidUp(g));
   const out = [], seen = new Set();
@@ -920,7 +923,7 @@ function mergeSuggestions(){
     const da = new Set(a.rows.map(x=>toISO(x.cur.served)).filter(Boolean)), db = new Set(b.rows.map(x=>toISO(x.cur.served)).filter(Boolean));
     if(da.size && db.size && ![...da].some(d=>db.has(d))) continue;
     const [keep, fold] = (noNum(a.no)||1e9) <= (noNum(b.no)||1e9) ? [a,b] : [b,a];
-    const k = keep.key + ">" + fold.key; if(seen.has(k)) continue; seen.add(k);
+    const k = keep.key + ">" + fold.key; if(seen.has(k) || ignored.has(k)) continue; seen.add(k);
     out.push({ keep, fold, strong: days < 1 });
   }
   return out;
@@ -1038,7 +1041,7 @@ function renderLog(){
         </button>
         <button type="button" class="chevbtn" data-toggle="${esc(g.key)}" aria-expanded="${isOpen}" aria-label="${isOpen?"Hide":"Show"} items">${CHEV}</button>
       </div>
-      ${sug ? `<div class="merge"><span>${sug.strong?"Same customer, same day as":"Same customer, close to"} <b>${esc((sug.keep.key===g.key?sug.fold:sug.keep).no||"another order")}</b>. One order?</span><button type="button" class="ghost" data-merge-key="${esc(g.key)}">Merge into ${esc(sug.keep.no||"the first")}</button></div>` : ""}
+      ${sug ? `<div class="merge"><span>${sug.strong?"Same customer, same day as":"Same customer, close to"} <b>${esc((sug.keep.key===g.key?sug.fold:sug.keep).no||"another order")}</b>. One order?</span><button type="button" class="ghost" data-merge-key="${esc(g.key)}">Merge into ${esc(sug.keep.no||"the first")}</button><button type="button" class="ghost" data-merge-ignore="${esc(g.key)}">Keep separate</button></div>` : ""}
       <div class="obody"><div>
         <ul class="oitems">${g.rows.map(x => { const c = x.cur, it = parseItem(c.item), d = num(c.disc); return `
           <li class="${x.deleted?"del":""}"><button type="button" data-id="${x.id}" aria-label="Edit ${esc(c.item)}">
@@ -1063,6 +1066,7 @@ $("olist").addEventListener("click", e => {
     const card = b.closest(".ocard"), k = b.dataset.toggle, isOpen = card.classList.toggle("open"); b.setAttribute("aria-label", isOpen?"Hide items":"Show items");
     b.setAttribute("aria-expanded", isOpen); if(isOpen) open.add(k); else { open.delete(k); allOpen = false; } return;
   }
+  if(b.dataset.mergeIgnore){ const k2 = b.dataset.mergeIgnore, m = mergeSuggestions().find(m => m.keep.key===k2 || m.fold.key===k2); if(m) ignoreMerge(m); return; }
   const key = b.dataset.add || b.dataset.sum || b.dataset.serve || b.dataset.mergepick || b.dataset.mergeKey || b.dataset.order;
   const g = orderGroups(true).find(g => g.key === key); if(!g) return;
   const first = g.rows.find(x=>!x.deleted) || g.rows[0];
