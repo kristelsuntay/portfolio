@@ -2431,7 +2431,8 @@ const Pack = (() => {
     if(mk.mode === "all") groups = [{ title: "Everything to make", lines: lines.slice().sort(byDueLine), line: l => lineHTML(l, l.prod, l.scent) }];
     else if(mk.mode === "product"){
       const m = new Map(); lines.forEach(l => { if(!m.has(l.prod)) m.set(l.prod, []); m.get(l.prod).push(l); });
-      groups = [...m].sort((a,b) => a[0].localeCompare(b[0], undefined, { numeric:true })).map(([prod, ls]) => ({ title: prod, lines: ls.sort(byDueLine), line: l => lineHTML(l, l.scent) }));
+      const dueOf = ls => timeOr(deliverBy(ls.flatMap(l => l.rows)));
+      groups = [...m].sort((a,b) => (dueOf(a[1]) - dueOf(b[1])) || a[0].localeCompare(b[0], undefined, { numeric:true })).map(([prod, ls]) => ({ title: prod, lines: ls.sort(byDueLine), line: l => lineHTML(l, l.scent) }));
     } else {
       const m = new Map(); lines.forEach(l => { if(!m.has(l.scent)) m.set(l.scent, []); m.get(l.scent).push(l); });
       groups = [...m].map(([scent, ls]) => ({ title: scent, scent, lines: ls.sort(byDueLine), line: l => lineHTML(l, l.prod) }))
