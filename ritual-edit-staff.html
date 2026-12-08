@@ -874,7 +874,9 @@ function orderGroups(includeDeleted){
     const status = !lv.length ? "deleted" : due <= 0.005 ? "paid" : due < total - 0.005 ? "part" : "unpaid";
     const toServe = lv.some(x => !x.cur.served && !isShip(x)), dueBy = deliverBy(lv);
     return { ...g, total, due, first, last, status, toServe, dueBy, methods:[...new Set(lv.map(x=>x.cur.method).filter(Boolean))] };
-  }).sort((a,b)=> (b.first?.getTime()||0)-(a.first?.getTime()||0) || noNum(b.no)-noNum(a.no));
+  }).sort((a,b)=> ((b.toServe?1:0)-(a.toServe?1:0))
+    || (a.toServe ? ((a.dueBy ? a.dueBy.getTime() : Infinity) - (b.dueBy ? b.dueBy.getTime() : Infinity)) : 0)
+    || (b.first?.getTime()||0)-(a.first?.getTime()||0) || noNum(b.no)-noNum(a.no));
 }
 
 /* ---------- data check ---------- */
@@ -1055,7 +1057,7 @@ function renderLog(){
     + (!filtered && !showAll && all.length > LIMIT ? `<button type="button" class="ghost more-orders" id="showMore">Show all ${all.length} orders</button>` : "")
     || (rows.length ? `<div class="empty"><strong>No matches</strong>Try another name or clear the filter.</div>` : `<div class="empty"><strong>No orders yet</strong>Tap “New order” to add your first one.</div>`);
   $("expandAll").textContent = allOpen ? "Collapse all" : "Expand all";
-  $("ordersSub").textContent = `${orderGroups().length} orders · newest first · tap an order to edit it`;
+  $("ordersSub").textContent = `${orderGroups().length} orders · most urgent first · tap an order to edit it`;
 }
 $("expandAll").addEventListener("click", () => { allOpen = !allOpen; if(!allOpen) open.clear(); renderLog(); });
 $("olist").addEventListener("click", e => {
