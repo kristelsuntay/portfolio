@@ -2568,8 +2568,10 @@ const Pack = (() => {
       const mp = madeParts(x) || {}; prods.forEach(p => mp[p] = today);
       return { x, set:{ made: partsOf(x).every(p => mp[p]) ? today : partsText(mp) } };
     });
-    openModal({ title, sub:`Made date ${today}. They stay on To pack until handed over.`, body: entryList(entries), ok:"Mark made",
-      onOk: () => save(changes, "Marked made") });
+    /* Made saves straight away: no confirm step. The modal only shows progress, or an error with Try again. */
+    const run = () => save(changes, "Marked made. Undo is on the scent card.");
+    openModal({ title: title.replace(/^Mark /, "Marking ").replace(/\?$/, "…"), sub:`Made date ${today}. They stay on To pack until handed over.`, body: entryList(entries), ok:"Mark made", onOk: run });
+    run();
   }
   function confirmUnmade(entries, scent){
     const changes = groupEntries(entries).map(({x, prods, whole}) => {
