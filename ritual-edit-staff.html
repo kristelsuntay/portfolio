@@ -1614,9 +1614,21 @@ $("resetSettings").addEventListener("click", () => {
 const fmtPct = p => (Math.round(p*100)/100).toString();
 let paperTimer;
 function renderPaper(){ clearTimeout(paperTimer); paperTimer = setTimeout(drawPaper, 16); }
+/* Same product, same price, same paid state -> one printed line with the qty added up (names of who it's for are combined). */
+function mergeLike(items){
+  const out = [], idx = new Map();
+  items.forEach(it => {
+    const m = String(it.sub||"").match(/^For (.+?)(?: — (.*))?$/), who = m ? m[1] : "", detail = m ? (m[2]||"") : (it.sub||"");
+    const k = [it.title, detail, it.price, !!it.paid].join("\u0001");
+    if(!idx.has(k)){ idx.set(k, out.length); out.push({ ...it, _who: who ? [who] : [], _detail: detail, _n: 1 }); return; }
+    const o = out[idx.get(k)]; o.qty += it.qty; o.disc = (o.disc||0) + (it.disc||0); o._n++; if(who) o._who.push(who);
+  });
+  return out.map(o => { if(o._n < 2) return o; const g = o.qty*o.price;
+    return { ...o, pct: g ? +((o.disc||0)/g*100).toFixed(2) : 0, sub: [o._who.length ? "For " + o._who.join(", ") : "", o._detail].filter(Boolean).join(" — ") }; });
+}
 function drawPaper(){
   const m = meta() || { date:"", bill:"", bill2:"" };
-  const items = meta() ? invItems() : [], t = meta() ? totals() : { sub:0, disc:0, ship:0, total:0, paid:0, due:0, samePct:0 };
+  const items = meta() ? mergeLike(invItems()) : [], t = meta() ? totals() : { sub:0, disc:0, ship:0, total:0, paid:0, due:0, samePct:0 };
   const no = invNo();
   const payBy = m.payBy ? ` · pay by ${new Date(m.payBy+"T00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"})}` : "";
   const status = t.total <= 0 ? "" : t.due <= 0.005 ? `<span class="ok">Paid in full</span>` : t.paid > 0 ? `Balance due ${money(t.due)}${payBy}` : `Awaiting payment${payBy}`;
@@ -1725,7 +1737,7 @@ $("copyBtn").addEventListener("click", async () => {
   const m = meta(); if(!m) return toast("Pick an order first.");
   const t = totals();
   const text = [`THE RITUAL EDIT — Order Summary ${invNo()}`.trim(), `Customer: ${m.bill}`, `Order date: ${longDate(m.date)}`, ...(() => { const d = blank ? null : deliverBy(selRows()); return d ? [`Delivery date: ${d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"})}`] : !blank && selRows().some(x => isStdDeliv(x.cur.deliv)) ? [`Delivery: 5–7 working days`] : []; })(), "",
-    ...invItems().map(it=>`${it.title}${it.sub?` (${it.sub})`:""} — ${it.qty} × ${money(it.price)} = ${money(it.qty*it.price - (it.disc||0))}${it.paid?" (paid)":""}`), "",
+    ...mergeLike(invItems()).map(it=>`${it.title}${it.sub?` (${it.sub})`:""} — ${it.qty} × ${money(it.price)} = ${money(it.qty*it.price - (it.disc||0))}${it.paid?" (paid)":""}`), "",
     ...(t.disc ? [`Discount: −${money(t.disc)}`] : []), ...(t.ship ? [`Shipping: ${money(t.ship)}`] : []),
     `Total: ${money(t.total)}`, ...(t.paid ? [`Paid: ${money(t.paid)}`, `Balance due: ${money(Math.max(0,t.due))}`] : []), "", settings.pay].join("\n");
   try{ await navigator.clipboard.writeText(text); toast("Copied. Paste it into your chat."); } catch(e){ toast("Copy was blocked here. Select the preview text instead."); }
