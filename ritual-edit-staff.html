@@ -2397,7 +2397,7 @@ const Pack = (() => {
       .sort((a,b) => ((b.qty > 0) - (a.qty > 0)) || (timeOr(a.due) - timeOr(b.due)) || (b.qty - a.qty) || a.scent.localeCompare(b.scent));
   }
   /* Filled weight of one piece in grams: candles and wax melts sold by grams, and the candle inside a set. */
-  const lineGrams = l => /candle|wax melt/i.test(l.cat) && /^\d+(\.\d+)?\s?g$/i.test(l.size) ? parseFloat(l.size) : +((String(l.size).match(/(\d+(?:\.\d+)?)\s?g candle/i) || [])[1] || 0);
+  const lineGrams = l => /candle|wax melt/i.test(l.cat) && /^\d+(\.\d+)?\s?g\b/i.test(l.size) ? parseFloat(l.size) : +((String(l.size).match(/(\d+(?:\.\d+)?)\s?g candle/i) || [])[1] || 0);
   /* Fragrance load is a % of the wax weight, so a filled piece is wax × (1 + load). */
   const mk = { mode: ["batch","all","product","scent"].includes(store.get("tre.make.mode")) ? store.get("tre.make.mode") : "batch", prod:"", scent:"", load: +(store.get("tre.make.load") || 8) || 8, sel: new Set() };
   try{ JSON.parse(store.get("tre.make.sel") || "[]").forEach(k => mk.sel.add(k)); }catch(e){}
