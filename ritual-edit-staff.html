@@ -2330,7 +2330,11 @@ const Pack = (() => {
   $("mkScent").addEventListener("change", e => { mk.scent = e.target.value; render(); });
   $("mkLoad").addEventListener("input", e => { const v = parseFloat(e.target.value); if(v > 0 && v <= 30){ mk.load = v; saveMk(); render(); } });
   $("mkClear").addEventListener("click", () => { mk.sel.clear(); mk.prod = ""; mk.scent = ""; saveMk(); render(); });
-  $("mkTotals").addEventListener("click", openTotals);
+  /* Totals cover every product (candles, sprays, handwash), worked out in the Calculator. Ticked lines only, or everything shown if none ticked. */
+  $("mkTotals").addEventListener("click", () => {
+    const all = makeList(), lines = all.flatMap(s => s.lines), ticked = lines.filter(l => mk.sel.has(l.key));
+    Calc.loadKeys(new Set((ticked.length ? ticked : visibleLines(all)).map(l => l.key)));
+  });
   $("pkList").addEventListener("change", e => {
     const t = e.target;
     if(t.dataset.pick){ t.checked ? mk.sel.add(t.dataset.pick) : mk.sel.delete(t.dataset.pick); saveMk(); render(); return; }
@@ -2694,11 +2698,12 @@ const Pack = (() => {
 /* ---------- CALCULATOR: what to make -> what to prep ---------- */
 const Calc = (() => {
   /* Formulas. Candles: oil is a % of the wax. Handwash and room spray: % of the finished weight (formulas/*.md). */
-  const DEF = { c: 8, s: 5, h: 1, b: 8 }; /* b: beeswax % of the wax blend (rest soy) */
+  const DEF = { c: 8, s: 6, h: 1, b: 8 }; /* b: beeswax % of the wax blend (rest soy) */
   const HW = [["Distilled water", null],["SLES 70%",12],["CAPB (coco betaine)",10],["Glycerin",3],["Salt (to thicken, approx.)",2.3],["Phenoxyethanol",1],["Polysorbate 20",0.3],["Disodium EDTA",0.1],["Citric acid (to pH, approx.)",0.1]];
   const HW_FIXED = HW.reduce((t,[,v]) => t + (v || 0), 0);
-  /* Hybrid room spray (formulas/room-spray.md): ethanol 30, DPG 2, polysorbate 20 = oil (1:1), water the rest. */
-  const RS = o => [["Distilled water", 100 - 30 - 2 - 2*o],["Ethanol 95%",30],["Polysorbate 20 (1:1 with oil, more if hazy)",o],["DPG",2]];
+  /* Low-water room spray, no polysorbate: oil o%, DPG 2%, the rest ethanol 95% and water at 90.2 : 9.8
+     (6% = 74.7 ethanol / 8.1 water / 1.8 DPG / 5.4 oil per 90g). */
+  const RS = o => { const r = 100 - o - 2; return [["Ethanol 95%", r*0.902],["Distilled water", r*0.098],["DPG",2]]; };
   /* Individual products only: sets are made as their parts. */
   const PRODUCTS = [
     { id:"c95",  group:"Candle",     label:"95g",   k:"candle", g:95,   cont:"100ml frosted jar + silver lid", pack:"Paper bag 12 × 5.7 × 16cm" },
@@ -2706,7 +2711,7 @@ const Calc = (() => {
     { id:"c230", group:"Candle",     label:"230g",  k:"candle", g:230,  cont:"320ml frosted vessel + lid",     pack:"Mailer box 4 × 4 × 4in" },
     { id:"m50",  group:"Wax melt",   label:"50g",   k:"melt",   g:50,   cont:"Wax melt clamshell 50g" },
     { id:"m100", group:"Wax melt",   label:"100g",  k:"melt",   g:100,  cont:"Wax melt clamshell 100g" },
-    { id:"s100", group:"Room spray", label:"100ml", k:"spray",  g:100,  cont:"100ml black frosted spray bottle", pack:"Paper bag 12 × 5.7 × 16cm" },
+    { id:"s100", group:"Room spray", label:"100ml", k:"spray",  g:85,  cont:"100ml black frosted spray bottle", pack:"Paper bag 12 × 5.7 × 16cm" },
     { id:"h300", group:"Handwash",   label:"300ml", k:"hw",     g:300,  cont:"300ml pump bottle",              pack:"Paper bag 15 × 6 × 20cm" },
     { id:"h1l",  group:"Handwash",   label:"1L",    k:"hw",     g:1000, cont:"1L HDPE bottle" }
   ];
@@ -2715,6 +2720,8 @@ const Calc = (() => {
   const num0 = v => { const n = parseFloat(v); return isFinite(n) ? n : 0; };
   let lines = []; try{ lines = JSON.parse(store.get("tre.calc.v2") || "[]").filter(l => P.has(l.id)); }catch(e){ lines = []; }
   let fx = { ...DEF }; try{ fx = { ...DEF, ...JSON.parse(store.get("tre.calc.fx") || "{}") }; }catch(e){}
+  /* One-time move to the 6% spray formula for anyone still on the old 5% default. */
+  if(!store.get("tre.calc.spray6")){ if(fx.s === 5) fx.s = 6; store.set("tre.calc.spray6", "1"); }
   let pick = store.get("tre.calc.pick") || "c95"; if(!P.has(pick)) pick = "c95";
   const save = () => { store.set("tre.calc.v2", JSON.stringify(lines)); store.set("tre.calc.fx", JSON.stringify(fx)); store.set("tre.calc.pick", pick); };
   const g = v => v >= 1000 ? (v/1000).toFixed(2).replace(/\.?0+$/,"") + " kg" : (v < 10 ? (Math.round(v*10)/10) : Math.round(v)) + "g";
@@ -2728,10 +2735,10 @@ const Calc = (() => {
     if(ex) ex.qty = num0(ex.qty) + qty; else lines.push({ id, scent, qty });
   }
   /* To make list (sets already split into parts by Pack.makeList) -> calculator lines */
-  function fromMakeList(){
+  function fromMakeList(keys){
     let mk = []; try{ mk = Pack.makeList(); }catch(e){}
     const out = [];
-    mk.forEach(s => s.lines.forEach(l => {
+    mk.forEach(s => s.lines.forEach(l => { if(keys && !keys.has(l.key)) return;
       const cat = String(l.cat||""), n = parseFloat(l.size) || 0; let id = null;
       if(/candle/i.test(cat)) id = n >= 200 ? "c230" : n >= 120 ? "c150" : "c95";
       else if(/wax ?melt/i.test(cat)) id = n >= 75 ? "m100" : "m50";
@@ -2807,9 +2814,9 @@ const Calc = (() => {
         ${row("<b>Total</b>", `<b>${g(oilTot)}</b>`)}</tbody></table></div>
       ${r.wax ? `<div class="cx-card"><h3>Candles &amp; wax melts <small>oil ${fmtNum(fx.c)}% of wax</small></h3><table class="rnt"><tbody>
         ${row(`Soy wax (${fmtNum(100 - fx.b)}%)`, g(r.wax*(100 - fx.b)/100))}${row(`Beeswax (${fmtNum(fx.b)}%)`, g(r.wax*fx.b/100))}${row("<b>Total wax</b>", `<b>${g(r.wax)}</b>`)}${row("Fragrance oil (by scent, above)", g(candleOil))}</tbody></table></div>` : ""}
-      ${r.rs ? `<div class="cx-card"><h3>Room spray batch · ${g(r.rs)} <small>hybrid, oil ${fmtNum(fx.s)}%</small></h3><table class="rnt"><tbody>
+      ${r.rs ? `<div class="cx-card"><h3>Room spray batch · ${g(r.rs)} <small>oil ${fmtNum(fx.s)}%, no polysorbate</small></h3><table class="rnt"><tbody>
         ${RS(fx.s).map(([n,pc]) => row(esc(n), g(r.rs*pc/100))).join("")}${row("Fragrance oil (by scent, above)", g(r.rs*fx.s/100))}</tbody></table>
-        <ol class="cx-steps"><li>Stir oil, polysorbate 20 and DPG until smooth.</li><li>Add the ethanol.</li><li>Add the water slowly while stirring. Label it flammable.</li></ol></div>` : ""}
+        <ol class="cx-steps"><li>Mix the oil and DPG.</li><li>Add the ethanol and stir.</li><li>Add the water last, slowly. If it turns cloudy, stop and add a little more ethanol. Label it flammable.</li></ol></div>` : ""}
       ${r.hw ? `<div class="cx-card"><h3>Handwash batch · ${g(r.hw)} <small>oil ${fmtNum(fx.h)}%</small></h3><table class="rnt"><tbody>
         ${HW.map(([n,pc]) => row(esc(n), g(r.hw * (pc === null ? 100 - HW_FIXED - fx.h : pc)/100))).join("")}${row("Fragrance oil (by scent, above)", g(r.hw*fx.h/100))}</tbody></table>
         <p class="fine">Make one batch per scent: split the base, then add that scent's oil.</p></div>` : ""}
@@ -2845,7 +2852,13 @@ const Calc = (() => {
     save(); render(); toast(`Added ${add.length} line${add.length===1?"":"s"} from To make`);
   });
   $("tabCalc").addEventListener("click", () => setView("calc"));
-  return { render };
+  /* Make tab's Total ingredients: replace the calculator with exactly these lines (candles, sprays, handwash) and show it. */
+  function loadKeys(keys){
+    lines = []; fromMakeList(keys).forEach(a => addLine(a.id, a.scent, a.qty));
+    save(); setView("calc");
+    toast(lines.length ? "Totals for your ticked items" : "Nothing to total");
+  }
+  return { render, loadKeys };
 })();
 </script>
 
