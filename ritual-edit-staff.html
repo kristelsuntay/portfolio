@@ -2252,8 +2252,8 @@ const Pack = (() => {
       if(makeOnly && mp === null) return;
       const isSet = /^(gift )?set$/i.test(sp.cat);
       const parts = isSet ? setParts(sp.size) : [{ cat: sp.cat, size: sp.size }];
-      parts.forEach(pt => { const prod = partName(pt, x); if(makeOnly && isSet && mp && mp[prod]) return;
-        m.set(prod, (m.get(prod) || 0) + num(x.cur.qty) * (pt.n || 1)); });
+      parts.forEach(pt => { const prod = partName(pt, x), total = num(x.cur.qty) * (pt.n || 1), left = makeOnly && mp ? total - doneN(mp[prod], total) : total;
+        if(left > 0) m.set(prod, (m.get(prod) || 0) + left); });
     });
     return [...m].filter(([,n]) => n > 0).sort((a,b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   }
@@ -2350,9 +2350,9 @@ const Pack = (() => {
     }
     if(b.dataset.made || b.dataset.madeall || b.dataset.unmade){
       const mk = makeList();
-      const entriesOf = l => l.rows.map(x => ({ x, prod: l.set ? l.prod : null }));
+      const entriesOf = l => l.rows.map(x => ({ x, prod: l.prod, n: l.qty }));
       /* Made = one order line at a time: the soonest-due customer first. "All made" on the card still does the lot. */
-      if(b.dataset.made){ const l = mk.flatMap(s => s.lines).find(l => l.key === b.dataset.made); if(l){ const c = l.rows[0].cur.cust; confirmMade(entriesOf(l), `Mark ${firstName(c)}'s ${fmtNum(l.qty)}× ${l.prod} made?`); } }
+      if(b.dataset.made){ const l = mk.flatMap(s => s.lines).find(l => l.key === b.dataset.made); if(l){ const c = l.rows[0].cur.cust; confirmMade(entriesOf(l), `Mark ${firstName(c)}'s ${l.prod} made?`); } }
       else if(b.dataset.madeall){ const s = mk.find(s => s.scent === b.dataset.madeall); if(s) confirmMade(s.lines.flatMap(entriesOf), `Mark all ${s.scent} made?`); }
       else { const s = mk.find(s => s.scent === b.dataset.unmade); if(s) confirmUnmade(s.made, s.scent); }
       return;
@@ -2372,10 +2372,12 @@ const Pack = (() => {
   function madeParts(x){
     const v = String(x.cur.made||"").trim(); if(!v) return {};
     if(parseSheetDate(v)) return null;
-    const o = {}; v.split(/\s*;\s*/).forEach(t => { const m = t.match(/^(.*\S)\s+(\d{1,2}\/\d{1,2}\/\d{2,4})$/); if(m) o[m[1]] = m[2]; });
+    const o = {}; v.split(/\s*;\s*/).forEach(t => { const m = t.match(/^(.*?\S)\s+((?:\d+×\s+)?\d{1,2}\/\d{1,2}\/\d{2,4})$/); if(m) o[m[1]] = m[2]; });
     return o;
   }
   const isMade = x => madeParts(x) === null;
+  /* How many pieces of a product are made: "2× 12/9/2026" = 2, a plain date = all of them. */
+  const doneN = (v, total) => { if(!v) return 0; const m = String(v).match(/^(\d+)×\s/); return m ? Math.min(total, +m[1]) : total; };
   const partsText = o => Object.entries(o).map(([p,d]) => `${p} ${d}`).join("; ");
   const timeOr = d => d ? d.getTime() : Infinity;
   function makeList(){
@@ -2392,11 +2394,13 @@ const Pack = (() => {
       const parts = isSet ? setParts(sp.size) : [{ cat: sp.cat, size: sp.size }];
       parts.forEach(pt => {
         const prod = partName(pt, x);
-        if(isSet && mp[prod]){ s.made.push({ x, prod }); return; }
-        /* One line per customer order: never lump different people's items together. */
-        const key = scent + "|" + prod + (isSet ? "|set" : "") + "|" + (x.cur.no || "") + "|" + (x.cur.cust || "");
-        if(!s.lines.has(key)) s.lines.set(key, { key, prod, cat: pt.cat, size: pt.size, set: isSet, qty: 0, rows: [] });
-        const l = s.lines.get(key); l.qty += num(x.cur.qty) * (pt.n || 1); l.rows.push(x);
+        /* One line per piece: 3× Holiday Trio = 3 candle lines, 3 spray lines, 3 handwash lines. Never lumped. */
+        const total = num(x.cur.qty) * (pt.n || 1), done = doneN(mp[prod], total);
+        if(done) s.made.push({ x, prod, n: done });
+        for(let i = done; i < total; i++){
+          const key = scent + "|" + prod + (isSet ? "|set" : "") + "|" + (x.cur.no || "") + "|" + (x.cur.cust || "") + "|" + x.r + "|" + i;
+          s.lines.set(key, { key, prod, cat: pt.cat, size: pt.size, set: isSet, qty: 1, rows: [x] });
+        }
       });
     });
     return [...map.values()].map(s => {
@@ -2545,7 +2549,7 @@ const Pack = (() => {
       const made = g.scent && !mk.prod ? madeOf(g.scent) : [];
       return `<article class="pk-ticket mk" style="--i:${Math.min(i,12)}">${head(g.title, g.lines, g.scent && g.lines.length > 1 ? `<button type="button" data-madeall="${esc(g.scent)}">All made</button>` : "")}
         <ul class="pk-items">${g.lines.map(g.line).join("")}</ul>
-        ${made.length ? `<div class="mk-done"><span>Made, waiting to hand over: ${made.map(({x, prod}) => `${fmtNum(num(x.cur.qty))}× ${esc(prod || [splitItem(x.cur.item).cat, splitItem(x.cur.item).size].filter(Boolean).join(" ") || x.cur.item)}${prod ? " (set)" : ""} (${esc(firstName(x.cur.cust))})`).join(", ")}</span>
+        ${made.length ? `<div class="mk-done"><span>Made, waiting to hand over: ${made.map(({x, prod, n}) => `${fmtNum(n || num(x.cur.qty))}× ${esc(prod || [splitItem(x.cur.item).cat, splitItem(x.cur.item).size].filter(Boolean).join(" ") || x.cur.item)}${prod ? " (set)" : ""} (${esc(firstName(x.cur.cust))})`).join(", ")}</span>
           <button type="button" class="link" data-unmade="${esc(g.scent)}">Undo</button></div>` : ""}
       </article>`;
     }).join("");
@@ -2570,16 +2574,22 @@ const Pack = (() => {
   }
   /* entries: [{ x, prod }] where prod is a set part ("Candle 95g") or null for the whole row. */
   const groupEntries = entries => { const m = new Map(); entries.forEach(({x, prod}) => { if(!m.has(x.id)) m.set(x.id, { x, prods: new Set(), whole: false }); const g = m.get(x.id); if(prod) g.prods.add(prod); else g.whole = true; }); return [...m.values()]; };
-  const entryList = entries => `<ul class="pk-lines">${entries.map(({x, prod}) => { const it = parseItem(x.cur.item); return prod
-    ? `<li><b>${num(x.cur.qty)}× ${esc(prod)}</b> · from ${esc(it.title)} (${esc(firstName(x.cur.cust))})</li>`
+  const entryList = entries => `<ul class="pk-lines">${entries.map(({x, prod, n}) => { const it = parseItem(x.cur.item); return prod
+    ? `<li><b>${fmtNum(n || num(x.cur.qty))}× ${esc(prod)}</b> · ${esc(it.title)} (${esc(firstName(x.cur.cust))})</li>`
     : `<li><b>${num(x.cur.qty)}× ${esc(it.title)}</b>${it.sub?" · "+esc(it.sub):""}</li>`; }).join("")}</ul>`;
   function confirmMade(entries, title){
     const today = todaySheet();
-    const changes = groupEntries(entries).map(({x, prods, whole}) => {
-      if(whole || !isSetRow(x)) return { x, set:{ made:today } };
-      const mp = madeParts(x) || {}; prods.forEach(p => mp[p] = today);
-      return { x, set:{ made: partsOf(x).every(p => mp[p]) ? today : partsText(mp) } };
-    });
+    /* Add n pieces to each product's made count. A row whose every product is fully made gets a plain date. */
+    const byRow = new Map();
+    entries.forEach(({x, prod, n}) => { if(!byRow.has(x.id)) byRow.set(x.id, { x, add: new Map() }); const a = byRow.get(x.id).add; a.set(prod, (a.get(prod) || 0) + (n || 1)); });
+    const changes = [...byRow.values()].map(({x, add}) => {
+      const mp = madeParts(x); if(mp === null) return null;
+      const sp = splitItem(x.cur.item), parts = isSetRow(x) ? setParts(sp.size) : [{ cat: sp.cat, size: sp.size }];
+      const tot = Object.fromEntries(parts.map(pt => [partName(pt, x), num(x.cur.qty) * (pt.n || 1)]));
+      add.forEach((c, p) => { const t = tot[p] || num(x.cur.qty), d = Math.min(t, doneN(mp[p], t) + c); mp[p] = d >= t ? today : `${d}× ${today}`; });
+      const all = Object.keys(tot).every(p => doneN(mp[p], tot[p]) >= tot[p]);
+      return { x, set:{ made: all ? today : partsText(mp) } };
+    }).filter(Boolean);
     /* Made saves straight away: no confirm step. The modal only shows progress, or an error with Try again. */
     const run = () => save(changes, "Marked made. Undo is on the scent card.");
     openModal({ title: title.replace(/^Mark /, "Marking ").replace(/\?$/, "…"), sub:`Made date ${today}. They stay on To pack until handed over.`, body: entryList(entries), ok:"Mark made", onOk: run });
@@ -2588,7 +2598,7 @@ const Pack = (() => {
   function confirmUnmade(entries, scent){
     const changes = groupEntries(entries).map(({x, prods, whole}) => {
       if(whole) return { x, set:{ made:"" } };
-      const mp = madeParts(x); const o = mp === null ? Object.fromEntries(partsOf(x).map(p => [p, String(x.cur.made).trim()])) : mp;
+      const mp = madeParts(x); const o = mp === null ? Object.fromEntries(rowProds(x).map(p => [p, String(x.cur.made).trim()])) : mp;
       prods.forEach(p => delete o[p]);
       return { x, set:{ made: partsText(o) } };
     });
