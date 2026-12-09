@@ -2352,10 +2352,7 @@ const Pack = (() => {
       const mk = makeList();
       const entriesOf = l => l.rows.map(x => ({ x, prod: l.set ? l.prod : null }));
       /* Made = one order line at a time: the soonest-due customer first. "All made" on the card still does the lot. */
-      if(b.dataset.made){ const l = mk.flatMap(s => s.lines).find(l => l.key === b.dataset.made); if(l){
-        const t = x => { const d = deliverBy([x]); return d ? d.getTime() : Infinity; };
-        const x = [...l.rows].sort((a,b) => t(a) - t(b) || (a.r??1e9) - (b.r??1e9))[0];
-        confirmMade([{ x, prod: l.set ? l.prod : null }], `Mark ${firstName(x.cur.cust)}'s ${fmtNum(num(x.cur.qty) * (l.partN || 1))}× ${l.prod} made?`); } }
+      if(b.dataset.made){ const l = mk.flatMap(s => s.lines).find(l => l.key === b.dataset.made); if(l){ const c = l.rows[0].cur.cust; confirmMade(entriesOf(l), `Mark ${firstName(c)}'s ${fmtNum(l.qty)}× ${l.prod} made?`); } }
       else if(b.dataset.madeall){ const s = mk.find(s => s.scent === b.dataset.madeall); if(s) confirmMade(s.lines.flatMap(entriesOf), `Mark all ${s.scent} made?`); }
       else { const s = mk.find(s => s.scent === b.dataset.unmade); if(s) confirmUnmade(s.made, s.scent); }
       return;
@@ -2396,7 +2393,8 @@ const Pack = (() => {
       parts.forEach(pt => {
         const prod = partName(pt, x);
         if(isSet && mp[prod]){ s.made.push({ x, prod }); return; }
-        const key = scent + "|" + prod + (isSet ? "|set" : "");
+        /* One line per customer order: never lump different people's items together. */
+        const key = scent + "|" + prod + (isSet ? "|set" : "") + "|" + (x.cur.no || "") + "|" + (x.cur.cust || "");
         if(!s.lines.has(key)) s.lines.set(key, { key, prod, cat: pt.cat, size: pt.size, set: isSet, qty: 0, rows: [] });
         const l = s.lines.get(key); l.qty += num(x.cur.qty) * (pt.n || 1); l.rows.push(x);
       });
