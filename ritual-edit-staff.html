@@ -1407,7 +1407,7 @@ function ensureSelection(){
   const first = selRows().find(x=>!isShip(x));
   if(first) live().filter(x => isShip(x) && orderKey(x.cur) === orderKey(first.cur)).forEach(x => selIds.add(x.id));
 }
-function selRows(){ return live().filter(x => selIds.has(x.id)).sort((a,b)=>(isPaid(b.cur)?1:0)-(isPaid(a.cur)?1:0) || (a.r??1e9)-(b.r??1e9)); }
+function selRows(){ const sp = x => splitItem(x.cur.item); return live().filter(x => selIds.has(x.id)).sort((a,b)=> (isShip(a)?1:0)-(isShip(b)?1:0) || (sp(a).scent||"￿").localeCompare(sp(b).scent||"￿") || (sp(a).cat||"").localeCompare(sp(b).cat||"") || (a.r??1e9)-(b.r??1e9)); }
 const shipRow = () => selRows().find(isShip);
 function invKey(){ return blank ? blank : selRows().filter(x=>!isShip(x)).map(x=>x.id).sort().join("+"); }
 function meta(){
