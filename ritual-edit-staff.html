@@ -820,16 +820,19 @@ function toast(t){ const el = $("toast"); if(!t){ el.classList.remove("show"); r
 
 /* "Candle - Saffron & Blackcurrant - 240g" -> { cat, scent, size } and a customer-facing title */
 function splitItem(raw){
-  const parts = String(raw||"").trim().split(/\s+-\s+/);
-  if(parts.length < 2) return { cat:"", scent:"", size:"" };
+  let str = String(raw||"").trim(), forWho = "";
+  const fm = str.match(/\s*\(for ([^)]+)\)\s*$/i); if(fm){ forWho = fm[1].trim(); str = str.slice(0, fm.index).trim(); }
+  const parts = str.split(/\s+-\s+/);
+  if(parts.length < 2) return { cat:"", scent:"", size:"", forWho };
   let cat = parts[0], scent = parts[1], size = parts.slice(2).join(" - ");
   if(!size){ const m = scent.match(/^(.*?)\s+(\d+(?:\.\d+)?\s?(?:kg|g|ml|L|l))$/); if(m){ scent = m[1]; size = m[2]; } }
-  return { cat, scent, size };
+  return { cat, scent, size, forWho };
 }
+const withFor = (name, sp) => sp && sp.forWho ? `${name} (for ${sp.forWho})` : name;
 function parseItem(raw){
   const s = splitItem(raw);
   if(!s.cat) return { title: String(raw||"").trim(), sub: "" };
-  return { title: `${s.scent} ${titleCase(s.cat)}`.trim(), sub: s.size };
+  return { title: `${s.scent} ${titleCase(s.cat)}`.trim(), sub: [s.size, s.forWho ? "for " + s.forWho : ""].filter(Boolean).join(" · ") };
 }
 
 /* ---------- rows ---------- */
@@ -1130,7 +1133,7 @@ function openOrder(g){
         x.cur.cust = cust; if(date) x.cur.date = date; x.cur.no = no; x.cur.deliv = deliv;
         x.cur.qty = parseFloat(line.querySelector('[data-k="qty"]').value)||0; x.cur.price = parseFloat(line.querySelector('[data-k="price"]').value)||0;
         const sc = line.querySelector('[data-k="scent"]');
-        if(sc && sc.value.trim()){ const sp = splitItem(x.cur.item); if(nameKey(sc.value) !== nameKey(sp.scent)) x.cur.item = [sp.cat, titleCase(sc.value.trim()), sp.size].filter(Boolean).join(" - "); }
+        if(sc && sc.value.trim()){ const sp = splitItem(x.cur.item); if(nameKey(sc.value) !== nameKey(sp.scent)) x.cur.item = withFor([sp.cat, titleCase(sc.value.trim()), sp.size].filter(Boolean).join(" - "), sp); }
         if(st.pay !== null){
           if(st.pay){ if(!isPaid(x.cur)){ if(st.pay !== "Paid") x.cur.method = st.pay; setStatus(x, true); } else if(!x.cur.method && st.pay !== "Paid") x.cur.method = st.pay; }
           else setStatus(x, false);
