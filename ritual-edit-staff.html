@@ -2436,7 +2436,7 @@ const Pack = (() => {
     rows.forEach(x => { const k = x.cur.no + "|" + x.cur.cust; if(!m.has(k)) m.set(k, { cust:x.cur.cust, no:x.cur.no, q:0, rows:[] }); const w = m.get(k); w.q += num(x.cur.qty) * (qtyMult || 1); w.rows.push(x); });
     const ws = [...m.values()].map(w => ({ ...w, due: deliverBy(w.rows) })).sort((a,b) => timeOr(a.due) - timeOr(b.due));
     return `<span class="mk-whos">${ws.map(w => { const d = dueLabel(w.due);
-      const one = line && ws.length > 1 ? ` <button type="button" class="mk-who-made" data-madewho="${esc(line.key + "\u0001" + (w.no||"") + "\u0001" + (w.cust||""))}" aria-label="Mark ${esc(firstName(w.cust))}'s made">Made</button>` : "";
+      const one = ""; /* per-person Made removed: the line's own Made button covers it */
       return `<span class="mk-who"><b>${esc(firstName(w.cust))}</b> <span class="q">×${fmtNum(w.q)}</span>${w.no?` <span class="mk-no">${esc(w.no)}</span>`:""}${d ? ` <span class="${d.urgent?"mk-late":"mk-due"}">${esc(d.text)}</span>` : ""}${one}</span>`; }).join("")}</span>`;
   }
   /* Lines still to make, after the product, scent and search filters. */
