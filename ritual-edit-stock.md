@@ -9,20 +9,19 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 
 | Shop | Item | Buy | Last price | Est. |
 |---|---|---|---|---|
-| **Homanka** | Ethyl Alcohol 95% 3.5L gallon | 1 | ₱690 | ₱690 |
-| | CAPB (Coco Betaine) 1kg — by 12/14 | 1 | ~₱140 | ~₱140 |
-| | Vegetable Glycerine 1kg | 1 | ~₱196 | ~₱196 |
+| **Homanka** | CAPB (Coco Betaine) 1L — by 12/14 | 1 | ₱182 | ₱182 |
+| | Vegetable Glycerine 250g | 1 | ₱133 | ₱133 |
 | **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
 | | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
-| **Asteria Apothecary** | SLES 70% 1kg — by 12/16 | 1 | ~₱168 | ~₱168 |
+| **Chemscents** | SLES 70% 1kg — by 12/16 | 1 | ~₱160 | ~₱160 |
 | **Essential Basic Needs (EOBN)** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
 | | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
 | | Lux Silver Lid 200ml (for 150g; have 1 spare) | 1 | ₱40 | ₱40 |
 | **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
 | **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
-| | | | **Total** | **₱2,461** |
+| | | | **Total** | **~₱1,792** |
 
-CAPB, SLES and glycerin prices are AK Tinson's. Order CAPB by 12/14 (current CAPB covers only 6 handwash). Order SLES by 12/16 (current SLES covers 20 of 25 handwash).
+Order CAPB by 12/14 (current CAPB covers only 6 handwash). Order SLES by 12/16 (current SLES covers 20 of 25 handwash). Ethanol not needed: ~3.06L left, need 2.35L.
 
 Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are before vouchers and shipping.
 
@@ -59,9 +58,9 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 | Beeswax | 500g | – | – | – |
 | Empty spray bottles | 20 | 27 | 7 | 10 |
 | Room spray boxes | 10 | 18 | 8 | 20 |
-| Ethanol 95% | 0 | 2.4L | 2.4L | 3.5L |
-| Glycerin | ~151g | 248g | 97g | 1kg |
-| CAPB | ~210g | 825g | 615g | 1kg |
+| Ethanol 95% | ~3.06L | 2.35L | – | – |
+| Glycerin | ~151g | 248g | 97g | 250g |
+| CAPB | ~210g | 825g | 615g | 1L |
 | SLES | ~800g | 990g | 190g | 1kg |
 | Phenoxyethanol | ~300ml | 83g | – | – |
 | Polysorbate 20 | ~120ml | 25g | – | – |
