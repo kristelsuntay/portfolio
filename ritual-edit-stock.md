@@ -15,10 +15,11 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | **Homanka** | Ethyl Alcohol 95% 3.5L gallon | 1 | ₱690 | ₱690 |
 | **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
 | | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
-| **Essential Basic Needs** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
-| **EOBN** | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
+| **Essential Basic Needs (EOBN)** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
+| | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
+| | Lux Silver Lid 200ml (for 150g) | 2 | ₱40 | ₱80 |
 | **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
-| | | | **Total** | **₱2,166** |
+| | | | **Total** | **₱2,246** |
 
 Plus fragrance oil (section 2). Prices are before vouchers and shipping.
 
