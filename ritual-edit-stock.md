@@ -22,20 +22,21 @@ Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are befor
 
 ## 2. Fragrance oil needed
 
-**Total: 324g**
+**Total: 334g**
 
 | Scent | Oil | 95g | 150g | Spray | HW | **Need** |
 |---|---|---|---|---|---|---|
 | Lavender & Ylang Ylang | Have ~300g ✓ | 2 | 1 | 9 | 6 | **91g** |
 | Sugar & Peppermint | Candy Cane — have 114.7g ✓ | 1 | – | 5 | 7 | **56g** |
-| Cherry & Sakura | Cherry Blossom — have 100g ✓ | 3 | 1 | 1 | 3 | **47g** |
+| Cherry & Sakura | Cherry Blossom — have 100g ✓ | 3 | 1 | 2 | 3 | **52g** |
 | Spruce & Juniper | Crystal Pine — have 43.3g ✓ (handwash at 2.8g each) | 2 | – | 3 | 5 | **43g** |
 | Undecided scent | Pick scent — **buy 50g** | – | – | 6 | – | **31g** |
 | White Tea & Jasmine | White Tea — have 30g ✓ (last stock) | 1 | – | 2 | 4 | **30g** |
 | Vanilla & Cream | Vanilla — have 8.5g, **buy 50ml** | 1 | – | 1 | – | **12g** |
 | Apple & Cinnamon | Spiced Cinnamon — have ~20g + 100ml ordered 12/10 ✓ | 1 | – | – | – | **7g** |
 | Litchi & Osmanthus | Have ✓ | 1 | – | – | – | **7g** |
-| **TOTAL** | | **12** | **2** | **27** | **25** | **324g** |
+| Orchid & Sea | Sea Salt & Orchid | – | – | 1 | – | **5g** |
+| **TOTAL** | | **12** | **2** | **29** | **25** | **334g** |
 
 Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (Spruce & Juniper handwash 2.8g)
 
@@ -49,7 +50,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 | 150g vessels | 0 | 2 | 2 | 2 |
 | Soy wax | 1.5kg | 1.33kg | – | – |
 | Beeswax | 500g | – | – | – |
-| Empty spray bottles | 20 | 27 | 7 | 10 |
+| Empty spray bottles | 30 | 29 | – | ✓ bought 10 |
 | Room spray boxes | 10 | 18 | 8 | 20 |
 | Ethanol 95% | ~3.06L | 2.35L | – | – |
 | Glycerin | ~151g | 248g | 97g | 250g |
@@ -71,7 +72,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 |---|---|---|
 | 95g candle | 12 | Cherry & Sakura 3 · Spruce & Juniper 2 · Lavender & Ylang Ylang 2 · Apple & Cinnamon 1 · Sugar & Peppermint 1 · White Tea & Jasmine 1 · Vanilla & Cream 1 · Litchi & Osmanthus 1 |
 | 150g candle | 2 | Cherry & Sakura 1 · Lavender & Ylang Ylang 1 |
-| Room spray | 27 | Lavender & Ylang Ylang 9 · Undecided 6 · Sugar & Peppermint 5 · Spruce & Juniper 3 · White Tea & Jasmine 2 · Cherry & Sakura 1 · Vanilla & Cream 1 |
+| Room spray | 29 | Lavender & Ylang Ylang 9 · Undecided 6 · Sugar & Peppermint 5 · Spruce & Juniper 3 · White Tea & Jasmine 2 · Cherry & Sakura 2 · Vanilla & Cream 1 · Orchid & Sea 1 |
 | Handwash | 25 | Sugar & Peppermint 7 · Lavender & Ylang Ylang 6 · Spruce & Juniper 5 · White Tea & Jasmine 4 · Cherry & Sakura 3 |
 
 ---
@@ -82,8 +83,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 |---|---|---|
 | 150g candle | Vanilla & Cream | 1 |
 | Handwash | Apple & Cinnamon | 1 |
-| Room spray (new) | Orchid & Sea | 5 |
-| Room spray (new) | Apple & Cinnamon | 5 |
+| Room spray (new) | Apple & Cinnamon | 2 |
 | Room spray (old) | Pine & Cedar | 1 |
 | Room spray (old) | Apple & Cinnamon | 1 |
 | Room spray (old) | Litchi & Osmanthus | 1 |
