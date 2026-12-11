@@ -10,11 +10,11 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | Shop | Item | Buy | Last price | Est. |
 |---|---|---|---|---|
 | **Homanka** | Ethyl Alcohol 95% 3.5L gallon | 1 | ₱690 | ₱690 |
-| | CAPB (Coco Betaine) 1kg — AK Tinson on vacation | 1 | ~₱140 | ~₱140 |
-| | Vegetable Glycerine 1kg — AK Tinson on vacation | 1 | ~₱196 | ~₱196 |
+| | CAPB (Coco Betaine) 1kg — by 12/14 | 1 | ~₱140 | ~₱140 |
+| | Vegetable Glycerine 1kg | 1 | ~₱196 | ~₱196 |
 | **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
 | | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
-| **Asteria Apothecary** | SLES 70% 1kg — Homanka has none; order by 12/16 | 1 | ~₱168 | ~₱168 |
+| **Asteria Apothecary** | SLES 70% 1kg — by 12/16 | 1 | ~₱168 | ~₱168 |
 | **Essential Basic Needs (EOBN)** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
 | | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
 | | Lux Silver Lid 200ml (for 150g; have 1 spare) | 1 | ₱40 | ₱40 |
