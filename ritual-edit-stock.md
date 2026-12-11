@@ -7,7 +7,7 @@ Covers all pending orders due 12/15–12/20 (the 12/12 pickup is packed and not 
 
 ## 1. Fragrance oil needed
 
-**Total: 326g** (370g if the 4 ⚠ candles in section 6 aren't made)
+**Total: 326g**
 
 | Scent | Oil | 95g candle | 150g candle | Spray | Handwash | **Grams** |
 |---|---|---|---|---|---|---|
@@ -21,8 +21,6 @@ Covers all pending orders due 12/15–12/20 (the 12/12 pickup is packed and not 
 | Litchi & Osmanthus | ? check | 1 | – | – | – | **7** |
 | **TOTAL** | | **12** | **2** | **27** | **25** | **326** |
 
-If ⚠ candles aren't made: Lavender & Ylang Ylang +22g, Sugar & Peppermint +14g, Orchid & Sea +7g = **+43g**.
-
 Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g
 
 ---
@@ -31,8 +29,8 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g
 
 | Item | Short | Buy | Shop (last price) |
 |---|---|---|---|
-| 95g jar (100ml frosted w/ lid) | 4 | 4 (7 if ⚠) | Essential Basic Needs (₱41) |
-| 150g vessel 200ml | 2 | 2 (4 if ⚠) — check silver lids | EOBN (₱53) |
+| 95g jar (100ml frosted w/ lid) | 4 | 4 | Essential Basic Needs (₱41) |
+| 150g vessel 200ml | 2 | 2 — check silver lids | EOBN (₱53) |
 | Spray bottle 100ml black | 7 | 10 | Soap-a-Holic (₱25) |
 | Room spray box 100ml | 8 | 20 | Soap-a-Holic (₱14.50) |
 | Ethanol 95% | ~2.4L | 1 gallon 3.5L | Homanka (₱690) |
@@ -106,10 +104,3 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g
 | Room spray 100ml | Cherry & Sakura | 1 |
 | **Total** | | **8** |
 
----
-
-## 6. ⚠ Marked made in the Sales Log but not on the shelf
-Check if these are set aside. If not, they still need making.
-- Orchid & Sea 95g candle ×1
-- Sugar & Peppermint 95g candle ×2
-- Lavender & Ylang Ylang 150g candle ×2
