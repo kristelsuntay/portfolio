@@ -31,7 +31,7 @@ Plus fragrance oil (section 2). Prices are before vouchers and shipping.
 
 | Scent | Oil | 95g | 150g | Spray | HW | **Need** |
 |---|---|---|---|---|---|---|
-| Lavender & Ylang Ylang | — | 2 | 1 | 9 | 6 | **91g** |
+| Lavender & Ylang Ylang | Have ~300g ✓ | 2 | 1 | 9 | 6 | **91g** |
 | Sugar & Peppermint | Candy Cane | 1 | – | 5 | 7 | **56g** |
 | Cherry & Sakura | Cherry Blossom | 3 | 1 | 1 | 3 | **47g** |
 | Spruce & Juniper | Crystal Pine | 2 | – | 3 | 5 | **46g** |
