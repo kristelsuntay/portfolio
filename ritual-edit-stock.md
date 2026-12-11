@@ -9,10 +9,10 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 
 | Shop | Item | Buy | Last price | Est. |
 |---|---|---|---|---|
-| **AK Tinson** | CAPB (Coco Betaine) 1kg | 1 | ₱140 | ₱140 |
-| | SLES 70% 1kg | 1 | ₱168 | ₱168 |
-| | Vegetable Glycerine USP 1kg | 1 | ₱196 | ₱196 |
 | **Homanka** | Ethyl Alcohol 95% 3.5L gallon | 1 | ₱690 | ₱690 |
+| | CAPB (Coco Betaine) 1kg — AK Tinson on vacation | 1 | ~₱140 | ~₱140 |
+| | SLES 70% 1kg — AK Tinson on vacation | 1 | ~₱168 | ~₱168 |
+| | Vegetable Glycerine 1kg — AK Tinson on vacation | 1 | ~₱196 | ~₱196 |
 | **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
 | | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
 | **Essential Basic Needs (EOBN)** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
@@ -21,6 +21,8 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
 | **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
 | | | | **Total** | **₱2,461** |
+
+CAPB, SLES and glycerin prices are AK Tinson's; check Homanka's price (backup: Asteria). Order by 12/14 — current CAPB only covers 6 handwash (Alan + Carina).
 
 Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are before vouchers and shipping.
 
