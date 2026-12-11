@@ -40,6 +40,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g
 | SLES 70% | ~190g | 1kg | AK Tinson (₱168) |
 | Glycerin | ~97g | 1kg | AK Tinson (₱196) |
 | Regular paper bag 15 x 6 x 20cm | 11 | 15 | TBox (₱10.80) |
+| FO White Tea (for White Tea & Jasmine) | ~30g | 30ml (100ml for spare) — order by 12/12 | Asteria (₱269 / ₱600) |
 
 ---
 
