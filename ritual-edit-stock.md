@@ -11,10 +11,10 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 |---|---|---|---|---|
 | **Homanka** | Ethyl Alcohol 95% 3.5L gallon | 1 | ₱690 | ₱690 |
 | | CAPB (Coco Betaine) 1kg — AK Tinson on vacation | 1 | ~₱140 | ~₱140 |
-| | SLES 70% 1kg — AK Tinson on vacation | 1 | ~₱168 | ~₱168 |
 | | Vegetable Glycerine 1kg — AK Tinson on vacation | 1 | ~₱196 | ~₱196 |
 | **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
 | | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
+| **Asteria Apothecary** | SLES 70% 1kg — Homanka has none; order by 12/16 | 1 | ~₱168 | ~₱168 |
 | **Essential Basic Needs (EOBN)** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
 | | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
 | | Lux Silver Lid 200ml (for 150g; have 1 spare) | 1 | ₱40 | ₱40 |
@@ -22,7 +22,7 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
 | | | | **Total** | **₱2,461** |
 
-CAPB, SLES and glycerin prices are AK Tinson's; check Homanka's price (backup: Asteria). Order by 12/14 — current CAPB only covers 6 handwash (Alan + Carina).
+CAPB, SLES and glycerin prices are AK Tinson's. Order CAPB by 12/14 (current CAPB covers only 6 handwash). Order SLES by 12/16 (current SLES covers 20 of 25 handwash).
 
 Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are before vouchers and shipping.
 
