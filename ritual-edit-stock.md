@@ -19,7 +19,8 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
 | | Lux Silver Lid 200ml (for 150g) | 2 | ₱40 | ₱80 |
 | **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
-| | | | **Total** | **₱2,246** |
+| **Asteria** | FO Crystal Pine 30ml (Spruce & Juniper) — by 12/16 | 1 | ₱279 | ₱279 |
+| | | | **Total** | **₱2,525** |
 
 Plus fragrance oil (section 2). Prices are before vouchers and shipping.
 
@@ -34,11 +35,11 @@ Plus fragrance oil (section 2). Prices are before vouchers and shipping.
 | Lavender & Ylang Ylang | Have ~300g ✓ | 2 | 1 | 9 | 6 | **91g** |
 | Sugar & Peppermint | Candy Cane — have 114.7g ✓ | 1 | – | 5 | 7 | **56g** |
 | Cherry & Sakura | Cherry Blossom — have 100g ✓ | 3 | 1 | 1 | 3 | **47g** |
-| Spruce & Juniper | Crystal Pine | 2 | – | 3 | 5 | **46g** |
+| Spruce & Juniper | Crystal Pine — have ~30g, **short 16g** | 2 | – | 3 | 5 | **46g** |
 | Undecided scent | — | – | – | 6 | – | **31g** |
 | White Tea & Jasmine | White Tea (have 30g, last stock) | 1 | – | 2 | 4 | **30g** |
 | Vanilla & Cream | Vanilla | 1 | – | 1 | – | **12g** |
-| Apple & Cinnamon | Spiced Cinnamon | 1 | – | – | – | **7g** |
+| Apple & Cinnamon | Spiced Cinnamon — have ~20g ✓ | 1 | – | – | – | **7g** |
 | Litchi & Osmanthus | — | 1 | – | – | – | **7g** |
 | **TOTAL** | | **12** | **2** | **27** | **25** | **326g** |
 
