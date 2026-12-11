@@ -17,10 +17,10 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
 | **Essential Basic Needs (EOBN)** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
 | | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
-| | Lux Silver Lid 200ml (for 150g) | 2 | ₱40 | ₱80 |
+| | Lux Silver Lid 200ml (for 150g; have 1 spare) | 1 | ₱40 | ₱40 |
 | **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
 | **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
-| | | | **Total** | **₱2,501** |
+| | | | **Total** | **₱2,461** |
 
 Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are before vouchers and shipping.
 
