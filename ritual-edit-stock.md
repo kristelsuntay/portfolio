@@ -20,7 +20,8 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | | Lux Silver Lid 200ml (for 150g) | 2 | ₱40 | ₱80 |
 | **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
 | **Asteria** | FO Crystal Pine 30ml (Spruce & Juniper) — by 12/16 | 1 | ₱279 | ₱279 |
-| | | | **Total** | **₱2,525** |
+| **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
+| | | | **Total** | **₱2,780** |
 
 Plus fragrance oil (section 2). Prices are before vouchers and shipping.
 
@@ -38,7 +39,7 @@ Plus fragrance oil (section 2). Prices are before vouchers and shipping.
 | Spruce & Juniper | Crystal Pine — have ~30g, **short 16g** | 2 | – | 3 | 5 | **46g** |
 | Undecided scent | — | – | – | 6 | – | **31g** |
 | White Tea & Jasmine | White Tea (have 30g, last stock) | 1 | – | 2 | 4 | **30g** |
-| Vanilla & Cream | Vanilla | 1 | – | 1 | – | **12g** |
+| Vanilla & Cream | Vanilla — have 8.5g, **short 3.6g** | 1 | – | 1 | – | **12g** |
 | Apple & Cinnamon | Spiced Cinnamon — have ~20g ✓ | 1 | – | – | – | **7g** |
 | Litchi & Osmanthus | — | 1 | – | – | – | **7g** |
 | **TOTAL** | | **12** | **2** | **27** | **25** | **326g** |
