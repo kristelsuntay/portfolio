@@ -1,99 +1,96 @@
 # The Ritual Edit — Stock & Order Plan
 
-**Last counted:** 12/11/2026
-Covers all pending orders due 12/15–12/20 (the 12/12 pickup is packed and not counted).
+**Updated:** 12/11/2026
+Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to the soonest orders and marked made.
 
 ---
 
-## 1. Fragrance oil needed
+## 1. Shopping list (by shop)
+
+| Shop | Item | Buy | Last price | Est. |
+|---|---|---|---|---|
+| **AK Tinson** | CAPB (Coco Betaine) 1kg | 1 | ₱140 | ₱140 |
+| | SLES 70% 1kg | 1 | ₱168 | ₱168 |
+| | Vegetable Glycerine USP 1kg | 1 | ₱196 | ₱196 |
+| **Homanka** | Ethyl Alcohol 95% 3.5L gallon | 1 | ₱690 | ₱690 |
+| **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
+| | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
+| **Essential Basic Needs** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
+| **EOBN** | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
+| **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
+| | | | **Total** | **₱2,166** |
+
+Plus fragrance oil (section 2). Prices are before vouchers and shipping.
+
+---
+
+## 2. Fragrance oil needed
 
 **Total: 326g**
 
-| Scent | Oil | 95g candle | 150g candle | Spray | Handwash | **Grams** |
+| Scent | Oil | 95g | 150g | Spray | HW | **Need** |
 |---|---|---|---|---|---|---|
-| Lavender & Ylang Ylang | ? check | 2 | 1 | 9 | 6 | **91** |
-| Undecided scent (Grace, was White Tea & Jasmine) | ? pick scent | – | – | 6 | – | **31** |
-| White Tea & Jasmine | White Tea (Asteria) — have 30g, last stock | 1 | – | 2 | 4 | **30** |
-| Sugar & Peppermint | Candy Cane | 1 | – | 5 | 7 | **56** |
-| Cherry & Sakura | Cherry Blossom (EOBN) | 3 | 1 | 1 | 3 | **47** |
-| Spruce & Juniper | Crystal Pine (Asteria) | 2 | – | 3 | 5 | **46** |
-| Vanilla & Cream | Vanilla (Candle Co) | 1 | – | 1 | – | **12** |
-| Apple & Cinnamon | Spiced Cinnamon | 1 | – | – | – | **7** |
-| Litchi & Osmanthus | ? check | 1 | – | – | – | **7** |
-| **TOTAL** | | **12** | **2** | **27** | **25** | **326** |
+| Lavender & Ylang Ylang | — | 2 | 1 | 9 | 6 | **91g** |
+| Sugar & Peppermint | Candy Cane | 1 | – | 5 | 7 | **56g** |
+| Cherry & Sakura | Cherry Blossom | 3 | 1 | 1 | 3 | **47g** |
+| Spruce & Juniper | Crystal Pine | 2 | – | 3 | 5 | **46g** |
+| Undecided scent | — | – | – | 6 | – | **31g** |
+| White Tea & Jasmine | White Tea (have 30g, last stock) | 1 | – | 2 | 4 | **30g** |
+| Vanilla & Cream | Vanilla | 1 | – | 1 | – | **12g** |
+| Apple & Cinnamon | Spiced Cinnamon | 1 | – | – | – | **7g** |
+| Litchi & Osmanthus | — | 1 | – | – | – | **7g** |
+| **TOTAL** | | **12** | **2** | **27** | **25** | **326g** |
 
 Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g
 
 ---
 
-## 2. Order list
+## 3. Supplies: have vs need
 
-| Item | Short | Buy | Shop (last price) |
-|---|---|---|---|
-| 95g jar (100ml frosted w/ lid) | 4 | 4 | Essential Basic Needs (₱41) |
-| 150g vessel 200ml | 2 | 2 — check silver lids | EOBN (₱53) |
-| Spray bottle 100ml black | 7 | 10 | Soap-a-Holic (₱25) |
-| Room spray box 100ml | 8 | 20 | Soap-a-Holic (₱14.50) |
-| Ethanol 95% | ~2.4L | 1 gallon 3.5L | Homanka (₱690) |
-| CAPB | ~615g | 1kg | AK Tinson (₱140) |
-| SLES 70% | ~190g | 1kg | AK Tinson (₱168) |
-| Glycerin | ~97g | 1kg | AK Tinson (₱196) |
-| Regular paper bag 15 x 6 x 20cm | 11 | 15 | TBox (₱10.80) |
-| FO for Grace's undecided scent | ~31g | 50g once scent is picked — order by 12/12 | – |
-
----
-
-## 3. Supplies on hand vs needed
-
-| Supply | Have | Need | Short |
-|---|---|---|---|
-| 95g jars | 8 | 12 | **4** |
-| 150g jars | 0 | 2 | **2** |
-| Soy wax | 1.5kg | 1.33kg | – (tight) |
-| Beeswax | 500g | – | – |
-| Empty spray bottles | 20 | 27 | **7** |
-| Room spray boxes | 10 | 18 | **8** |
-| Ethanol 95% | ~0 | ~2.4L | **~2.4L** |
-| Glycerin | 120ml (~151g) | 248g | **~97g** |
-| CAPB | 200ml (~210g) | 825g | **~615g** |
-| SLES | ~800g | 990g | **~190g** |
-| Phenoxyethanol | ~300ml | 83g | – |
-| Polysorbate 20 | ~120ml | 25g | – |
-| Set paper bags | 31 | 25 | – |
-| Regular paper bags 15cm | 7 | 18 | **11** |
-| 150g candle boxes | 94 | 7 | – |
-| Mailer boxes | 7 | – | – |
+| Supply | Have | Need | Short | Buy |
+|---|---|---|---|---|
+| 95g jars | 8 | 12 | 4 | 4 |
+| 150g vessels | 0 | 2 | 2 | 2 |
+| Soy wax | 1.5kg | 1.33kg | – | – |
+| Beeswax | 500g | – | – | – |
+| Empty spray bottles | 20 | 27 | 7 | 10 |
+| Room spray boxes | 10 | 18 | 8 | 20 |
+| Ethanol 95% | 0 | 2.4L | 2.4L | 3.5L |
+| Glycerin | ~151g | 248g | 97g | 1kg |
+| CAPB | ~210g | 825g | 615g | 1kg |
+| SLES | ~800g | 990g | 190g | 1kg |
+| Phenoxyethanol | ~300ml | 83g | – | – |
+| Polysorbate 20 | ~120ml | 25g | – | – |
+| Set paper bags | 31 | 25 | – | – |
+| Regular paper bags 15cm | 7 | 18 | 11 | 15 |
+| 150g candle boxes | 94 | 7 | – | – |
+| Mailer boxes | 7 | – | – | – |
+| 300ml pump bottles | not counted | 25 | – | – |
 
 ---
 
-## 4. Still to make (after shelf stock)
+## 4. Still to make
 
-| 95g candle | 150g candle | Room spray | Handwash |
-|---|---|---|---|
-| 12 | 2 | 27 | 25 |
+| Product | Qty | By scent |
+|---|---|---|
+| 95g candle | 12 | Cherry & Sakura 3 · Spruce & Juniper 2 · Lavender & Ylang Ylang 2 · Apple & Cinnamon 1 · Sugar & Peppermint 1 · White Tea & Jasmine 1 · Vanilla & Cream 1 · Litchi & Osmanthus 1 |
+| 150g candle | 2 | Cherry & Sakura 1 · Lavender & Ylang Ylang 1 |
+| Room spray | 27 | Lavender & Ylang Ylang 9 · Undecided 6 · Sugar & Peppermint 5 · Spruce & Juniper 3 · White Tea & Jasmine 2 · Cherry & Sakura 1 · Vanilla & Cream 1 |
+| Handwash | 25 | Sugar & Peppermint 7 · Lavender & Ylang Ylang 6 · Spruce & Juniper 5 · White Tea & Jasmine 4 · Cherry & Sakura 3 |
 
 ---
 
-## 5. On the shelf
+## 5. Spare on the shelf (no order)
 
-| Item | Scent | Qty | No label |
-|---|---|---|---|
-| 95g candle | Cherry & Sakura | 1 | |
-| 95g candle | Sugar & Peppermint | 1 | |
-| 150g candle | Sugar & Peppermint | 2 | |
-| 150g candle | Orchid & Sea | 1 | |
-| 150g candle | Vanilla & Cream | 1 | |
-| Handwash | Vanilla & Cream | 1 | |
-| Handwash | Cherry & Sakura | 1 | |
-| Handwash | Orchid & Sea | 3 | 1 |
-| Handwash | Apple & Cinnamon | 4 | 4 |
-| Room spray (new) | Orchid & Sea | 6 | 1 |
-| Room spray (new) | Spruce & Juniper | 4 | 1 |
-| Room spray (new) | Apple & Cinnamon | 5 | |
-| Room spray (new) | Cherry & Sakura | 2 | 1 |
-| Room spray (old) | Pine & Cedar | 1 | |
-| Room spray (old) | Apple & Cinnamon | 1 | |
-| Room spray (old) | Litchi & Osmanthus | 1 | |
+| Item | Scent | Qty |
+|---|---|---|
+| 150g candle | Vanilla & Cream | 1 |
+| Handwash | Apple & Cinnamon | 1 |
+| Room spray (new) | Orchid & Sea | 5 |
+| Room spray (new) | Apple & Cinnamon | 5 |
+| Room spray (old) | Pine & Cedar | 1 |
+| Room spray (old) | Apple & Cinnamon | 1 |
+| Room spray (old) | Litchi & Osmanthus | 1 |
 
 ### Labels to print
 | Product | Scent | Qty |
@@ -104,4 +101,3 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g
 | Room spray 100ml | Spruce & Juniper | 1 |
 | Room spray 100ml | Cherry & Sakura | 1 |
 | **Total** | | **8** |
-
