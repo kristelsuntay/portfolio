@@ -33,7 +33,7 @@ Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are befor
 | Undecided scent | Pick scent — **buy 50g** | – | – | 6 | – | **31g** |
 | White Tea & Jasmine | White Tea — have 30g ✓ (last stock) | 1 | – | 2 | 4 | **30g** |
 | Vanilla & Cream | Vanilla — have 8.5g, **buy 50ml** | 1 | – | 1 | – | **12g** |
-| Apple & Cinnamon | Spiced Cinnamon — have ~20g ✓ | 1 | – | – | – | **7g** |
+| Apple & Cinnamon | Spiced Cinnamon — have ~20g + 100ml ordered 12/10 ✓ | 1 | – | – | – | **7g** |
 | Litchi & Osmanthus | Have ✓ | 1 | – | – | – | **7g** |
 | **TOTAL** | | **12** | **2** | **27** | **25** | **324g** |
 
