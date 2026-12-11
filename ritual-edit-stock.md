@@ -9,8 +9,6 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 
 | Shop | Item | Buy | Last price | Est. |
 |---|---|---|---|---|
-| **Homanka** | CAPB (Coco Betaine) 1L — by 12/14 | 1 | ₱182 | ₱182 |
-| | Vegetable Glycerine 250g | 1 | ₱133 | ₱133 |
 | **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
 | | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
 | **Chemscents** | SLES 70% 1kg — by 12/16 | 1 | ~₱160 | ~₱160 |
@@ -19,9 +17,11 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | | Lux Silver Lid 200ml (for 150g; have 1 spare) | 1 | ₱40 | ₱40 |
 | **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
 | **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
-| | | | **Total** | **~₱1,792** |
+| | | | **Total** | **~₱1,477** |
 
-Order CAPB by 12/14 (current CAPB covers only 6 handwash). Order SLES by 12/16 (current SLES covers 20 of 25 handwash). Ethanol not needed: ~3.06L left, need 2.35L.
+✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276)
+
+Order SLES by 12/16 (current SLES covers 20 of 25 handwash). Ethanol not needed: ~3.06L left, need 2.35L.
 
 Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are before vouchers and shipping.
 
