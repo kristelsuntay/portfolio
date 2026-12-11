@@ -9,17 +9,15 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 
 | Shop | Item | Buy | Last price | Est. |
 |---|---|---|---|---|
-| **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
-| | White rectangular box 100ml | 20 | ₱14.50 | ₱290 |
 | **Chemscents** | SLES 70% 1kg — by 12/16 | 1 | ~₱160 | ~₱160 |
 | **Essential Basic Needs (EOBN)** | Frosted clear jar w/ silver lid 100ml (95g) | 4 | ₱41 | ₱164 |
 | | Frosted clear vessel 200ml (150g) | 2 | ₱53 | ₱106 |
 | | Lux Silver Lid 200ml (for 150g; have 1 spare) | 1 | ₱40 | ₱40 |
 | **TBox** | Bordered paper bag 15 x 6 x 20cm | 15 | ₱10.80 | ₱162 |
 | **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
-| | | | **Total** | **~₱1,477** |
+| | | | **Total** | **~₱937** |
 
-✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276)
+✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459)
 
 Order SLES by 12/16 (current SLES covers 20 of 25 handwash). Ethanol not needed: ~3.06L left, need 2.35L.
 
