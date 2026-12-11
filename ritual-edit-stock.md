@@ -12,7 +12,8 @@ Covers all pending orders due 12/15–12/20 (the 12/12 pickup is packed and not 
 | Scent | Oil | 95g candle | 150g candle | Spray | Handwash | **Grams** |
 |---|---|---|---|---|---|---|
 | Lavender & Ylang Ylang | ? check | 2 | 1 | 9 | 6 | **91** |
-| White Tea & Jasmine | White Tea (Asteria) | 1 | – | 8 | 4 | **61** |
+| Undecided scent (Grace, was White Tea & Jasmine) | ? pick scent | – | – | 6 | – | **31** |
+| White Tea & Jasmine | White Tea (Asteria) — have 30g, last stock | 1 | – | 2 | 4 | **30** |
 | Sugar & Peppermint | Candy Cane | 1 | – | 5 | 7 | **56** |
 | Cherry & Sakura | Cherry Blossom (EOBN) | 3 | 1 | 1 | 3 | **47** |
 | Spruce & Juniper | Crystal Pine (Asteria) | 2 | – | 3 | 5 | **46** |
@@ -38,7 +39,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g
 | SLES 70% | ~190g | 1kg | AK Tinson (₱168) |
 | Glycerin | ~97g | 1kg | AK Tinson (₱196) |
 | Regular paper bag 15 x 6 x 20cm | 11 | 15 | TBox (₱10.80) |
-| FO White Tea (for White Tea & Jasmine) | ~30g | 30ml (100ml for spare) — order by 12/12 | Asteria (₱269 / ₱600) |
+| FO for Grace's undecided scent | ~31g | 50g once scent is picked — order by 12/12 | – |
 
 ---
 
