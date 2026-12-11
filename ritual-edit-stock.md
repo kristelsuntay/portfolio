@@ -9,13 +9,12 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 
 | Shop | Item | Buy | Last price | Est. |
 |---|---|---|---|---|
-| **Chemscents** | SLES 70% 1kg — by 12/16 | 1 | ~₱160 | ~₱160 |
 | **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
-| | | | **Total** | **~₱415** |
+| | | | **Total** | **₱255** |
 
-✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459) · 4 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱434; 2 vessels + 1 lid extra, min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171)
+✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459) · 4 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱434; 2 vessels + 1 lid extra, min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147, arrives 12/12–12/16)
 
-Order SLES by 12/16 (current SLES covers 20 of 25 handwash). Ethanol not needed: ~3.06L left, need 2.35L.
+Ethanol not needed: ~3.06L left, need 2.35L.
 
 Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are before vouchers and shipping.
 
