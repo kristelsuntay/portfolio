@@ -30,7 +30,7 @@ Finished products on the shelf (made, not yet assigned or handed over).
 |---|---|---|
 | Orchid & Sea | 6 | 1 |
 | Spruce & Juniper | 4 | 1 |
-| Apple & Cinnamon | 4 (or 5? to confirm) | – |
+| Apple & Cinnamon | 5 | – |
 | Cherry & Sakura | 2 | 1 |
 
 ## Room spray — 100ml, old bottles
