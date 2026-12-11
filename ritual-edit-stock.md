@@ -10,11 +10,10 @@ Covers all pending orders due 12/15–12/20. Shelf stock is already assigned to 
 | Shop | Item | Buy | Last price | Est. |
 |---|---|---|---|---|
 | **Chemscents** | SLES 70% 1kg — by 12/16 | 1 | ~₱160 | ~₱160 |
-| **TBox** | Bordered paper bag 15 x 6 x 20cm | 6 | ₱10.80 | ₱65 |
 | **The Candle Co PH** | FO Vanilla 50ml (Vanilla & Cream) — by 12/15 | 1 | ₱255 | ₱255 |
-| | | | **Total** | **~₱480** |
+| | | | **Total** | **~₱415** |
 
-✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459) · 4 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱434; 2 vessels + 1 lid extra, min. order)
+✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459) · 4 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱434; 2 vessels + 1 lid extra, min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171)
 
 Order SLES by 12/16 (current SLES covers 20 of 25 handwash). Ethanol not needed: ~3.06L left, need 2.35L.
 
@@ -60,7 +59,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 | Phenoxyethanol | ~300ml | 83g | – | – |
 | Polysorbate 20 | ~120ml | 25g | – | – |
 | Paper bags 22 x 10 x 18 (sets + 150g in mailer) | 31 | 30 | – | – |
-| Paper bags 15 x 6 x 20 (loose 95g, 150g in new box, loose handwash) | 7 | 13 | 6 | 6 |
+| Paper bags 15 x 6 x 20 (loose 95g, 150g in new box, loose handwash) | 17 | 13 | – | ✓ bought 10 |
 | Mailer boxes | 7 | 5 | – | – |
 | 150g candle boxes (new) | 94 | 2 | – | – |
 | 300ml pump bottles | not counted | 25 | – | – |
