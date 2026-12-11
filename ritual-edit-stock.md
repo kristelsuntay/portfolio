@@ -40,7 +40,7 @@ Plus fragrance oil (section 2). Prices are before vouchers and shipping.
 | White Tea & Jasmine | White Tea (have 30g, last stock) | 1 | – | 2 | 4 | **30g** |
 | Vanilla & Cream | Vanilla — have 8.5g, **short 3.6g** | 1 | – | 1 | – | **12g** |
 | Apple & Cinnamon | Spiced Cinnamon — have ~20g ✓ | 1 | – | – | – | **7g** |
-| Litchi & Osmanthus | — | 1 | – | – | – | **7g** |
+| Litchi & Osmanthus | Have ✓ | 1 | – | – | – | **7g** |
 | **TOTAL** | | **12** | **2** | **27** | **25** | **326g** |
 
 Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g
