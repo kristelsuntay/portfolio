@@ -86,6 +86,19 @@ Done 12/12: Lavender & Ylang Ylang 9, Spruce & Juniper 5.
 - DPG 1.8g
 - Water 45g
 
+## Sugar & Peppermint (Candy Cane oil): no water
+
+This oil turns milky as soon as water goes in (ouzo effect). It stays clear in pure ethanol, so the oil itself is fine. Make this scent with no water.
+
+| Per bottle | |
+|---|---|
+| Ethanol 95% | 85g |
+| Oil | 5.1g |
+| DPG | 0.9g |
+| **Fill** | **91g** |
+
+About ₱6 more per bottle in ethanol. It dries a little faster, and the scent is the same.
+
 ## Test every new scent first
 
 1. Make 100 g with the formula above.
