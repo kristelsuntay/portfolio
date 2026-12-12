@@ -1679,6 +1679,14 @@ $("resetSettings").addEventListener("click", () => {
 });
 
 const fmtPct = p => (Math.round(p*100)/100).toString();
+/* Candle sizes go by name on the summary: 95g = Petite, 150g = Standard. Other sizes keep their weight. */
+const CANDLE_SIZES = { "95g": "Petite", "150g": "Standard" };
+function sizeNames(title, sub){
+  return String(sub||"").split("\n").map(l => {
+    const isCandle = /candle/i.test(l) || (!/[a-z]{3,}/i.test(l.replace(/\d+(?:\.\d+)?\s*g\b/gi,"")) && /candle/i.test(title));
+    return isCandle ? l.replace(/\b(\d+(?:\.\d+)?)\s*g\b/gi, (m, n) => CANDLE_SIZES[n + "g"] || m) : l;
+  }).join("\n");
+}
 let paperTimer;
 function renderPaper(){ clearTimeout(paperTimer); paperTimer = setTimeout(drawPaper, 16); }
 /* Same product, same price, same paid state -> one printed line with the qty added up (names of who it's for are combined). */
@@ -1714,7 +1722,7 @@ function drawPaper(){
   const pcts = items.map(i => i.pct || 0);
   const wholePct = items.length && pcts.every(p => p > 0) && Math.max(...pcts) - Math.min(...pcts) < 0.05 ? pcts.reduce((a,b) => a+b, 0) / pcts.length : null;
   const row = it => { const g = it.qty*it.price, d = wholePct ? 0 : (it.disc||0);
-    return `<tr><td class="d"><div class="t">${esc(it.title)}</div>${it.sub?`<div class="s">${String(it.sub).split("\n").map(l=>`<div>${esc(l)}</div>`).join("")}</div>`:""}${d>0?`<div class="dl">${fmtPct(it.pct)}% off · −${money(d)}</div>`:""}</td>
+    return `<tr><td class="d"><div class="t">${esc(it.title)}</div>${it.sub?`<div class="s">${sizeNames(it.title, it.sub).split("\n").map(l=>`<div>${esc(l)}</div>`).join("")}</div>`:""}${d>0?`<div class="dl">${fmtPct(it.pct)}% off · −${money(d)}</div>`:""}</td>
     <td class="q">${it.qty}</td><td class="n">${money(it.price)}</td><td class="n">${d>0?`<span class="was">${money(g)}</span>${money(g-d)}`:money(g)}</td></tr>`; };
   const pi = items.filter(i=>i.paid), ui = items.filter(i=>!i.paid);
   const trs = [], sec = l => `<tr class="p-sec"><td colspan="4">${l}</td></tr>`;
@@ -1794,7 +1802,7 @@ function drawPhone(){
   const row = it => { const g = it.qty*it.price, d = wholePct ? 0 : (it.disc||0);
     /* Sizes written the house way: number and unit together, lower case (95g, 300ml, 1L). */
     const sizeFmt = l => l.replace(/(\d+(?:\.\d+)?)\s*(kg|g|ml)\b/gi, (_, n, u) => n + u.toLowerCase()).replace(/(\d+(?:\.\d+)?)\s*l\b/gi, "$1L");
-    const lines = String(it.sub||"").split("\n").filter(Boolean).map(sizeFmt);
+    const lines = sizeNames(it.title, String(it.sub||"").split("\n").map(sizeFmt).join("\n")).split("\n").filter(Boolean);
     return `<div class="ph-row"><div>${esc(it.title)}${lines.length ? `<div class="s">${lines.map(esc).join("<br>")}</div>` : ""}${d>0?`<div class="dl">${fmtPct(it.pct)}% off</div>`:""}</div>
       <div class="q">${it.qty}</div><div class="a">${d>0?`<span class="was">${money(g)}</span>${money(g-d)}`:money(g)}</div></div>`; };
   const pi = items.filter(i=>i.paid), ui = items.filter(i=>!i.paid), sec = l => `<div class="ph-sec">${l}</div>`;
