@@ -51,28 +51,50 @@ Oil per bottle follows the current plan: 5.1g (Spruce & Juniper 4.7g, Vanilla & 
 | Vanilla & Cream | 1 | 63g | 3.5g | 0.9g | 22.5g | 89.9g | 89.9g |
 | **Total** | **20** | **1,260g** | | | **450g** | | |
 
-### Quick version: magnetic stirrer, highest count first
+### How to make it
 
-Put the jar with the stir bar on the scale and press **tare** once. Pour each ingredient until the scale shows the number. Don't tare again between ingredients.
+1. Tare. Add ethanol.
+2. Tare. Add oil.
+3. Tare. Add DPG.
+4. Stir 2 min.
+5. Add water slowly while stirring. Stir 3 min.
+6. Fill each bottle to 91g.
+7. Wipe jar and stir bar. Next scent.
 
-| Order | Scent | Bottles | Ethanol to | Oil to | DPG to | Water to |
-|---|---|---|---|---|---|---|
-| 1 | Lavender & Ylang Ylang | 9 | 567g | 612.9g | 621g | 823.5g |
-| 2 | Spruce & Juniper | 5 | 315g | 338.5g | 343g | 455.5g |
-| 3 | Sugar & Peppermint | 3 | 189g | 204.3g | 207g | 274.5g |
-| 4 | Cherry & Sakura | 2 | 126g | 136.2g | 138g | 183g |
-| 5 | Vanilla & Cream | 1 | 63g | 66.5g | 67.4g | 89.9g |
+### 1. Lavender & Ylang Ylang: 9 bottles
 
-For each scent:
+- Ethanol 567g
+- Oil 45.9g
+- DPG 8.1g
+- Water 202.5g
 
-1. Weigh the ethanol, oil and DPG into the jar.
-2. Stir on the magnetic stirrer for **2 min** on medium. You want a small dip in the middle, not splashing.
-3. Keep it stirring and pour the water in **slowly**. Stir **3 min** more.
-4. Cover the jar loosely (lid or cling film) while it stirs, so the ethanol doesn't evaporate.
-5. Check it's clear, then fill each bottle to about **91g**.
-6. Wipe the jar **and the stir bar** dry with a paper towel before the next scent. Strong scents go first in this order, so wipe well.
+### 2. Spruce & Juniper: 5 bottles
 
-If it looks cloudy after the water, don't bottle it.
+- Ethanol 315g
+- Oil 23.5g
+- DPG 4.5g
+- Water 112.5g
+
+### 3. Sugar & Peppermint: 3 bottles
+
+- Ethanol 189g
+- Oil 15.3g
+- DPG 2.7g
+- Water 67.5g
+
+### 4. Cherry & Sakura: 2 bottles
+
+- Ethanol 126g
+- Oil 10.2g
+- DPG 1.8g
+- Water 45g
+
+### 5. Vanilla & Cream: 1 bottle
+
+- Ethanol 63g
+- Oil 3.5g
+- DPG 0.9g
+- Water 22.5g
 
 ## Test every new scent first
 
