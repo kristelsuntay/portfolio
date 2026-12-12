@@ -24,7 +24,7 @@ No polysorbate.
 4. Add the water slowly while stirring. Stir 3 min.
 5. It must be clear. Fill each bottle to 85g.
 
-### Batch sizes (1L jar holds up to 10 bottles)
+### Batch sizes (1L jar: 9 bottles max, about 900ml)
 
 | Bottles | Ethanol 95% | Oil | DPG | Water | Total |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ No polysorbate.
 | 5 | 352.5g | 25.5g | 8.5g | 38.5g | 425g |
 | 6 | 423g | 30.6g | 10.2g | 46.2g | 510g |
 | 8 | 564g | 40.8g | 13.6g | 61.6g | 680g |
-| 10 | 705g | 51g | 17g | 77g | 850g |
+| 9 | 634.5g | 45.9g | 15.3g | 69.3g | 765g |
 
 ### Scent notes
 
