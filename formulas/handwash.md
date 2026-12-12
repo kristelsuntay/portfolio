@@ -22,6 +22,89 @@ Percentages are by weight, as supplied (SLES is the 70% gel, CAPB is coco betain
 
 Citric acid and salt are approximate: adjust citric acid to the target pH, and add salt last to reach the thickness you want.
 
+## How to make 8 bottles at once (one base, split by scent)
+
+Make one big unscented base, then add each scent to its own bottle.
+
+### Before you start
+
+| Tick | Have ready |
+|---|---|
+| ☐ | Kitchen scale that reads 0.1g |
+| ☐ | One big bowl or pitcher, at least 3L |
+| ☐ | A silicone spatula (stir with this, not a whisk) |
+| ☐ | 8 small cups, one per bottle, labelled with the scent |
+| ☐ | 8 pump bottles, washed and fully dry |
+| ☐ | pH strips |
+| ☐ | Gloves |
+
+Write the scent on each cup before you start.
+
+### Part 1: Make the base (once, for all 8)
+
+Put the big bowl on the scale. Press **tare** (zero) before each ingredient. Add them in this order.
+
+| Step | Add | Amount | Then |
+|---|---|---|---|
+| 1 | Distilled water | 1,684.8g | |
+| 2 | Disodium EDTA | 2.4g | Stir until you can't see any powder |
+| 3 | Glycerin | 72.0g | Stir |
+| 4 | SLES 70% gel | 320.0g | Add slowly. Stir **gently** along the bottom, no splashing. It takes 10–20 min to dissolve. Keep stirring slowly until there are no lumps |
+| 5 | CAPB | 208.0g | Stir gently until even |
+| 6 | Phenoxyethanol | 24.0g | Stir gently |
+| 7 | Citric acid | start with 1.0g | Stir, wait 2 min, test pH. Add 0.5g more at a time until the strip shows **5.5–6.5** (about 2.4g total) |
+
+The base will be thin, like water. That's normal. It thickens with salt at the end.
+
+If it foams, stop and let the foam settle. Don't skim it.
+
+### Part 2: Split into the 8 cups
+
+1. Put one cup on the scale and press **tare**.
+2. Pour in **289g** of base.
+3. Repeat for all 8 cups.
+4. Scrape the bowl with the spatula into the last cup.
+
+### Part 3: Add the scent (one cup at a time)
+
+For each cup:
+
+1. Take a tiny cup and press **tare**.
+2. Weigh the fragrance oil (table below).
+3. Press **tare** again and add the Polysorbate 20 into the same tiny cup.
+4. Stir the oil and Polysorbate 20 together for 30 seconds, until it looks the same all the way through.
+5. Pour it into the scent's cup and stir gently for 1 minute.
+6. Scrape the tiny cup with the spatula. Wipe it clean before the next scent.
+
+| Scent | Bottles | Oil per bottle | Polysorbate 20 per bottle |
+|---|---|---|---|
+| Cherry & Sakura | 2 | 3.3g | 1.0g |
+| Spruce & Juniper | 2 | 2.8g | 0.8g |
+| Apple & Cinnamon | 2 | 3.3g | 1.0g |
+| Lavender & Ylang Ylang | 1 | 3.3g | 1.0g |
+| Sugar & Peppermint | 1 | 3.3g | 1.0g |
+
+Do one scent at a time so they don't mix.
+
+If a cup turns cloudy, stir 1 more minute. If it's still cloudy, add 0.3g more Polysorbate 20.
+
+### Part 4: Thicken with salt (one cup at a time)
+
+1. Add **3g** salt. Stir gently until it dissolves, then wait 2 minutes.
+2. Tilt the cup. If it's still runny, add **1g** more. Stir, wait 2 minutes, check again.
+3. Stop when it moves slowly, like honey. It should take about 6–7g in total.
+
+**Never add more than 1g at a time.** Too much salt makes it go thin again, and that can't be undone.
+
+The thickness can differ between scents. That's normal.
+
+### Part 5: Bottle and rest
+
+1. Pour each cup into its bottle. Pour slowly down the side so it doesn't foam.
+2. Label each bottle with its scent straight away.
+3. Leave the caps off, or loosely on, for **24 hours**. The bubbles rise out and it clears.
+4. After 24 hours, screw the pumps on tight.
+
 ## Cost per gram (from the Purchase Log)
 
 Prices are the final amount paid after vouchers.
