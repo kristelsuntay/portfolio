@@ -61,47 +61,28 @@ Oil per bottle follows the current plan: 5.1g (Spruce & Juniper 4.7g, Vanilla & 
 6. Fill each bottle to 91g.
 7. Wipe jar and stir bar. Next scent.
 
-### 1a. Lavender & Ylang Ylang: 5 bottles
+Done 12/12: Lavender & Ylang Ylang 9, Spruce & Juniper 5.
 
-- Ethanol 315g
-- Oil 25.5g
-- DPG 4.5g
-- Water 112.5g
+### Next: 4 bottles left
 
-### 1b. Lavender & Ylang Ylang: 4 bottles
-
-No need to wipe the jar between 1a and 1b.
-
-- Ethanol 252g
-- Oil 20.4g
-- DPG 3.6g
-- Water 90g
-
-### 2. Spruce & Juniper: 5 bottles
-
-- Ethanol 315g
-- Oil 23.5g
-- DPG 4.5g
-- Water 112.5g
-
-### 3. Sugar & Peppermint: 3 bottles
-
-- Ethanol 189g
-- Oil 15.3g
-- DPG 2.7g
-- Water 67.5g
-
-### 4. Cherry & Sakura: 2 bottles
+### 1. Cherry & Sakura: 2 bottles
 
 - Ethanol 126g
 - Oil 10.2g
 - DPG 1.8g
 - Water 45g
 
-### 5. Vanilla & Cream: 1 bottle
+### 2. Vanilla & Cream: 1 bottle
 
 - Ethanol 63g
 - Oil 3.5g
+- DPG 0.9g
+- Water 22.5g
+
+### 3. Sugar & Peppermint: 1 bottle
+
+- Ethanol 63g
+- Oil 5.1g
 - DPG 0.9g
 - Water 22.5g
 
