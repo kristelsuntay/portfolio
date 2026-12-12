@@ -39,6 +39,17 @@ Vanilla & Cream: 3.5g oil (only 8.5g left for this scent), same base.
 
 Sugar & Peppermint (Candy Cane oil) turned milky in the high-water mix. If it still clouds with this little water, leave the water out and use 78.2g ethanol per bottle instead.
 
+### Rescue: Sugar & Peppermint jar (12 Dec 2026)
+
+In the jar: ethanol 141g, water 30g, oil 10.2g, DPG 1.8g (183g, cloudy).
+
+To bring it to the 6% formula, add:
+- Ethanol 135g
+- Oil 9.8g
+- DPG 4.9g
+
+Total about 333g, enough for 3 bottles at 85g plus a 78g part bottle. Fill 2 now, keep the rest sealed and labelled for Elisha's batch 2.
+
 ### Made 12 Dec on the wrong (old 4%) base
 
 Lavender & Ylang Ylang 9 and Spruce & Juniper 5 were mixed at 63g ethanol / 22.5g water / 5.1g oil. That's 5.6% oil in a 25% water base, the mix that separated on 9 Dec. Check after 24 hours with no shaking. If there's an oil layer on top, rescue each bottle: pour out 2g, add 2g Polysorbate 20, shake.
