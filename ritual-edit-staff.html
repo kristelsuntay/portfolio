@@ -1659,13 +1659,13 @@ function drawPaper(){
   const items = meta() ? mergeLike(invItems()) : [], t = meta() ? totals() : { sub:0, disc:0, ship:0, total:0, paid:0, due:0, samePct:0 };
   const no = invNo();
   const payBy = m.payBy ? ` · pay by ${new Date(m.payBy+"T00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"})}` : "";
-  const status = t.total <= 0 ? "" : t.due <= 0.005 ? `<span class="ok">Paid in full</span>` : t.paid > 0 ? `Balance due ${money(t.due)}${payBy}` : `Awaiting payment${payBy}`;
+  const status = t.total <= 0 ? "" : t.due <= 0.005 ? `<span class="ok">Paid</span>` : t.paid > 0 ? `${money(t.due)} pending${payBy}` : `Pending${payBy}`;
   const delivs = blank ? [] : selRows().map(x=>parseSheetDate(x.cur.served)).filter(Boolean).sort((a,b)=>a-b);
   const deliv = delivs.length ? delivs[delivs.length-1].toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}) : "";
   const dueBy = blank ? null : deliverBy(selRows());
   const cell = (l, v, v2) => v ? `<div><div class="p-lbl">${l}</div><div class="v">${v}</div>${v2?`<div class="v2">${esc(v2)}</div>`:""}</div>` : "";
   const head = `<div class="p-head"><div class="p-brand">THE RITUAL EDIT</div><div class="p-title">Order Summary</div></div>
-    <div class="p-info">${cell("Customer", esc(m.bill), m.bill2)}${cell("Order date", esc(longDate(m.date)))}${cell("Order no.", esc(no))}${deliv ? cell("Delivered", esc(deliv)) : dueBy ? cell("Delivery date", esc(dueBy.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}))) : !blank && selRows().some(x => isStdDeliv(x.cur.deliv)) ? cell("Delivery", "5–7 working days") : ""}${cell("Status", status)}</div>`;
+    <div class="p-info">${cell("Customer", esc(m.bill), m.bill2)}${cell("Order date", esc(longDate(m.date)))}${cell("Order no.", esc(no))}${deliv ? cell("Delivered", esc(deliv)) : dueBy ? cell("Delivery date", esc(dueBy.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}))) : !blank && selRows().some(x => isStdDeliv(x.cur.deliv)) ? cell("Delivery", "5–7 working days") : ""}${cell("Payment", status)}</div>`;
   const contHead = `<div class="p-cont"><span class="p-brand">THE RITUAL EDIT</span><span>Order Summary${no?" "+esc(no):""} · continued</span></div>`;
   const thead = `<colgroup><col><col style="width:64px"><col style="width:110px"><col style="width:110px"></colgroup>
     <thead><tr><th>Item</th><th class="q">Qty</th><th class="n">Price</th><th class="n">Amount</th></tr></thead>`;
