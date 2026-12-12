@@ -1,103 +1,58 @@
 # Room & Linen Spray: Formula
 
-The Ritual Edit · 100ml room & linen spray · updated 29 November 2026
+The Ritual Edit · 100ml room & linen spray · updated 12 December 2026
 
-## Final formula (use this one)
+## Current formula: 6%, low water (use this one, since 9 Dec 2026)
 
-High-ethanol spray. Tested clear by Kristel (26 Nov and again 4 Dec 2026, fresh ethanol). Make it from fresh ingredients only.
+Same formula the studio Calculator uses. Fill is 85g per 100ml bottle.
 
-| Ingredient | Per 100 g |
+| Per bottle (85g) | |
 |---|---|
-| Ethanol 95% (cosmetic grade) | 70 g |
-| Distilled water | 25 g |
-| Fragrance oil | 4 g |
-| DPG | 1 g |
-| **Total** | **100 g** |
+| Ethanol 95% | 70.5g |
+| Distilled water | 7.7g |
+| DPG | 1.7g |
+| Fragrance oil | 5.1g |
 
-Mix: oil + DPG into the ethanol first, stir. Then add the water slowly while stirring. No polysorbate needed.
+Mix: ethanol, then oil, then DPG, stir. Add the water last, slowly. No polysorbate.
 
-## Per bottle (90 g fill, updated 4 Dec 2026)
+Vanilla & Cream: 3.5g oil (only 8.5g left for this scent), same base.
 
-| Ingredient | Per bottle |
-|---|---|
-| Ethanol 95% | 63 g |
-| Distilled water | 22.5 g |
-| Fragrance oil | 3.6 g |
-| DPG | 0.9 g |
-| **Total** | **90 g** |
+### Remaining bottles (12 Dec 2026)
 
-## Pitcher batch (max 800 g)
-
-| Bottles | Ethanol 95% | Water | Oil | DPG | Total |
-|---|---|---|---|---|---|
-| 2 | 126 g | 45 g | 7.2 g | 1.8 g | 180 g |
-| 4 | 252 g | 90 g | 14.4 g | 3.6 g | 360 g |
-| 8 | 504 g | 180 g | 28.8 g | 7.2 g | 720 g |
-
-Rule: same 70 / 25 / 4 / 1 as the 100 g test, × 0.9 per bottle.
-
-## Batch of 20 with a 1L jar (12 Dec 2026)
-
-Don't premix ethanol and water into one base. The oil must go into ethanol before any water, or it can turn cloudy. Make one jar per scent instead. The biggest jar (9 bottles) is about 950ml, so it fits in 1L.
-
-Oil per bottle follows the current plan: 5.1g (Spruce & Juniper 4.7g, Vanilla & Cream 3.5g). DPG 0.9g per bottle.
-
-| Scent | Bottles | 1. Ethanol 95% | 2. Oil | 3. DPG | 4. Water | Jar total | Per bottle |
-|---|---|---|---|---|---|---|---|
-| Lavender & Ylang Ylang | 9 | 567g | 45.9g | 8.1g | 202.5g | 823.5g | 91.5g |
-| Spruce & Juniper | 5 | 315g | 23.5g | 4.5g | 112.5g | 455.5g | 91.1g |
-| Sugar & Peppermint | 3 | 189g | 15.3g | 2.7g | 67.5g | 274.5g | 91.5g |
-| Cherry & Sakura | 2 | 126g | 10.2g | 1.8g | 45g | 183g | 91.5g |
-| Vanilla & Cream | 1 | 63g | 3.5g | 0.9g | 22.5g | 89.9g | 89.9g |
-| **Total** | **20** | **1,260g** | | | **450g** | | |
-
-### How to make it
-
-1. Tare. Add ethanol.
-2. Tare. Add oil.
-3. Tare. Add DPG.
-4. Stir 2 min.
-5. Add water slowly while stirring. Stir 3 min.
-6. Fill each bottle to 91g.
-7. Wipe jar and stir bar. Next scent.
-
-Done 12/12: Lavender & Ylang Ylang 9, Spruce & Juniper 5.
-
-### Next: 5 bottles left
-
-### 1. Cherry & Sakura: 2 bottles
-
-- Ethanol 126g
+**Cherry & Sakura: 2 bottles**
+- Ethanol 141g
 - Oil 10.2g
-- DPG 1.8g
-- Water 45g
+- DPG 3.4g
+- Water 15.4g
 
-### 2. Vanilla & Cream: 1 bottle
-
-- Ethanol 63g
+**Vanilla & Cream: 1 bottle**
+- Ethanol 70.5g
 - Oil 3.5g
-- DPG 0.9g
-- Water 22.5g
+- DPG 1.7g
+- Water 7.7g
 
-### 3. Sugar & Peppermint: 2 bottles
-
-- Ethanol 126g
+**Sugar & Peppermint: 2 bottles**
+- Ethanol 141g
 - Oil 10.2g
-- DPG 1.8g
-- Water 45g
+- DPG 3.4g
+- Water 15.4g
 
-## Sugar & Peppermint (Candy Cane oil): no water
+Sugar & Peppermint (Candy Cane oil) turned milky in the high-water mix. If it still clouds with this little water, leave the water out and use 78.2g ethanol per bottle instead.
 
-This oil turns milky as soon as water goes in (ouzo effect). It stays clear in pure ethanol, so the oil itself is fine. Make this scent with no water.
+### Made 12 Dec on the wrong (old 4%) base
 
-| Per bottle | |
+Lavender & Ylang Ylang 9 and Spruce & Juniper 5 were mixed at 63g ethanol / 22.5g water / 5.1g oil. That's 5.6% oil in a 25% water base, the mix that separated on 9 Dec. Check after 24 hours with no shaking. If there's an oil layer on top, rescue each bottle: pour out 2g, add 2g Polysorbate 20, shake.
+
+## Old 4% formula (do not use for 6%)
+
+Tested clear 26 Nov and 4 Dec 2026, but only at 4% oil.
+
+| Per bottle (90g) | |
 |---|---|
-| Ethanol 95% | 85g |
-| Oil | 5.1g |
+| Ethanol 95% | 63g |
+| Distilled water | 22.5g |
+| Fragrance oil | 3.6g |
 | DPG | 0.9g |
-| **Fill** | **91g** |
-
-About ₱6 more per bottle in ethanol. It dries a little faster, and the scent is the same.
 
 ## Test every new scent first
 
