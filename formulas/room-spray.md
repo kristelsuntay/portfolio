@@ -51,21 +51,28 @@ Oil per bottle follows the current plan: 5.1g (Spruce & Juniper 4.7g, Vanilla & 
 | Vanilla & Cream | 1 | 63g | 3.5g | 0.9g | 22.5g | 89.9g | 89.9g |
 | **Total** | **20** | **1,260g** | | | **450g** | | |
 
-### Quick version: tare once, pour to each number
+### Quick version: magnetic stirrer, highest count first
 
-Press **tare** once with the empty jar on the scale. Then pour each ingredient until the scale shows the number. Don't tare again between ingredients. Stir after the DPG and again after the water.
+Put the jar with the stir bar on the scale and press **tare** once. Pour each ingredient until the scale shows the number. Don't tare again between ingredients.
 
-| Order | Scent | Where | Ethanol to | Oil to | DPG to | Water to |
+| Order | Scent | Bottles | Ethanol to | Oil to | DPG to | Water to |
 |---|---|---|---|---|---|---|
-| 1 | Vanilla & Cream (1) | Straight into its bottle | 63g | 66.5g | 67.4g | 89.9g |
-| 2 | Cherry & Sakura (2) | Jar | 126g | 136.2g | 138g | 183g |
-| 3 | Sugar & Peppermint (3) | Jar | 189g | 204.3g | 207g | 274.5g |
-| 4 | Lavender & Ylang Ylang (9) | Jar | 567g | 612.9g | 621g | 823.5g |
-| 5 | Spruce & Juniper (5) | Jar | 315g | 338.5g | 343g | 455.5g |
+| 1 | Lavender & Ylang Ylang | 9 | 567g | 612.9g | 621g | 823.5g |
+| 2 | Spruce & Juniper | 5 | 315g | 338.5g | 343g | 455.5g |
+| 3 | Sugar & Peppermint | 3 | 189g | 204.3g | 207g | 274.5g |
+| 4 | Cherry & Sakura | 2 | 126g | 136.2g | 138g | 183g |
+| 5 | Vanilla & Cream | 1 | 63g | 66.5g | 67.4g | 89.9g |
 
-Fill each bottle to about 91g. Between scents, wipe the jar dry with a paper towel. No rinsing needed, because the order goes from light to strong.
+For each scent:
 
-If a jar looks cloudy after the water, don't bottle it.
+1. Weigh the ethanol, oil and DPG into the jar.
+2. Stir on the magnetic stirrer for **2 min** on medium. You want a small dip in the middle, not splashing.
+3. Keep it stirring and pour the water in **slowly**. Stir **3 min** more.
+4. Cover the jar loosely (lid or cling film) while it stirs, so the ethanol doesn't evaporate.
+5. Check it's clear, then fill each bottle to about **91g**.
+6. Wipe the jar **and the stir bar** dry with a paper towel before the next scent. Strong scents go first in this order, so wipe well.
+
+If it looks cloudy after the water, don't bottle it.
 
 ## Test every new scent first
 
