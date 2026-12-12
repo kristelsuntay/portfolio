@@ -2622,8 +2622,8 @@ const Pack = (() => {
   const CAP = { candle: 400, handwash: 5000, spray: 800 };
   const famOf = l => /candle/i.test(l.cat) ? "candle" : /hand ?wash/i.test(l.cat) ? "handwash" : /spray/i.test(l.cat) ? "spray" : "other";
   const FAM_LABEL = { candle: "Candles", handwash: "Handwash", spray: "Room spray", other: "Other" };
-  const pieceG = (l, fam) => fam === "candle" ? (l.qty ? l.g / l.qty : 0) : fam === "handwash" ? (/1\s?l/i.test(l.size) ? 1000 : 300) : fam === "spray" ? 90 : 0;
-  const oilFor = (g, fam) => fam === "candle" ? g * mk.load / 100 : fam === "handwash" ? g * 0.01 : fam === "spray" ? g * 0.04 : 0;
+  const pieceG = (l, fam) => fam === "candle" ? (l.qty ? l.g / l.qty : 0) : fam === "handwash" ? (/1\s?l/i.test(l.size) ? 1000 : 300) : fam === "spray" ? 84.3 : 0;
+  const oilFor = (g, fam) => fam === "candle" ? g * mk.load / 100 : fam === "handwash" ? g * 0.01 : fam === "spray" ? g * 0.06 : 0;
   const oilKey = scent => "tre.oil." + scent;
   const oilHave = scent => { const v = parseFloat(store.get(oilKey(scent))); return v >= 0 ? v : null; };
   function renderBatches(lines){
@@ -2853,7 +2853,7 @@ const Calc = (() => {
   const HW = [["Distilled water", null],["SLES 70%",12],["CAPB (coco betaine)",10],["Glycerin",3],["Salt (to thicken, approx.)",2.3],["Phenoxyethanol",1],["Polysorbate 20",0.3],["Disodium EDTA",0.1],["Citric acid (to pH, approx.)",0.1]];
   const HW_FIXED = HW.reduce((t,[,v]) => t + (v || 0), 0);
   /* Low-water room spray, no polysorbate: oil o%, DPG 2%, the rest ethanol 95% and water at 90.2 : 9.8
-     (6% = 74.7 ethanol / 8.1 water / 1.8 DPG / 5.4 oil per 90g). */
+     (6% = 69.9 ethanol / 7.6 water / 1.7 DPG / 5.1 oil per 84.3g bottle: 79.2g base + 5.1g oil). */
   const RS = o => { const r = 100 - o - 2; return [["Ethanol 95%", r*0.902],["Distilled water", r*0.098],["DPG",2]]; };
   /* Individual products only: sets are made as their parts. */
   const PRODUCTS = [
@@ -2862,7 +2862,7 @@ const Calc = (() => {
     { id:"c230", group:"Candle",     label:"230g",  k:"candle", g:230,  cont:"320ml frosted vessel + lid",     pack:"Mailer box 4 × 4 × 4in" },
     { id:"m50",  group:"Wax melt",   label:"50g",   k:"melt",   g:50,   cont:"Wax melt clamshell 50g" },
     { id:"m100", group:"Wax melt",   label:"100g",  k:"melt",   g:100,  cont:"Wax melt clamshell 100g" },
-    { id:"s100", group:"Room spray", label:"100ml", k:"spray",  g:85,  cont:"100ml black frosted spray bottle", pack:"Paper bag 12 × 5.7 × 16cm" },
+    { id:"s100", group:"Room spray", label:"100ml", k:"spray",  g:84.3,  cont:"100ml black frosted spray bottle", pack:"Paper bag 12 × 5.7 × 16cm" },
     { id:"h300", group:"Handwash",   label:"300ml", k:"hw",     g:300,  cont:"300ml pump bottle",              pack:"Paper bag 15 × 6 × 20cm" },
     { id:"h1l",  group:"Handwash",   label:"1L",    k:"hw",     g:1000, cont:"1L HDPE bottle" }
   ];

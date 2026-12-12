@@ -4,38 +4,48 @@ The Ritual Edit · 100ml room & linen spray · updated 12 December 2026
 
 ## Formula (use this one): 6% oil, low water
 
-In use since 9 Dec 2026. The studio Calculator uses the same numbers.
+Set 9 Dec 2026, fill confirmed 84.3g per 100ml bottle (5.1g oil + 79.2g base). Same as the 1L base from 11 Dec. The studio uses these numbers.
 
-| Ingredient | Per 100g | Per bottle (85g fill) |
-|---|---|---|
-| Ethanol 95% | 83.0g | 70.5g |
-| Distilled water | 9.0g | 7.7g |
-| DPG | 2.0g | 1.7g |
-| Fragrance oil | 6.0g | 5.1g |
-| **Total** | **100g** | **85g** |
+| Ingredient | Per bottle (84.3g) |
+|---|---|
+| Ethanol 95% | 69.9g |
+| Distilled water | 7.6g |
+| DPG | 1.7g |
+| Fragrance oil | 5.1g |
 
-No polysorbate.
+Base ratio: ethanol 88.3% / water 9.6% / DPG 2.1%. No polysorbate.
 
-### How to mix
+### Option A: 1L base, then oil per bottle (as on 11 Dec)
+
+| Base (no oil) | Grams |
+|---|---|
+| Ethanol 95% | 733g |
+| Distilled water | 80g |
+| DPG | 17g |
+| **Total** | **830g, about 1L, 10 bottles** |
+
+Mix DPG, then ethanol, then water. Per bottle: 5.1g oil first, then base to 84.3g. Cap and shake.
+
+### Option B: mix per scent in the jar
 
 1. Tare. Add ethanol.
 2. Tare. Add oil.
 3. Tare. Add DPG. Stir 2 min.
 4. Add the water slowly while stirring. Stir 3 min.
-5. It must be clear. Fill each bottle to 85g.
-
-### Batch sizes (1L jar: 9 bottles max, about 900ml)
+5. Fill each bottle to 84.3g.
 
 | Bottles | Ethanol 95% | Oil | DPG | Water | Total |
 |---|---|---|---|---|---|
-| 1 | 70.5g | 5.1g | 1.7g | 7.7g | 85g |
-| 2 | 141g | 10.2g | 3.4g | 15.4g | 170g |
-| 3 | 211.5g | 15.3g | 5.1g | 23.1g | 255g |
-| 4 | 282g | 20.4g | 6.8g | 30.8g | 340g |
-| 5 | 352.5g | 25.5g | 8.5g | 38.5g | 425g |
-| 6 | 423g | 30.6g | 10.2g | 46.2g | 510g |
-| 8 | 564g | 40.8g | 13.6g | 61.6g | 680g |
-| 9 | 634.5g | 45.9g | 15.3g | 69.3g | 765g |
+| 1 | 69.9g | 5.1g | 1.7g | 7.6g | 84.3g |
+| 2 | 139.9g | 10.2g | 3.3g | 15.2g | 168.6g |
+| 3 | 209.8g | 15.3g | 5.0g | 22.8g | 252.9g |
+| 4 | 279.7g | 20.4g | 6.7g | 30.4g | 337.2g |
+| 5 | 349.6g | 25.5g | 8.3g | 38.0g | 421.4g |
+| 6 | 419.6g | 30.6g | 10.0g | 45.6g | 505.8g |
+| 8 | 559.4g | 40.8g | 13.3g | 60.8g | 674.3g |
+| 9 | 629.4g | 45.9g | 14.9g | 68.4g | 758.6g |
+
+9 bottles is the most a 1L jar holds.
 
 ### Scent notes
 
@@ -48,7 +58,7 @@ No polysorbate.
 
 | Item | Status |
 |---|---|
-| Sugar & Peppermint, 452.3g in HDPE bottle | Rescue mix, about 4.3% oil. Fills 5 bottles at 85g (Elisha). Shake and check it's clear before filling. Bottle within a few weeks |
+| Sugar & Peppermint, 452.3g in HDPE bottle | Rescue mix, about 4.3% oil. Fills 5 bottles at 84.3g (Elisha). Shake and check it's clear before filling. Bottle within a few weeks |
 | Lavender & Ylang Ylang 9, Spruce & Juniper 5 (filled) | Mixed on the old 4% base with 5.1g oil by mistake. Check after 24 hours, no shaking. Oil layer on top: pour out 2g, add 2g Polysorbate 20, shake |
 
 ## Test every new scent first
@@ -61,7 +71,7 @@ No polysorbate.
 
 | Item | Per bottle |
 |---|---|
-| Ethanol 95%, 70.5g (about ₱0.26/g) | ₱18.30 |
+| Ethanol 95%, 69.9g (about ₱0.26/g) | ₱18.20 |
 | Fragrance oil, 5.1g (₱5/g) | ₱25.50 |
 | DPG, 1.7g | ₱0.50 |
 | Water | ₱0.10 |
