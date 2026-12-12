@@ -845,9 +845,25 @@ function parseItem(raw){
   let title = `${s.scent} ${titleCase(s.cat)}`.trim(), detail = s.size;
   if(/^(gift )?set$/i.test(s.cat) && s.size){
     const m = s.size.match(/^([^:]+):\s*(.+)$/), name = m ? m[1].trim() : "", what = m ? m[2] : s.size;
-    if(name) title = `${s.scent} ${name}`.trim();
-    detail = what.split(/\s*(?:,|&|\+|\band\b)\s*/i).map(t => t.trim()).filter(Boolean)
-      .map(t => /\d/.test(t) ? t : /spray/i.test(t) ? "100ml " + t : /hand ?wash/i.test(t) ? "300ml " + t : t).join(", ");
+    // Split the contents on , & + "and", but not inside brackets: "room spray (Spruce & Juniper)" stays whole.
+    const bits = []; let cur = "", depth = 0;
+    for(const tok of what.split(/(\(|\)|\s*(?:,|&|\+|\band\b)\s*)/i)){
+      if(tok === "(") depth++; if(tok === ")") depth--;
+      if(depth === 0 && /^\s*(?:,|&|\+|and)\s*$/i.test(tok)){ bits.push(cur); cur = ""; } else cur += tok;
+    }
+    bits.push(cur);
+    let ownScent = 0;
+    const list = bits.map(t => t.trim()).filter(Boolean).map(t => {
+      let what = t, sc = "";
+      const b = t.match(/^(.*?)\s*\(([^)]+)\)\s*$/) || t.match(/^(.*?)\s+-\s+(.+)$/);
+      if(b){ what = b[1]; sc = b[2].trim(); ownScent++; }
+      what = /\d/.test(what) ? what : /spray/i.test(what) ? "100ml " + what : /hand ?wash/i.test(what) ? "300ml " + what : what;
+      what = what.replace(/^(\d+(?:\.\d+)?\s?(?:kg|g|ml|L|l))\s+(.*)$/, (_, z, n) => z + " " + titleCase(n));
+      return sc ? `${what} - ${sc}` : what;
+    });
+    // Each part names its own scent: the set's name alone is the title.
+    if(name) title = ownScent && ownScent === list.length ? name : `${s.scent} ${name}`.trim();
+    return { title, sub: [s.forWho ? "For " + s.forWho : "", list.join(", ")].filter(Boolean).join(" — "), list };
   }
   return { title, sub: [s.forWho ? "For " + s.forWho : "", detail].filter(Boolean).join(" — ") };
 }
@@ -1443,7 +1459,7 @@ function meta(){
 function invItems(){
   const m = meta(); if(!m) return [];
   if(blank) return m.items.map((it,i)=>{ const g = it.qty*it.price; return { ...it, idx:i, disc: +(g*(+it.pct||0)/100).toFixed(2) }; });
-  return selRows().filter(x=>!isShip(x)).map(x => { const n = names.get(x.id) || parseItem(x.cur.item); const qty = num(x.cur.qty), price = num(x.cur.price), g = qty*price, disc = num(x.cur.disc);
+  return selRows().filter(x=>!isShip(x)).map(x => { const n = names.get(x.id) || (p => p.list ? { title:p.title, sub:[/^For /.test(p.sub) ? p.sub.split(" — ")[0] : "", ...p.list].filter(Boolean).join("\n") } : p)(parseItem(x.cur.item)); const qty = num(x.cur.qty), price = num(x.cur.price), g = qty*price, disc = num(x.cur.disc);
     return { x, title:n.title, sub:n.sub, qty, price, paid:isPaid(x.cur), disc, pct: g ? +(disc/g*100).toFixed(2) : 0 }; });
 }
 function invNo(){
@@ -1630,13 +1646,13 @@ function renderPaper(){ clearTimeout(paperTimer); paperTimer = setTimeout(drawPa
 function mergeLike(items){
   const out = [], idx = new Map();
   items.forEach(it => {
-    const m = String(it.sub||"").match(/^For (.+?)(?: — (.*))?$/), who = m ? m[1] : "", detail = m ? (m[2]||"") : (it.sub||"");
+    const m = String(it.sub||"").match(/^For ([^\n]+?)(?:(?: — |\n)([\s\S]*))?$/), who = m ? m[1] : "", detail = m ? (m[2]||"") : (it.sub||"");
     const k = [it.title, detail, it.price, !!it.paid].join("\u0001");
     if(!idx.has(k)){ idx.set(k, out.length); out.push({ ...it, _who: who ? [who] : [], _detail: detail, _n: 1 }); return; }
     const o = out[idx.get(k)]; o.qty += it.qty; o.disc = (o.disc||0) + (it.disc||0); o._n++; if(who) o._who.push(who);
   });
   return out.map(o => { if(o._n < 2) return o; const g = o.qty*o.price;
-    return { ...o, pct: g ? +((o.disc||0)/g*100).toFixed(2) : 0, sub: [o._who.length ? "For " + o._who.join(", ") : "", o._detail].filter(Boolean).join(" — ") }; });
+    return { ...o, pct: g ? +((o.disc||0)/g*100).toFixed(2) : 0, sub: [o._who.length ? "For " + o._who.join(", ") : "", o._detail].filter(Boolean).join(/\n/.test(o._detail) ? "\n" : " — ") }; });
 }
 function drawPaper(){
   const m = meta() || { date:"", bill:"", bill2:"" };
@@ -1657,7 +1673,7 @@ function drawPaper(){
   const pcts = items.map(i => i.pct || 0);
   const wholePct = items.length && pcts.every(p => p > 0) && Math.max(...pcts) - Math.min(...pcts) < 0.05 ? pcts.reduce((a,b) => a+b, 0) / pcts.length : null;
   const row = it => { const g = it.qty*it.price, d = wholePct ? 0 : (it.disc||0);
-    return `<tr><td class="d"><div class="t">${esc(it.title)}</div>${it.sub?`<div class="s">${esc(it.sub)}</div>`:""}${d>0?`<div class="dl">${fmtPct(it.pct)}% off · −${money(d)}</div>`:""}</td>
+    return `<tr><td class="d"><div class="t">${esc(it.title)}</div>${it.sub?`<div class="s">${String(it.sub).split("\n").map(l=>`<div>${esc(l)}</div>`).join("")}</div>`:""}${d>0?`<div class="dl">${fmtPct(it.pct)}% off · −${money(d)}</div>`:""}</td>
     <td class="q">${it.qty}</td><td class="n">${money(it.price)}</td><td class="n">${d>0?`<span class="was">${money(g)}</span>${money(g-d)}`:money(g)}</td></tr>`; };
   const pi = items.filter(i=>i.paid), ui = items.filter(i=>!i.paid);
   const trs = [], sec = l => `<tr class="p-sec"><td colspan="4">${l}</td></tr>`;
@@ -1749,7 +1765,7 @@ $("copyBtn").addEventListener("click", async () => {
   const m = meta(); if(!m) return toast("Pick an order first.");
   const t = totals();
   const text = [`THE RITUAL EDIT — Order Summary ${invNo()}`.trim(), `Customer: ${m.bill}`, `Order date: ${longDate(m.date)}`, ...(() => { const d = blank ? null : deliverBy(selRows()); return d ? [`Delivery date: ${d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"})}`] : !blank && selRows().some(x => isStdDeliv(x.cur.deliv)) ? [`Delivery: 5–7 working days`] : []; })(), "",
-    ...mergeLike(invItems()).map(it=>`${it.title}${it.sub?` (${it.sub})`:""} — ${it.qty} × ${money(it.price)} = ${money(it.qty*it.price - (it.disc||0))}${it.paid?" (paid)":""}`), "",
+    ...mergeLike(invItems()).map(it=>`${it.title}${it.sub?` (${String(it.sub).split("\n").join(", ")})`:""} — ${it.qty} × ${money(it.price)} = ${money(it.qty*it.price - (it.disc||0))}${it.paid?" (paid)":""}`), "",
     ...(t.disc ? [`Discount: −${money(t.disc)}`] : []), ...(t.ship ? [`Shipping: ${money(t.ship)}`] : []),
     `Total: ${money(t.total)}`, ...(t.paid ? [`Paid: ${money(t.paid)}`, `Balance due: ${money(Math.max(0,t.due))}`] : []), "", settings.pay].join("\n");
   try{ await navigator.clipboard.writeText(text); toast("Copied. Paste it into your chat."); } catch(e){ toast("Copy was blocked here. Select the preview text instead."); }
@@ -2395,16 +2411,15 @@ const Pack = (() => {
     const map = new Map();
     live().filter(x => x.orig && !x.cur.served && !isShip(x) && String(x.cur.item||"").trim()).forEach(x => {
       const sp = splitItem(x.cur.item);
-      const scent = !sp.cat ? "Other items" : /^tbd$/i.test(sp.scent) ? "Scent not chosen" : sp.scent;
-      if(!map.has(scent)) map.set(scent, { scent, lines:new Map(), made:[] });
-      const s = map.get(scent);
+      const scent = !sp.cat ? "Other items" : /^tbd$/i.test(sp.scent) ? "Scent not chosen" : sp.scent, scentOf = scent;
+      const group = sc => { if(!map.has(sc)) map.set(sc, { scent:sc, lines:new Map(), made:[] }); return map.get(sc); };
       const mp = madeParts(x);
-      if(mp === null){ s.made.push({ x }); return; }
+      if(mp === null){ group(scent).made.push({ x }); return; }
       /* A set is made as its separate products; each part keeps a Set tag and stays apart from single orders. */
       const isSet = /^(gift )?set$/i.test(sp.cat);
       const parts = isSet ? setParts(sp.size) : [{ cat: sp.cat, size: sp.size }];
       parts.forEach(pt => {
-        const prod = partName(pt, x);
+        const prod = partName(pt, x), scent = pt.scent || scentOf, s = group(scent);
         /* One line per piece: 3× Holiday Trio = 3 candle lines, 3 spray lines, 3 handwash lines. Never lumped. */
         const total = num(x.cur.qty) * (pt.n || 1), done = doneN(mp[prod], total);
         if(done) s.made.push({ x, prod, n: done });
@@ -2434,8 +2449,18 @@ const Pack = (() => {
   const gfmt = v => (v >= 1000 ? (v/1000).toFixed(2).replace(/\.?0+$/,"") + " kg" : Math.round(v) + "g");
   /* "240g candle, room spray & handwash" -> Candle 240g, Room Spray 100ml, Handwash 300ml */
   function setParts(desc){
-    const parts = String(desc || "").split(/\s*(?:,|&|\+|\band\b)\s*/i).map(t => t.trim()).filter(Boolean);
-    const out = parts.map(t => {
+    /* Split on , & + "and" outside brackets; "room spray (Spruce & Juniper)" keeps its own scent. */
+    const parts = []; let cur = "", depth = 0;
+    for(const tok of String(desc || "").split(/(\(|\)|\s*(?:,|&|\+|\band\b)\s*)/i)){
+      if(tok === "(") depth++; if(tok === ")") depth--;
+      if(depth === 0 && /^\s*(?:,|&|\+|and)\s*$/i.test(tok)){ parts.push(cur); cur = ""; } else cur += tok;
+    }
+    parts.push(cur);
+    const out = parts.map(t => t.trim()).filter(Boolean).map(t => {
+      const b = t.match(/^(.*?)\s*\(([^)]+)\)\s*$/) || t.match(/^(.*?)\s+-\s+(.+)$/);
+      const pt = part(b ? b[1] : t); if(b) pt.scent = b[2].trim(); return pt;
+    });
+    function part(t){
       const g = t.match(/(\d+(?:\.\d+)?)\s?g\b/i), ml = t.match(/(\d+(?:\.\d+)?)\s?(ml|l)\b/i);
       if(/candle/i.test(t)) return { cat: "Candle", size: g ? g[1] + "g" : "" };
       if(/wax ?melt/i.test(t)) return { cat: "Wax Melt", size: g ? g[1] + "g" : "" };
@@ -2443,7 +2468,7 @@ const Pack = (() => {
       if(/hand ?wash/i.test(t)) return { cat: "Handwash", size: ml ? ml[1] + ml[2].toLowerCase() : "300ml" };
       if(/diffuser/i.test(t)) return { cat: "Diffuser Oil", size: ml ? ml[1] + ml[2].toLowerCase() : "" };
       return { cat: titleCase(t), size: "" };
-    });
+    }
     return out.length ? out : [{ cat: "Set", size: desc }];
   }
   const firstName = n => String(n||"").split(/\s+/)[0];
