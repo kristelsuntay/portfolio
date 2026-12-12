@@ -51,19 +51,21 @@ Oil per bottle follows the current plan: 5.1g (Spruce & Juniper 4.7g, Vanilla & 
 | Vanilla & Cream | 1 | 63g | 3.5g | 0.9g | 22.5g | 89.9g | 89.9g |
 | **Total** | **20** | **1,260g** | | | **450g** | | |
 
-### Steps (one scent at a time)
+### Quick version: tare once, pour to each number
 
-1. Put the clean, dry jar on the scale. Press **tare**.
-2. Add the **ethanol**. Press tare.
-3. Add the **oil**. Press tare.
-4. Add the **DPG**. Stir 30 seconds.
-5. Add the **water slowly** while stirring. Stir 1 minute more.
-6. Check it's clear. If it's cloudy, stop and don't bottle it.
-7. Put a bottle on the scale, tare, and fill to the **per bottle** weight.
-8. Cap and label the scent straight away.
-9. Rinse the jar with a splash of ethanol and let it dry before the next scent.
+Press **tare** once with the empty jar on the scale. Then pour each ingredient until the scale shows the number. Don't tare again between ingredients. Stir after the DPG and again after the water.
 
-Do the lightest scents first and Spruce & Juniper last, so no scent carries over.
+| Order | Scent | Where | Ethanol to | Oil to | DPG to | Water to |
+|---|---|---|---|---|---|---|
+| 1 | Vanilla & Cream (1) | Straight into its bottle | 63g | 66.5g | 67.4g | 89.9g |
+| 2 | Cherry & Sakura (2) | Jar | 126g | 136.2g | 138g | 183g |
+| 3 | Sugar & Peppermint (3) | Jar | 189g | 204.3g | 207g | 274.5g |
+| 4 | Lavender & Ylang Ylang (9) | Jar | 567g | 612.9g | 621g | 823.5g |
+| 5 | Spruce & Juniper (5) | Jar | 315g | 338.5g | 343g | 455.5g |
+
+Fill each bottle to about 91g. Between scents, wipe the jar dry with a paper towel. No rinsing needed, because the order goes from light to strong.
+
+If a jar looks cloudy after the water, don't bottle it.
 
 ## Test every new scent first
 
