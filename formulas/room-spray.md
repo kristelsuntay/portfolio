@@ -36,6 +36,35 @@ Mix: oil + DPG into the ethanol first, stir. Then add the water slowly while sti
 
 Rule: same 70 / 25 / 4 / 1 as the 100 g test, × 0.9 per bottle.
 
+## Batch of 20 with a 1L jar (12 Dec 2026)
+
+Don't premix ethanol and water into one base. The oil must go into ethanol before any water, or it can turn cloudy. Make one jar per scent instead. The biggest jar (9 bottles) is about 950ml, so it fits in 1L.
+
+Oil per bottle follows the current plan: 5.1g (Spruce & Juniper 4.7g, Vanilla & Cream 3.5g). DPG 0.9g per bottle.
+
+| Scent | Bottles | 1. Ethanol 95% | 2. Oil | 3. DPG | 4. Water | Jar total | Per bottle |
+|---|---|---|---|---|---|---|---|
+| Lavender & Ylang Ylang | 9 | 567g | 45.9g | 8.1g | 202.5g | 823.5g | 91.5g |
+| Spruce & Juniper | 5 | 315g | 23.5g | 4.5g | 112.5g | 455.5g | 91.1g |
+| Sugar & Peppermint | 3 | 189g | 15.3g | 2.7g | 67.5g | 274.5g | 91.5g |
+| Cherry & Sakura | 2 | 126g | 10.2g | 1.8g | 45g | 183g | 91.5g |
+| Vanilla & Cream | 1 | 63g | 3.5g | 0.9g | 22.5g | 89.9g | 89.9g |
+| **Total** | **20** | **1,260g** | | | **450g** | | |
+
+### Steps (one scent at a time)
+
+1. Put the clean, dry jar on the scale. Press **tare**.
+2. Add the **ethanol**. Press tare.
+3. Add the **oil**. Press tare.
+4. Add the **DPG**. Stir 30 seconds.
+5. Add the **water slowly** while stirring. Stir 1 minute more.
+6. Check it's clear. If it's cloudy, stop and don't bottle it.
+7. Put a bottle on the scale, tare, and fill to the **per bottle** weight.
+8. Cap and label the scent straight away.
+9. Rinse the jar with a splash of ethanol and let it dry before the next scent.
+
+Do the lightest scents first and Spruce & Juniper last, so no scent carries over.
+
 ## Test every new scent first
 
 1. Make 100 g with the formula above.
