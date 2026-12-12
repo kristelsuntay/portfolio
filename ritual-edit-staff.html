@@ -1679,12 +1679,12 @@ $("resetSettings").addEventListener("click", () => {
 });
 
 const fmtPct = p => (Math.round(p*100)/100).toString();
-/* Candle sizes go by name on the summary: 95g = Petite, 150g = Standard. Other sizes keep their weight. */
+/* Candle sizes show name and weight: Petite 95g, Standard 150g. Other sizes keep their weight only. */
 const CANDLE_SIZES = { "95g": "Petite", "150g": "Standard" };
 function sizeNames(title, sub){
   return String(sub||"").split("\n").map(l => {
     const isCandle = /candle/i.test(l) || (!/[a-z]{3,}/i.test(l.replace(/\d+(?:\.\d+)?\s*g\b/gi,"")) && /candle/i.test(title));
-    return isCandle ? l.replace(/\b(\d+(?:\.\d+)?)\s*g\b/gi, (m, n) => CANDLE_SIZES[n + "g"] || m) : l;
+    return isCandle ? l.replace(/\b(\d+(?:\.\d+)?)\s*g\b/gi, (m, n) => CANDLE_SIZES[n + "g"] ? CANDLE_SIZES[n + "g"] + " " + n + "g" : m) : l;
   }).join("\n");
 }
 let paperTimer;
