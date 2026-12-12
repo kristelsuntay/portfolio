@@ -350,6 +350,45 @@ table.rnt td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
 .p-cont span:last-child{font-size:11px;color:var(--p-faint);letter-spacing:.06em}
 .p-pageno{position:absolute;bottom:22px;right:64px;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--p-faint)}
 
+
+/* ===== Phone image: 1080px wide, 4:5 when it fits, else 9:16 pages. Layout 7E. ===== */
+.phone{--p-ink:#141414;--p-soft:#57565a;--p-faint:#8e8f93;--p-rule:#ececec;
+  width:540px;height:675px;overflow:hidden;position:relative;background:#fff;color:var(--p-ink);font-family:var(--font-doc);font-size:15px;line-height:1.45;
+  box-shadow:0 1px 2px rgba(0,0,0,.06),0 16px 40px rgba(0,0,0,.10);display:flex;flex-direction:column}
+.phone.tall{height:960px}
+.ph-head{background:#141414;color:#fff;padding:24px 32px 22px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.phone.tall .ph-head{padding-top:40px}
+.ph-head .l{display:flex;flex-direction:column;justify-content:space-between}
+.ph-brand{font-family:var(--font-mark);letter-spacing:.44em;font-size:11px;font-weight:400}
+.ph-title{font-family:var(--font-display);font-weight:400;font-size:34px;line-height:.95;margin-top:14px}
+.ph-kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;align-content:end;font-size:13px;line-height:1.3}
+.ph-kv .k{color:#9d9da1;font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;align-self:center}
+.ph-kv .v{text-align:right;overflow-wrap:anywhere}
+.ph-kv .v small{display:block;color:#bdbdc0;font-size:11px}
+.ph-mini{background:#141414;color:#fff;padding:16px 32px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.phone.tall .ph-mini{padding-top:40px}
+.ph-body{padding:18px 32px 0;flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.ph-row{display:grid;grid-template-columns:1fr 44px 84px;gap:12px;padding:8px 0;border-bottom:1px solid var(--p-rule)}
+.ph-row .q{text-align:center}.ph-row .a{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ph-row .s{color:var(--p-soft);font-size:13px;margin-top:2px}
+.ph-row .sz{color:var(--p-faint);font-size:13px}
+.ph-row .dl{color:var(--p-soft);font-size:12px;font-style:italic;margin-top:2px}
+.ph-row .was{display:block;color:var(--p-faint);font-size:11px;text-decoration:line-through}
+.ph-row.th{padding:0 0 8px;border-bottom:1px solid var(--p-ink);color:var(--p-faint);font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.ph-sec{padding:14px 0 4px;color:var(--p-faint);font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.ph-sum{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding-top:14px}
+.ph-pay{display:flex;gap:14px;align-items:flex-end;flex:1;min-width:0}
+.ph-pay img{width:88px;height:88px;object-fit:contain;border:1px solid #e2e2e3;padding:4px;background:#fff}
+.ph-pay .k{color:var(--p-faint);font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.ph-pay .nm{font-size:14px;margin-top:3px}.ph-pay .bk{font-size:13px;color:var(--p-soft)}
+.ph-tot{min-width:190px;font-size:14px;font-variant-numeric:tabular-nums;margin-left:auto}
+.ph-tot div{display:flex;justify-content:space-between;gap:28px;padding:3px 0}
+.ph-tot .neg span:last-child{color:var(--p-soft)}
+.ph-tot .gr{font-weight:600;font-size:16px;border-top:1px solid var(--p-ink);margin-top:8px;padding-top:10px;align-items:baseline}
+.ph-tot .gr:first-child{border-top:0;margin-top:0;padding-top:0}
+.ph-tot .gr span:last-child{font-family:var(--font-display);font-size:30px;font-weight:400;line-height:1}
+.ph-foot{margin-top:auto;padding:10px 0 20px;display:flex;justify-content:space-between;font-size:12px;color:var(--p-faint)}
+.phone.tall .ph-foot{padding-bottom:28px}
 /* ===== NEW ORDER cart ===== */
 .cart-totals{display:flex;flex-direction:column;gap:2px;background:var(--bg);border-radius:10px;padding:12px 14px;font-variant-numeric:tabular-nums}
 .cart-totals .crow{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
@@ -698,7 +737,7 @@ body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,
             <button id="pdfBtn" type="button">Download PDF</button>
             <button id="copyBtn" type="button">Copy as text</button>
           </div>
-          <span class="fine">The image shows right in Messenger and Instagram.</span>
+          <div class="pk-tabs" role="tablist" id="paperMode" style="min-width:180px"><button type="button" role="tab" data-v="img" aria-selected="true">Image</button><button type="button" role="tab" data-v="pdf" aria-selected="false">PDF</button></div>
         </div>
         <div class="stage" id="stage"><div class="scaler" id="scaler"><div id="pages"></div></div></div>
       </div>
@@ -1654,7 +1693,9 @@ function mergeLike(items){
   return out.map(o => { if(o._n < 2) return o; const g = o.qty*o.price;
     return { ...o, pct: g ? +((o.disc||0)/g*100).toFixed(2) : 0, sub: [o._who.length ? "For " + o._who.join(", ") : "", o._detail].filter(Boolean).join(/\n/.test(o._detail) ? "\n" : " — ") }; });
 }
+let paperMode = store.get("tre.paperMode") === "pdf" ? "pdf" : "img";
 function drawPaper(){
+  if(paperMode === "img") return drawPhone();
   const m = meta() || { date:"", bill:"", bill2:"" };
   const items = meta() ? mergeLike(invItems()) : [], t = meta() ? totals() : { sub:0, disc:0, ship:0, total:0, paid:0, due:0, samePct:0 };
   const no = invNo();
@@ -1725,22 +1766,88 @@ function drawPaper(){
   if(pages.length > 1) pages.forEach((p,i) => p.insertAdjacentHTML("beforeend", `<div class="p-pageno">Page ${i+1} of ${pages.length}</div>`));
   fit();
 }
+/* Phone image (layout 7E): 4:5 page when the whole order fits, else 9:16 pages.
+   The last page always carries the totals plus at least one item. */
+function drawPhone(){
+  const m = meta() || { date:"", bill:"", bill2:"" };
+  const items = meta() ? mergeLike(invItems()) : [], t = meta() ? totals() : { sub:0, disc:0, ship:0, total:0, paid:0, due:0 };
+  const no = invNo();
+  const sd = d => d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+  const served = blank ? [] : selRows().map(x=>parseSheetDate(x.cur.served)).filter(Boolean).sort((a,b)=>a-b);
+  const dueBy = blank ? null : deliverBy(selRows());
+  const kv = [];
+  if(m.bill) kv.push(["Customer", esc(m.bill) + (m.bill2 ? `<small>${esc(m.bill2)}</small>` : "")]);
+  if(no) kv.push(["Order no.", esc(no)]);
+  if(served.length) kv.push(["Delivered", sd(served[served.length-1])]);
+  else if(dueBy) kv.push(["Delivery", sd(dueBy)]);
+  else if(!blank && selRows().some(x => isStdDeliv(x.cur.deliv))) kv.push(["Delivery", "5–7 working days"]);
+  if(t.total > 0){
+    kv.push(["Payment", t.due <= 0.005 ? "Paid" : t.paid > 0 ? `${money(t.due)} pending` : "Pending"]);
+    if(t.due > 0.005 && m.payBy) kv.push(["Pay by", sd(new Date(m.payBy+"T00:00"))]);
+  }
+  const head = `<div class="ph-head"><div class="l"><div class="ph-brand">THE RITUAL EDIT</div><div class="ph-title">Order<br>Summary</div></div>
+    <div class="ph-kv">${kv.map(([k,v]) => `<span class="k">${k}</span><span class="v">${v}</span>`).join("")}</div></div>`;
+  const mini = `<div class="ph-mini"><span class="ph-brand">THE RITUAL EDIT</span><span>${esc(no)}</span></div>`;
+  const thead = `<div class="ph-row th"><div>Item</div><div class="q">Qty</div><div class="a">Amount</div></div>`;
+  const pcts = items.map(i => i.pct || 0);
+  const wholePct = items.length && pcts.every(p => p > 0) && Math.max(...pcts) - Math.min(...pcts) < 0.05 ? pcts.reduce((a,b) => a+b, 0) / pcts.length : null;
+  const row = it => { const g = it.qty*it.price, d = wholePct ? 0 : (it.disc||0);
+    const lines = String(it.sub||"").split("\n").filter(Boolean), inline = lines.length === 1 && !/ - /.test(lines[0]) && lines[0].length <= 24;
+    return `<div class="ph-row"><div>${esc(it.title)}${inline ? ` <span class="sz">${esc(lines[0])}</span>` : ""}${!inline && lines.length ? `<div class="s">${lines.map(esc).join("<br>")}</div>` : ""}${d>0?`<div class="dl">${fmtPct(it.pct)}% off</div>`:""}</div>
+      <div class="q">${it.qty}</div><div class="a">${d>0?`<span class="was">${money(g)}</span>${money(g-d)}`:money(g)}</div></div>`; };
+  const pi = items.filter(i=>i.paid), ui = items.filter(i=>!i.paid), sec = l => `<div class="ph-sec">${l}</div>`;
+  const rows = pi.length && ui.length ? [sec("Paid"), ...pi.map(row), sec("Unpaid"), ...ui.map(row)] : items.map(row);
+  const L = [];
+  if(t.disc > 0 || t.ship > 0) L.push(["Subtotal", money(t.sub)]);
+  if(t.disc > 0) L.push([`Discount${wholePct ? ` (${fmtPct(Math.round(wholePct*10)/10)}%)` : ""}`, "−" + money(t.disc), "neg"]);
+  if(t.ship > 0) L.push(["Shipping" + (t.shipPaid ? " (paid)" : ""), money(t.ship)]);
+  if(t.paid > 0 && t.due > 0.005){ L.push(["Total", money(t.total)]); L.push(["Paid", "−" + money(t.paid), "neg"]); L.push(["Balance due", money(t.due), "gr"]); }
+  else L.push(["Total", money(t.total), "gr"]);
+  const qr = settings.qr && t.due > 0.005 ? `<div class="ph-pay"><img src="${settings.qr}" alt="Payment QR code"><div><div class="k">${esc(settings.qrLabel)}</div>${settings.qrName?`<div class="nm">${esc(settings.qrName)}</div>`:""}${settings.qrBank?`<div class="bk">${esc(settings.qrBank)}</div>`:""}</div></div>` : "";
+  const end = `<div class="ph-sum">${qr}<div class="ph-tot">${L.map(([a,b,c])=>`<div class="${c||""}"><span>${a}</span><span>${b}</span></div>`).join("")}</div></div>`;
+  const foot = `<div class="ph-foot"><span>Thank you for your order</span><span class="pn"></span></div>`;
+  const host = $("pages");
+  const build = tall => {
+    host.innerHTML = "";
+    const pages = [];
+    let pg, body;
+    const newPage = first => { pg = document.createElement("div"); pg.className = "phone" + (tall ? " tall" : "");
+      pg.innerHTML = (first ? head : mini) + `<div class="ph-body">${thead}</div>`; host.appendChild(pg); pages.push(pg); body = pg.querySelector(".ph-body"); };
+    const fits = () => body.scrollHeight <= body.clientHeight + 1;
+    const tryPut = html => { body.insertAdjacentHTML("beforeend", html + foot); const ok = fits(); body.lastElementChild.remove(); if(!ok) body.lastElementChild.remove(); return ok; };
+    newPage(true);
+    rows.forEach(r => { if(!tryPut(r)){ newPage(false); body.insertAdjacentHTML("beforeend", r); } });
+    if(!tryPut(end)){
+      const moved = [...body.querySelectorAll(".ph-row:not(.th), .ph-sec")].slice(-1);
+      if(moved[0]?.previousElementSibling?.classList.contains("ph-sec")) moved.unshift(moved[0].previousElementSibling);
+      newPage(false); moved.forEach(n => body.appendChild(n)); body.insertAdjacentHTML("beforeend", end);
+    }
+    pages.forEach((p,i) => { p.querySelector(".ph-body").insertAdjacentHTML("beforeend", foot); if(pages.length > 1) p.querySelector(".pn").textContent = `${i+1} / ${pages.length}`; });
+    return pages;
+  };
+  if(build(false).length > 1) build(true);
+  fit();
+}
 function fit(){
   const stage = $("stage"), scaler = $("scaler");
   if(!stage.clientWidth) return;
-  const s = Math.min(1, stage.clientWidth / 794);
+  const w = $("pages").firstElementChild?.offsetWidth || 794; scaler.style.width = w + "px"; const s = Math.min(1, stage.clientWidth / w);
   scaler.style.transform = `scale(${s})`;
   stage.style.height = (scaler.scrollHeight*s) + "px";
 }
 
+$("paperMode").addEventListener("click", e => { const b = e.target.closest("button[data-v]"); if(!b) return;
+  paperMode = b.dataset.v; store.set("tre.paperMode", paperMode);
+  $("paperMode").querySelectorAll("button").forEach(x => x.setAttribute("aria-selected", String(x === b))); drawPaper(); });
+$("paperMode").querySelectorAll("button").forEach(x => x.setAttribute("aria-selected", String(x.dataset.v === paperMode)));
 /* ---------- export ---------- */
 let downloads = null;
 const fileBase = () => { const m = meta()||{}; return `Order Summary - ${invNo()||"Draft"}${m.bill?" - "+m.bill:""}`.replace(/[\\/:*?"<>|]/g,""); };
-async function capturePages(){
-  await document.fonts.ready; drawPaper();
+async function capturePages(mode){
+  await document.fonts.ready; const was = paperMode; paperMode = mode; drawPaper();
   const sc = $("scaler"); const prev = sc.style.transform; sc.style.transform = "none";
-  try { const out = []; for(const pg of $("pages").querySelectorAll(".paper")) out.push(await html2canvas(pg, { scale: 2, backgroundColor: "#ffffff" })); return out; }
-  finally { sc.style.transform = prev; }
+  try { const out = []; for(const pg of $("pages").querySelectorAll(".paper, .phone")) out.push(await html2canvas(pg, { scale: 2, backgroundColor: "#ffffff" })); return out; }
+  finally { sc.style.transform = prev; paperMode = was; drawPaper(); }
 }
 async function saveFile(filename, blob){
   if(!downloads){ toast("Downloads only work when this page is open in claude.ai."); return; }
@@ -1749,18 +1856,14 @@ async function saveFile(filename, blob){
 }
 async function busy(btn, fn){ const t = btn.textContent; btn.disabled = true; btn.textContent = "Building…"; try{ await fn(); } finally { btn.disabled = false; btn.textContent = t; } }
 $("pdfBtn").addEventListener("click", e => { if(!meta()) return toast("Pick an order first."); busy(e.currentTarget, async () => {
-  try{ const canvases = await capturePages(); const pdf = new jspdf.jsPDF({ unit:"mm", format:"a4" });
+  try{ const canvases = await capturePages("pdf"); const pdf = new jspdf.jsPDF({ unit:"mm", format:"a4" });
     canvases.forEach((c,i) => { if(i) pdf.addPage("a4"); pdf.addImage(c.toDataURL("image/jpeg",0.95), "JPEG", 0, 0, 210, 297); });
     await saveFile(fileBase()+".pdf", pdf.output("blob")); }catch(err){ toast("Couldn't build the PDF: " + (err.message||err)); } }); });
 $("pngBtn").addEventListener("click", e => { if(!meta()) return toast("Pick an order first."); busy(e.currentTarget, async () => {
-  try{ const canvases = await capturePages(); const blobs = await Promise.all(canvases.map(c => new Promise(r => c.toBlob(r, "image/png"))));
-    if(blobs.length === 1) return await saveFile(fileBase()+".png", blobs[0]);
-    /* Longer summaries: pages stacked into one tall image, so it's still a single file to send. */
-    const gap = 24, out = document.createElement("canvas");
-    out.width = canvases[0].width; out.height = canvases.reduce((h,c)=>h+c.height,0) + gap*(canvases.length-1);
-    const g = out.getContext("2d"); g.fillStyle = "#e6e6e3"; g.fillRect(0,0,out.width,out.height);
-    let y = 0; canvases.forEach(c => { g.drawImage(c, 0, y); y += c.height + gap; });
-    await saveFile(fileBase()+".png", await new Promise(r => out.toBlob(r, "image/png"))); }catch(err){ toast("Couldn't build the image: " + (err.message||err)); } }); });
+  try{ const canvases = await capturePages("img"); const blobs = await Promise.all(canvases.map(c => new Promise(r => c.toBlob(r, "image/png"))));
+    /* One image per page, each phone-sized, so they send as a swipeable set. */
+    for(let i = 0; i < blobs.length; i++) await saveFile(fileBase() + (blobs.length > 1 ? ` (${i+1} of ${blobs.length})` : "") + ".png", blobs[i]);
+  }catch(err){ toast("Couldn't build the image: " + (err.message||err)); } }); });
 $("copyBtn").addEventListener("click", async () => {
   const m = meta(); if(!m) return toast("Pick an order first.");
   const t = totals();
