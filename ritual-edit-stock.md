@@ -7,12 +7,9 @@ Covers all pending orders due 12/15–12/20 (incl. 5 Holiday Duos, Spruce & Juni
 
 ## 1. Shopping list (by shop)
 
-| Shop | Item | Buy | Last price | Est. |
-|---|---|---|---|---|
-| **TBox** | Bordered paper bag 22 x 10 x 18cm | 5 | ₱13.80 | ₱69 |
-| | | | **Total** | **₱69** |
+Nothing left to buy.
 
-✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 20 spray bottles + 20 spray boxes (Soap-a-Holic, ₱690, reorder after cancelling the first) · 6 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱509, reorder after cancelling the first; 1 jar + 2 vessels extra for min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147, arrives 12/12–12/16) · Crystal Pine 30ml (Asteria, ₱259, arrives 12/12)
+✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 20 spray bottles + 20 spray boxes (Soap-a-Holic, ₱690, reorder after cancelling the first) · 6 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱509, reorder after cancelling the first; 1 jar + 2 vessels extra for min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147, arrives 12/12–12/16) · Crystal Pine 30ml (Asteria, ₱259, arrives 12/12) · 10 paper bags 22 x 10 x 18 (G Box, ₱149)
 
 Ethanol not needed: ~3.06L left, need 2.35L.
 
@@ -58,7 +55,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 | SLES | ~1,800g | 1,148g | – | ✓ bought 1kg |
 | Phenoxyethanol | ~300ml | 83g | – | – |
 | Polysorbate 20 | ~120ml | 25g | – | – |
-| Paper bags 22 x 10 x 18 (sets + 150g in mailer) | 31 | 36 | 5 | 5 |
+| Paper bags 22 x 10 x 18 (sets + 150g in mailer) | 41 (31 + 10 on order) | 36 | – | ✓ bought 10 |
 | Paper bags 15 x 6 x 20 (loose 95g, 150g in new box, loose handwash) | 17 | 13 | – | ✓ bought 10 |
 | Mailer boxes | 7 | 5 | – | – |
 | 150g candle boxes (new) | 94 | 2 | – | – |
