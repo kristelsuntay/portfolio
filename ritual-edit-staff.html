@@ -370,7 +370,7 @@ table.rnt td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
 .ph-body{padding:18px 32px 0;flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column}
 .ph-row{display:grid;grid-template-columns:1fr 44px 84px;gap:12px;padding:8px 0;border-bottom:1px solid var(--p-rule)}
 .ph-row .q{text-align:center}.ph-row .a{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.ph-row .s{color:var(--p-soft);font-size:13px;margin-top:2px}
+.ph-row .s{color:#3d3c40;font-size:13px;margin-top:2px}
 .ph-row .sz{color:var(--p-faint);font-size:13px}
 .ph-row .dl{color:var(--p-soft);font-size:12px;font-style:italic;margin-top:2px}
 .ph-row .was{display:block;color:var(--p-faint);font-size:11px;text-decoration:line-through}
@@ -1792,8 +1792,10 @@ function drawPhone(){
   const pcts = items.map(i => i.pct || 0);
   const wholePct = items.length && pcts.every(p => p > 0) && Math.max(...pcts) - Math.min(...pcts) < 0.05 ? pcts.reduce((a,b) => a+b, 0) / pcts.length : null;
   const row = it => { const g = it.qty*it.price, d = wholePct ? 0 : (it.disc||0);
-    const lines = String(it.sub||"").split("\n").filter(Boolean), inline = lines.length === 1 && !/ - /.test(lines[0]) && lines[0].length <= 24;
-    return `<div class="ph-row"><div>${esc(it.title)}${inline ? ` <span class="sz">${esc(lines[0])}</span>` : ""}${!inline && lines.length ? `<div class="s">${lines.map(esc).join("<br>")}</div>` : ""}${d>0?`<div class="dl">${fmtPct(it.pct)}% off</div>`:""}</div>
+    /* Sizes written the house way: number and unit together, lower case (95g, 300ml, 1L). */
+    const sizeFmt = l => l.replace(/(\d+(?:\.\d+)?)\s*(kg|g|ml)\b/gi, (_, n, u) => n + u.toLowerCase()).replace(/(\d+(?:\.\d+)?)\s*l\b/gi, "$1L");
+    const lines = String(it.sub||"").split("\n").filter(Boolean).map(sizeFmt);
+    return `<div class="ph-row"><div>${esc(it.title)}${lines.length ? `<div class="s">${lines.map(esc).join("<br>")}</div>` : ""}${d>0?`<div class="dl">${fmtPct(it.pct)}% off</div>`:""}</div>
       <div class="q">${it.qty}</div><div class="a">${d>0?`<span class="was">${money(g)}</span>${money(g-d)}`:money(g)}</div></div>`; };
   const pi = items.filter(i=>i.paid), ui = items.filter(i=>!i.paid), sec = l => `<div class="ph-sec">${l}</div>`;
   const rows = pi.length && ui.length ? [sec("Paid"), ...pi.map(row), sec("Unpaid"), ...ui.map(row)] : items.map(row);
