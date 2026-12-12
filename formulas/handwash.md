@@ -1,0 +1,176 @@
+# Moisturizing Handwash: Formula and Cost
+
+The Ritual Edit · 300ml handwash · saved 21 November 2026
+
+## Formula
+
+Percentages are by weight, as supplied (SLES is the 70% gel, CAPB is coco betaine as bought).
+
+| Ingredient | % | Per 1 kg batch | Per 300ml bottle (~300g) |
+|---|---|---|---|
+| Distilled water | 70.20 | 702 g | 210.6 g |
+| Disodium EDTA | 0.10 | 1 g | 0.3 g |
+| Glycerin | 3.00 | 30 g | 9.0 g |
+| SLES (70% gel) | 12.00 | 120 g | 36.0 g |
+| CAPB (coco betaine) | 10.00 | 100 g | 30.0 g |
+| Fragrance oil | 1.00 | 10 g | 3.0 g |
+| Polysorbate 20 | 0.30 | 3 g | 0.9 g |
+| Phenoxyethanol | 1.00 | 10 g | 3.0 g |
+| Citric acid | ~0.10 | ~1 g | ~0.3 g |
+| Salt | ~2.30 | ~23 g | ~6.9 g |
+| **Total** | **100** | **1,000 g** | **300 g** |
+
+Citric acid and salt are approximate: adjust citric acid to the target pH, and add salt last to reach the thickness you want.
+
+## How to make 8 bottles at once (one base, split by scent)
+
+Make one big unscented base, then add each scent to its own bottle.
+
+### Before you start
+
+| Tick | Have ready |
+|---|---|
+| ☐ | Kitchen scale that reads 0.1g |
+| ☐ | One big bowl or pitcher, at least 3L |
+| ☐ | A silicone spatula (stir with this, not a whisk) |
+| ☐ | 8 small cups, one per bottle, labelled with the scent |
+| ☐ | 8 pump bottles, washed and fully dry |
+| ☐ | pH strips |
+| ☐ | Gloves |
+
+Write the scent on each cup before you start.
+
+### Part 1: Make the base (once, for all 8)
+
+Put the big bowl on the scale. Press **tare** (zero) before each ingredient. Add them in this order.
+
+| Step | Add | Amount | Then |
+|---|---|---|---|
+| 1 | Distilled water | 1,684.8g | |
+| 2 | Disodium EDTA | 2.4g | Stir until you can't see any powder |
+| 3 | Glycerin | 72.0g | Stir |
+| 4 | SLES 70% gel | 320.0g | Add slowly. Stir **gently** along the bottom, no splashing. It takes 10–20 min to dissolve. Keep stirring slowly until there are no lumps |
+| 5 | CAPB | 208.0g | Stir gently until even |
+| 6 | Phenoxyethanol | 24.0g | Stir gently |
+| 7 | Citric acid | start with 1.0g | Stir, wait 2 min, test pH. Add 0.5g more at a time until the strip shows **5.5–6.5** (about 2.4g total) |
+
+The base will be thin, like water. That's normal. It thickens with salt at the end.
+
+If it foams, stop and let the foam settle. Don't skim it.
+
+### Part 2: Split into the 8 cups
+
+1. Put one cup on the scale and press **tare**.
+2. Pour in **289g** of base.
+3. Repeat for all 8 cups.
+4. Scrape the bowl with the spatula into the last cup.
+
+### Part 3: Add the scent (one cup at a time)
+
+For each cup:
+
+1. Take a tiny cup and press **tare**.
+2. Weigh the fragrance oil (table below).
+3. Press **tare** again and add the Polysorbate 20 into the same tiny cup.
+4. Stir the oil and Polysorbate 20 together for 30 seconds, until it looks the same all the way through.
+5. Pour it into the scent's cup and stir gently for 1 minute.
+6. Scrape the tiny cup with the spatula. Wipe it clean before the next scent.
+
+| Scent | Bottles | Oil per bottle | Polysorbate 20 per bottle |
+|---|---|---|---|
+| Cherry & Sakura | 2 | 3.3g | 1.0g |
+| Spruce & Juniper | 2 | 2.8g | 0.8g |
+| Apple & Cinnamon | 2 | 3.3g | 1.0g |
+| Lavender & Ylang Ylang | 1 | 3.3g | 1.0g |
+| Sugar & Peppermint | 1 | 3.3g | 1.0g |
+
+Do one scent at a time so they don't mix.
+
+If a cup turns cloudy, stir 1 more minute. If it's still cloudy, add 0.3g more Polysorbate 20.
+
+### Part 4: Thicken with salt (one cup at a time)
+
+1. Add **3g** salt. Stir gently until it dissolves, then wait 2 minutes.
+2. Tilt the cup. If it's still runny, add **1g** more. Stir, wait 2 minutes, check again.
+3. Stop when it moves slowly, like honey. It should take about 6–7g in total.
+
+**Never add more than 1g at a time.** Too much salt makes it go thin again, and that can't be undone.
+
+The thickness can differ between scents. That's normal.
+
+### Part 5: Bottle and rest
+
+1. Pour each cup into its bottle. Pour slowly down the side so it doesn't foam.
+2. Label each bottle with its scent straight away.
+3. Leave the caps off, or loosely on, for **24 hours**. The bubbles rise out and it clears.
+4. After 24 hours, screw the pumps on tight.
+
+## Cost per gram (from the Purchase Log)
+
+Prices are the final amount paid after vouchers.
+
+| Ingredient | Bought | Paid | Cost per g |
+|---|---|---|---|
+| Disodium EDTA | 100 g (21 Nov, Eshop B & B) | ₱125 | ₱1.25 |
+| SLES Gel 70% | 4 × 1 kg (21 Nov, AK Tinson) | ₱598 | ₱0.150 |
+| Coco Betaine (CAPB) | 3 × 1 kg (21 Nov, AK Tinson) | ₱374 | ₱0.125 |
+| Vegetable Glycerine USP | 1 kg (21 Nov, AK Tinson) | ₱174 | ₱0.174 |
+| Polysorbate 20 | 250 g (Asteria Apothecary, after voucher) | ₱300 | ₱1.20 |
+| Phenoxyethanol | 250 g (21 Nov, Homanka) | ₱218 | ₱0.872 |
+| Fragrance oil | Fixed planning rate (recent 100 g bottles cost ₱459–461) | – | ₱5.00 |
+| Distilled water | 10 L | ₱100 | ₱0.010 |
+| Citric acid | 500 g (12 Jun 2024, remaining stock) | ₱130 | ₱0.26 |
+| Salt | 2 kg (12 Jun 2024, remaining stock) | ₱150 | ₱0.075 |
+
+## Cost per batch and per bottle
+
+| Ingredient | Per 1 kg batch | Per 300g bottle |
+|---|---|---|
+| Distilled water | ₱7.02 | ₱2.11 |
+| Disodium EDTA | ₱1.25 | ₱0.38 |
+| Glycerin | ₱5.22 | ₱1.57 |
+| SLES | ₱17.94 | ₱5.38 |
+| CAPB | ₱12.47 | ₱3.74 |
+| Fragrance oil | ₱50.00 | ₱15.00 |
+| Polysorbate 20 | ₱3.60 | ₱1.08 |
+| Phenoxyethanol | ₱8.72 | ₱2.62 |
+| Citric acid | ₱0.26 | ₱0.08 |
+| Salt | ₱1.73 | ₱0.52 |
+| **Liquid total** | **₱108.21** | **₱32.48** |
+
+| Per bottle | Cost |
+|---|---|
+| Handwash liquid (300g) | ₱32.48 |
+| Plastic pump bottle 300ml (21 Nov: 150 for ₱3,600 + ₱171 shipping) | ₱25.14 |
+| Label (vinyl sticker, laminate, ink) | ₱1.71 |
+| **Total per bottle** | **≈ ₱59** |
+
+## Against your prices
+
+| Price | Profit per bottle | Price ÷ cost |
+|---|---|---|
+| ₱180 (1 to 10) | ₱121 | 3.0× |
+| ₱170 (11 to 49) | ₱111 | 2.9× |
+| ₱160 (50 to 99) | ₱101 | 2.7× |
+| ₱155 (100+) | ₱96 | 2.6× |
+
+Fragrance oil is 45% of the liquid cost. Each extra 0.5% of fragrance adds ₱7.50 per bottle.
+
+## Label cost
+
+The handwash label is 2.25 × 3.75 in, so 9 fit on one A4 sheet (3 across, 3 down).
+
+| Per A4 sheet | Cost | Source |
+|---|---|---|
+| Vinyl sticker, glossy | ₱6.40 | Yasen A4 glossy, 20 sheets for ₱128 (8 Nov) |
+| Cold laminating film, matte | ₱4.00 | QUAFF A4 matte, ₱80 for 20 sheets |
+| Ink | ₱5.00 | Assumed for a full-colour sheet with a burgundy background, home inkjet |
+| **Per sheet** | **₱15.40** | |
+| **Per label (÷ 9)** | **₱1.71** | |
+
+The printer itself isn't counted: you already own it.
+
+## To confirm
+
+- The laminating film is 20 sheets per pack (confirmed). Ink per sheet is still an assumption.
+- One bottle is taken as 300g. Handwash is slightly heavier than water (about 1.03 g/ml), so a full 300ml bottle holds about 310g, roughly ₱1 more liquid.
