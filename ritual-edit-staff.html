@@ -1481,7 +1481,11 @@ function ensureSelection(){
   const first = selRows().find(x=>!isShip(x));
   if(first) live().filter(x => isShip(x) && orderKey(x.cur) === orderKey(first.cur)).forEach(x => selIds.add(x.id));
 }
-function selRows(){ const sp = x => splitItem(x.cur.item); return live().filter(x => selIds.has(x.id)).sort((a,b)=> (isShip(a)?1:0)-(isShip(b)?1:0) || (sp(a).scent||"￿").localeCompare(sp(b).scent||"￿") || (sp(a).cat||"").localeCompare(sp(b).cat||"") || (a.r??1e9)-(b.r??1e9)); }
+/* Summary order: by product type (sets first, add-ons last), then size small to large, then scent A–Z. Shipping always last. */
+const TYPE_RANK = [/^(gift )?set$/i, /candle/i, /spray/i, /hand ?wash/i, /wax ?melt/i, /diffuser/i];
+const typeRank = c => { const i = TYPE_RANK.findIndex(r => r.test(c||"")); return i < 0 ? TYPE_RANK.length : i; };
+const sizeNum = z => { const m = String(z||"").match(/(\d+(?:\.\d+)?)\s*(kg|g|ml|l)\b/i); if(!m) return 0; const n = +m[1], u = m[2].toLowerCase(); return u==="kg"||u==="l" ? n*1000 : n; };
+function selRows(){ const sp = x => splitItem(x.cur.item); return live().filter(x => selIds.has(x.id)).sort((a,b)=> (isShip(a)?1:0)-(isShip(b)?1:0) || typeRank(sp(a).cat)-typeRank(sp(b).cat) || sizeNum(sp(a).size)-sizeNum(sp(b).size) || (sp(a).scent||"\uffff").localeCompare(sp(b).scent||"\uffff") || (a.r??1e9)-(b.r??1e9)); }
 const shipRow = () => selRows().find(isShip);
 function invKey(){ return blank ? blank : selRows().filter(x=>!isShip(x)).map(x=>x.id).sort().join("+"); }
 function meta(){
