@@ -78,11 +78,13 @@ For each cup:
 
 | Scent | Bottles | Oil per bottle | Polysorbate 20 per bottle |
 |---|---|---|---|
-| Cherry & Sakura | 2 | 3.3g | 1.0g |
-| Spruce & Juniper | 2 | 2.8g | 0.8g |
-| Apple & Cinnamon | 2 | 3.3g | 1.0g |
-| Lavender & Ylang Ylang | 1 | 3.3g | 1.0g |
-| Sugar & Peppermint | 1 | 3.3g | 1.0g |
+| Cherry & Sakura | 2 | 3.0g | 0.9g |
+| Spruce & Juniper | 2 | 2.8g | 0.9g |
+| Apple & Cinnamon | 2 | 3.0g | 0.9g |
+| Lavender & Ylang Ylang | 1 | 3.0g | 0.9g |
+| Sugar & Peppermint | 1 | 3.0g | 0.9g |
+
+No 10% extra in this batch (CAPB on hand covers exactly 8), so oil is 3.0g per bottle, not 3.3g. 289.2g base + 3.0g oil + 0.9g Polysorbate 20 + ~6.9g salt = 300g.
 
 Do one scent at a time so they don't mix.
 
