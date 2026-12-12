@@ -44,11 +44,11 @@ Sugar & Peppermint (Candy Cane oil) turned milky in the high-water mix. If it st
 In the jar: ethanol 141g, water 30g, oil 10.2g, DPG 1.8g (183g, cloudy).
 
 To bring it to the 6% formula, add:
-- Ethanol 135g
-- Oil 9.8g
-- DPG 4.9g
+- Ethanol 141g
+- Oil 10.2g
+- DPG 5.0g
 
-Total about 333g, enough for 3 bottles at 85g plus a 78g part bottle. Fill 2 now, keep the rest sealed and labelled for Elisha's batch 2.
+Total 340g = exactly 4 bottles at 85g. Fill 2 now, keep 170g sealed and labelled for 2 of Elisha's batch 2 sprays.
 
 ### Made 12 Dec on the wrong (old 4%) base
 
