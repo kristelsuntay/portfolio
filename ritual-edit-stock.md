@@ -11,10 +11,9 @@ Covers all pending orders due 12/15–12/20 (incl. 5 Holiday Duos, Spruce & Juni
 |---|---|---|---|---|
 | **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
 | **TBox** | Bordered paper bag 22 x 10 x 18cm | 5 | ₱13.80 | ₱69 |
-| **EOBN** | Frosted jar with silver lid 100ml (95g candle) | 1 | ₱41 | ₱41 |
-| | | | **Total** | **₱360** |
+| | | | **Total** | **₱319** |
 
-✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459) · 4 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱434; 2 vessels + 1 lid extra, min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147, arrives 12/12–12/16) · Crystal Pine 30ml (Asteria, ₱259, arrives 12/12)
+✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459) · 6 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱509, reorder after cancelling the first; 1 jar + 2 vessels extra for min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147, arrives 12/12–12/16) · Crystal Pine 30ml (Asteria, ₱259, arrives 12/12)
 
 Ethanol not needed: ~3.06L left, need 2.35L.
 
@@ -48,7 +47,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 
 | Supply | Have | Need | Short | Buy |
 |---|---|---|---|---|
-| 95g jars | 12 | 13 | 1 | 1 |
+| 95g jars | 14 (8 + 6 on order) | 13 | – | ✓ bought 6 |
 | 150g vessels | 4 | 2 | – | ✓ bought 4 |
 | Soy wax | 1.5kg | 1.42kg | – | – |
 | Beeswax | 500g | – | – | – |
