@@ -63,7 +63,7 @@ Oil per bottle follows the current plan: 5.1g (Spruce & Juniper 4.7g, Vanilla & 
 
 Done 12/12: Lavender & Ylang Ylang 9, Spruce & Juniper 5.
 
-### Next: 4 bottles left
+### Next: 5 bottles left
 
 ### 1. Cherry & Sakura: 2 bottles
 
@@ -79,12 +79,12 @@ Done 12/12: Lavender & Ylang Ylang 9, Spruce & Juniper 5.
 - DPG 0.9g
 - Water 22.5g
 
-### 3. Sugar & Peppermint: 1 bottle
+### 3. Sugar & Peppermint: 2 bottles
 
-- Ethanol 63g
-- Oil 5.1g
-- DPG 0.9g
-- Water 22.5g
+- Ethanol 126g
+- Oil 10.2g
+- DPG 1.8g
+- Water 45g
 
 ## Test every new scent first
 
