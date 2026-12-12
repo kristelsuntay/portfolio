@@ -58,7 +58,7 @@ Mix DPG, then ethanol, then water. Per bottle: 5.1g oil first, then base to 84.3
 
 | Item | Status |
 |---|---|
-| Sugar & Peppermint, 452.3g in HDPE bottle | Rescue mix, about 4.3% oil. Fills 5 bottles at 84.3g (Elisha). Shake and check it's clear before filling. Bottle within a few weeks |
+| Sugar & Peppermint, 452.3g in HDPE bottle | Failed batch (cloudy). Not for sale. Studio or home use only |
 | Lavender & Ylang Ylang 9, Spruce & Juniper 5 (filled) | Mixed on the old 4% base with 5.1g oil by mistake. Check after 24 hours, no shaking. Oil layer on top: pour out 2g, add 2g Polysorbate 20, shake |
 
 ## Test every new scent first
