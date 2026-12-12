@@ -39,16 +39,20 @@ Vanilla & Cream: 3.5g oil (only 8.5g left for this scent), same base.
 
 Sugar & Peppermint (Candy Cane oil) turned milky in the high-water mix. If it still clouds with this little water, leave the water out and use 78.2g ethanol per bottle instead.
 
-### Rescue: Sugar & Peppermint jar (12 Dec 2026)
+### Rescue: Sugar & Peppermint, both batches combined (12 Dec 2026)
 
-In the jar: ethanol 141g, water 30g, oil 10.2g, DPG 1.8g (183g, cloudy).
+| | Ethanol | Water | Oil | DPG |
+|---|---|---|---|---|
+| Batch 1 (126 + 20 extra) | 146g | 45g | 10.2g | 1.8g |
+| Batch 2 (126 + 15 + 52) | 193g | 30g | 10.2g | 1.8g |
+| Extra to clear after combining | 30g | | | |
+| **Total** | **369g** | **75g** | **20.4g** | **3.6g** |
 
-To bring it to the 6% formula, add:
-- Ethanol 141g
-- Oil 10.2g
-- DPG 5.0g
+Clear at 468g. To bring it back to 6% oil and 2% DPG, add:
+- Oil 8.6g (in 2 parts, check it stays clear)
+- DPG 6.1g
 
-Total 340g = exactly 4 bottles at 85g. Fill 2 now, keep 170g sealed and labelled for 2 of Elisha's batch 2 sprays.
+Total about 483g = 5 bottles at 85g plus about 58g extra. Covers all 5 of Elisha's Sugar & Peppermint sprays.
 
 ### Made 12 Dec on the wrong (old 4%) base
 
