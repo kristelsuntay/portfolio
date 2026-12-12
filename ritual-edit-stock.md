@@ -9,12 +9,11 @@ Covers all pending orders due 12/15–12/20 (incl. 5 Holiday Duos, Spruce & Juni
 
 | Shop | Item | Buy | Last price | Est. |
 |---|---|---|---|---|
-| **Asteria** | FO Crystal Pine 30ml (Spruce & Juniper) — by 12/16 | 1 | ₱279 | ₱279 |
 | **Soap-a-Holic** | Frosted spray bottle 100ml black | 10 | ₱25 | ₱250 |
 | **TBox** | Bordered paper bag 22 x 10 x 18cm | 5 | ₱13.80 | ₱69 |
-| | | | **Total** | **₱598** |
+| | | | **Total** | **₱319** |
 
-✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459) · 4 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱434; 2 vessels + 1 lid extra, min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147, arrives 12/12–12/16)
+✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 10 spray bottles + 20 spray boxes (Soap-a-Holic, ₱459) · 4 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱434; 2 vessels + 1 lid extra, min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147, arrives 12/12–12/16) · Crystal Pine 30ml (Asteria, ₱259, arrives 12/12)
 
 Ethanol not needed: ~3.06L left, need 2.35L.
 
@@ -31,7 +30,7 @@ Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are befor
 | Lavender & Ylang Ylang | Have ~300g ✓ | 2 | 1 | 9 | 6 | **91g** |
 | Sugar & Peppermint | Candy Cane — have 114.7g ✓ | 1 | – | 5 | 7 | **56g** |
 | Cherry & Sakura | Cherry Blossom — have 100g ✓ | 3 | 1 | 2 | 3 | **52g** |
-| Spruce & Juniper | Crystal Pine — have 43.3g, **buy 30ml** | 2 | – | 8 | 5 | **67g** |
+| Spruce & Juniper | Crystal Pine — have 43.3g + 30ml bought 12/12 ✓ | 2 | – | 8 | 5 | **67g** |
 | Undecided scent | Pick scent — **buy 50g** | – | – | 6 | – | **31g** |
 | White Tea & Jasmine | White Tea — have 30g ✓ (last stock) | 1 | – | 2 | 4 | **30g** |
 | Vanilla & Cream | Vanilla — have 8.5g ✓ (candle 5.0g, spray 3.5g) | 1 | – | 1 | – | **8.5g** |
