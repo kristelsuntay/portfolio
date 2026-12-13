@@ -233,7 +233,7 @@ details.more .inner{display:flex;flex-direction:column;gap:10px}
 .sc-day.past{opacity:.55}
 .sc-dh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
 .sc-dh b{font-size:15px}.sc-dh span{color:var(--muted);font-size:12.5px;white-space:nowrap}
-.sc-b{display:grid;grid-template-columns:120px minmax(0,1fr) 28px;gap:12px;align-items:center;width:100%;text-align:left;padding:11px 16px;border:none;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;cursor:pointer;border-radius:0}
+.sc-b{display:grid;grid-template-columns:28px minmax(0,1fr) 28px;gap:12px;align-items:center;width:100%;text-align:left;padding:11px 16px;border:none;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;cursor:pointer;border-radius:0}
 .sc-b:last-child{border-bottom:none}.sc-b:hover{background:var(--panel)}
 .sc-t{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;white-space:nowrap}
 .sc-b.done .sc-x{text-decoration:line-through;color:var(--muted)}
@@ -241,7 +241,7 @@ details.more .inner{display:flex;flex-direction:column;gap:10px}
 .sc-b.done .sc-c{background:var(--ink);color:var(--accent-ink);border-color:var(--ink)}
 .sc-b.lunch .sc-x{color:var(--muted)}
 .btnlink{display:inline-flex;align-items:center;padding:7px 12px;border:1px solid var(--line);border-radius:9px;color:var(--ink);text-decoration:none;font-size:13px}
-@media (max-width:560px){.sc-b{grid-template-columns:92px minmax(0,1fr) 24px;padding:11px 12px}}
+@media (max-width:560px){.sc-b{grid-template-columns:24px minmax(0,1fr) 24px;padding:11px 12px}}
 
 .hgroup{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;animation:fadeUp .4s var(--ease) both;animation-delay:calc(var(--i,0) * 40ms)}
 .hgroup header{display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
@@ -790,7 +790,7 @@ body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,
   </section>
 
   <section id="viewSched" class="view" hidden>
-    <div class="vhead"><div><h1 class="vtitle">Calendar</h1><p class="vsub">Daily blocks from the Schedule tab in your sheet. Tap a block to mark it done.</p></div>
+    <div class="vhead"><div><h1 class="vtitle">Calendar</h1><p class="vsub">Tasks by day, in priority order, from the Schedule tab in your sheet. Tap a task to mark it done.</p></div>
       <div class="acts"><button type="button" id="schedReload">Refresh</button><a class="btnlink" href="https://docs.google.com/spreadsheets/d/1A2cpbMncgIm1gOTHNSi7E6r1xwglBI3PM-MODBy7BXc/edit#gid=777002" target="_blank" rel="noopener">Edit in sheet ↗</a></div></div>
     <div class="sc-list" id="scList"><div class="skel" style="height:120px"></div></div>
   </section>
@@ -3045,7 +3045,7 @@ const Sched = (() => {
   let rows = [], loaded = false, busy = false;
   const iso = d => { const m = String(d||"").match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/); if(!m) return ""; const y = m[3].length===2 ? "20"+m[3] : m[3]; return `${y}-${m[1].padStart(2,"0")}-${m[2].padStart(2,"0")}`; };
   const todayIso = () => { const t = new Date(); return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`; };
-  const startMin = t => { const m = String(t).match(/(\d{1,2}):(\d{2})/); return m ? (+m[1])*60 + (+m[2]) : 9999; };
+  const startMin = t => { if(/^\d+$/.test(String(t).trim())) return +t; const m = String(t).match(/(\d{1,2}):(\d{2})/); return m ? (+m[1])*60 + (+m[2]) : 9999; };
   async function load(){
     if(!mcp || busy) return; busy = true;
     try{
