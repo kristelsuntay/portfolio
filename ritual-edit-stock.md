@@ -59,7 +59,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 | Paper bags 15 x 6 x 20 (loose 95g, 150g in new box, loose handwash) | 17 | 13 | – | ✓ bought 10 |
 | Mailer boxes | 7 | 5 | – | – |
 | 150g candle boxes (new) | 94 | 2 | – | – |
-| 300ml pump bottles (150 bought 11/21, 107 used) | 43 | 30 | – | – |
+| 300ml pump bottles (150 bought 11/21, 113 used, after handwash Batch 1 on 12/12) | 37 | 30 | – | – |
 
 ---
 
