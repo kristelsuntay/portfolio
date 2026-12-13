@@ -23,15 +23,18 @@ No polysorbate.
 4. Add the water slowly while stirring. Stir 3 min.
 5. Fill each bottle to 90g.
 
+Whole grams (rounded; ethanol fills the rest so each total is exact):
+
 | Bottles | Ethanol 95% | Oil | DPG | Water | Total |
 |---|---|---|---|---|---|
-| 1 | 74.7g | 5.4g | 1.8g | 8.1g | 90g |
-| 2 | 149.4g | 10.8g | 3.6g | 16.2g | 180g |
-| 3 | 224.1g | 16.2g | 5.4g | 24.3g | 270g |
-| 4 | 298.8g | 21.6g | 7.2g | 32.4g | 360g |
-| 5 | 373.5g | 27.0g | 9.0g | 40.5g | 450g |
-| 6 | 448.2g | 32.4g | 10.8g | 48.6g | 540g |
-| 8 | 597.6g | 43.2g | 14.4g | 64.8g | 720g |
+| 1 | 75g | 5g | 2g | 8g | 90g |
+| 2 | 149g | 11g | 4g | 16g | 180g |
+| 3 | 225g | 16g | 5g | 24g | 270g |
+| 4 | 299g | 22g | 7g | 32g | 360g |
+| 5 | 373g | 27g | 9g | 41g | 450g |
+| 6 | 448g | 32g | 11g | 49g | 540g |
+| 7 | 522g | 38g | 13g | 57g | 630g |
+| 8 | 598g | 43g | 14g | 65g | 720g |
 
 8 bottles is the most a 1L jar holds.
 
