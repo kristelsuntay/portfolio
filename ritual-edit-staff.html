@@ -227,6 +227,22 @@ details.more .inner{display:flex;flex-direction:column;gap:10px}
 
 /* ===== HISTORY ===== */
 .hlist{display:flex;flex-direction:column;gap:12px}
+.sc-list{display:flex;flex-direction:column;gap:14px}
+.sc-day{background:var(--raise);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sc-day.today{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.sc-day.past{opacity:.55}
+.sc-dh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+.sc-dh b{font-size:15px}.sc-dh span{color:var(--muted);font-size:12.5px;white-space:nowrap}
+.sc-b{display:grid;grid-template-columns:120px minmax(0,1fr) 28px;gap:12px;align-items:center;width:100%;text-align:left;padding:11px 16px;border:none;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;cursor:pointer;border-radius:0}
+.sc-b:last-child{border-bottom:none}.sc-b:hover{background:var(--panel)}
+.sc-t{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;white-space:nowrap}
+.sc-b.done .sc-x{text-decoration:line-through;color:var(--muted)}
+.sc-c{width:20px;height:20px;border:1.5px solid var(--line-strong);border-radius:5px;display:grid;place-items:center;font-size:13px}
+.sc-b.done .sc-c{background:var(--ink);color:var(--accent-ink);border-color:var(--ink)}
+.sc-b.lunch .sc-x{color:var(--muted)}
+.btnlink{display:inline-flex;align-items:center;padding:7px 12px;border:1px solid var(--line);border-radius:9px;color:var(--ink);text-decoration:none;font-size:13px}
+@media (max-width:560px){.sc-b{grid-template-columns:92px minmax(0,1fr) 24px;padding:11px 12px}}
+
 .hgroup{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;animation:fadeUp .4s var(--ease) both;animation-delay:calc(var(--i,0) * 40ms)}
 .hgroup header{display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
 .hgroup header .when{font-weight:600}
@@ -503,7 +519,7 @@ table.rnt td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
 .mk-late{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--silver);text-underline-offset:3px}
 .mk-done{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:10px 18px 14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
 /* Staff see only the Packing view. This hides the owner's tools from the page; the sheet's own sharing decides what they can really change. */
-body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,body.staff #viewInvoice,body.staff #viewHistory,body.staff #viewCalc{display:none!important}
+body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,body.staff #viewInvoice,body.staff #viewHistory,body.staff #viewSched,body.staff #viewCalc{display:none!important}
 @media (max-width:720px){
   .pk-tabs button{flex-direction:column;gap:0;padding:8px 4px;font-size:13.5px}
   .pk-head{padding:14px 14px 10px}
@@ -627,6 +643,7 @@ body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,
       <button type="button" role="tab" id="tabMake" aria-selected="false">Make</button>
       <button type="button" role="tab" id="tabPacking" aria-selected="false">Pack</button>
       <button type="button" role="tab" id="tabInvoice" aria-selected="false"><span class="lg">Order </span>Summary</button>
+      <button type="button" role="tab" id="tabSched" aria-selected="false">Calendar</button>
       <button type="button" role="tab" id="tabCalc" aria-selected="false">Calculator</button>
       <button type="button" role="tab" id="tabHistory" aria-selected="false">History</button>
     </div>
@@ -770,6 +787,12 @@ body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,
       </div>
       <div class="cx-out" id="cxOut"></div>
     </div>
+  </section>
+
+  <section id="viewSched" class="view" hidden>
+    <div class="vhead"><div><h1 class="vtitle">Calendar</h1><p class="vsub">Daily blocks from the Schedule tab in your sheet. Tap a block to mark it done.</p></div>
+      <div class="acts"><button type="button" id="schedReload">Refresh</button><a class="btnlink" href="https://docs.google.com/spreadsheets/d/1A2cpbMncgIm1gOTHNSi7E6r1xwglBI3PM-MODBy7BXc/edit#gid=777002" target="_blank" rel="noopener">Edit in sheet ↗</a></div></div>
+    <div class="sc-list" id="scList"><div class="skel" style="height:120px"></div></div>
   </section>
 
   <section id="viewHistory" class="view" hidden>
@@ -1439,7 +1462,7 @@ function moveInd(){
 function setView(v){
   view = v;
   /* Make and Pack are two tabs over the same fulfilment view. */
-  const TABS = [["orders","tabOrders","viewOrders"],["make","tabMake","viewPacking"],["packing","tabPacking","viewPacking"],["invoice","tabInvoice","viewInvoice"],["calc","tabCalc","viewCalc"],["history","tabHistory","viewHistory"]];
+  const TABS = [["orders","tabOrders","viewOrders"],["make","tabMake","viewPacking"],["packing","tabPacking","viewPacking"],["invoice","tabInvoice","viewInvoice"],["calc","tabCalc","viewCalc"],["sched","tabSched","viewSched"],["history","tabHistory","viewHistory"]];
   TABS.forEach(([k,t]) => $(t).setAttribute("aria-selected", v===k));
   const on = (TABS.find(([k]) => k === v) || [])[2];
   [...new Set(TABS.map(([,,s]) => s))].forEach(s => { const el = $(s); el.hidden = s !== on;
@@ -1449,6 +1472,7 @@ function setView(v){
   else if(v==="invoice"){ ensureSelection(); renderOrders(); fillEditor(); drawPaper(); }
   else if(v==="packing" || v==="make") Pack.render();
   else if(v==="calc") Calc.render();
+  else if(v==="sched") Sched.render(true);
   else { renderHistory(); if(mcp) loadHistory(); }
   scrollTo({ top:0, behavior:"smooth" });
 }
@@ -3013,4 +3037,48 @@ const Calc = (() => {
 })();
 </script>
 
-
+<script>
+/* ---------- CALENDAR ----------
+   Reads Schedule!A:D (DATE, TIME, BLOCK, DONE). Tapping a block toggles DONE in the sheet. */
+const Sched = (() => {
+  const STAB = "Schedule", SID = 777002;
+  let rows = [], loaded = false, busy = false;
+  const iso = d => { const m = String(d||"").match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/); if(!m) return ""; const y = m[3].length===2 ? "20"+m[3] : m[3]; return `${y}-${m[1].padStart(2,"0")}-${m[2].padStart(2,"0")}`; };
+  const todayIso = () => { const t = new Date(); return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`; };
+  const startMin = t => { const m = String(t).match(/(\d{1,2}):(\d{2})/); return m ? (+m[1])*60 + (+m[2]) : 9999; };
+  async function load(){
+    if(!mcp || busy) return; busy = true;
+    try{
+      const r = await mcp.callTool(SHEETS, "get_values", { spreadsheetId:SHEET_ID, range:`${STAB}!A1:D500` }, { cache:false });
+      const p = typeof r.payload === "string" ? JSON.parse(r.payload) : r.payload;
+      rows = (p.values || []).slice(1).map((v,i) => ({ row:i+2, date:iso(v[0]), time:v[1]||"", block:v[2]||"", done:!!String(v[3]||"").trim() })).filter(x => x.date && x.block);
+      loaded = true;
+    }catch(e){ busy = false; $("scList").innerHTML = `<div class="empty"><strong>Couldn't read the Schedule tab</strong>${esc(e && e.message || e)}</div>`; return; }
+    busy = false; draw();
+  }
+  function draw(){
+    if(!loaded){ $("scList").innerHTML = mcp ? `<div class="skel" style="height:120px"></div>` : `<div class="empty"><strong>Calendar lives in Google Sheets</strong>Open this page in claude.ai to load it.</div>`; return; }
+    if(!rows.length){ $("scList").innerHTML = `<div class="empty"><strong>No blocks yet</strong>Add rows to the Schedule tab: date, time, block.</div>`; return; }
+    const today = todayIso(), days = {};
+    rows.forEach(x => (days[x.date] = days[x.date] || []).push(x));
+    $("scList").innerHTML = Object.keys(days).sort().map(d => {
+      const list = days[d].sort((a,b) => startMin(a.time) - startMin(b.time));
+      const left = list.filter(x => !x.done && !/^lunch$/i.test(x.block)).length;
+      const head = new Date(d+"T00:00").toLocaleDateString([], { weekday:"long", month:"short", day:"numeric" });
+      return `<div class="sc-day${d===today?" today":""}${d<today?" past":""}"><div class="sc-dh"><b>${esc(head)}${d===today?" · Today":""}</b><span>${left ? left+" left" : "All done"}</span></div>` +
+        list.map(x => `<button type="button" class="sc-b${x.done?" done":""}${/^lunch$/i.test(x.block)?" lunch":""}" data-r="${x.row}"><span class="sc-t">${esc(x.time)}</span><span class="sc-x">${esc(x.block)}</span><span class="sc-c">${x.done?"✓":""}</span></button>`).join("") + `</div>`;
+    }).join("");
+  }
+  async function toggle(r){
+    const x = rows.find(y => y.row === r); if(!x || !mcp) return;
+    x.done = !x.done; draw();
+    try{
+      await mcp.callTool(SHEETS, "update_spreadsheet", { spreadsheetId:SHEET_ID, requests:[{ updateCells:{ start:{ sheetId:SID, rowIndex:r-1, columnIndex:3 }, rows:[{ values:[{ userEnteredValue:{ stringValue: x.done ? "✓" : "" } }] }], fields:"userEnteredValue" } }] });
+    }catch(e){ x.done = !x.done; draw(); toast("Couldn't save to the sheet"); }
+  }
+  $("scList").addEventListener("click", e => { const b = e.target.closest(".sc-b"); if(b) toggle(+b.dataset.r); });
+  $("schedReload").addEventListener("click", () => load());
+  $("tabSched").addEventListener("click", () => setView("sched"));
+  return { render(fetch){ draw(); if(fetch || !loaded) load(); } };
+})();
+</script>
