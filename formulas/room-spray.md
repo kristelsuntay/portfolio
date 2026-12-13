@@ -1,19 +1,32 @@
 # Room & Linen Spray: Formula
 
-The Ritual Edit · 100ml room & linen spray · updated 12 December 2026
+The Ritual Edit · 100ml room & linen spray · updated 13 December 2026
 
 ## Formula (use this one): 6% oil, low water
 
-Set 9 Dec 2026. Fill is 90g per bottle (confirmed by Kristel 12 Dec). The studio uses these numbers.
+Set 9 Dec 2026. **Fill is 85g per bottle** (Kristel, 13 Dec). 100ml of this spray weighs about 84g, so 85g is a full 100ml. The studio uses these numbers.
 
-| Ingredient | Per bottle (90g) |
-|---|---|
-| Ethanol 95% | 74.7g |
-| Distilled water | 8.1g |
-| DPG | 1.8g |
-| Fragrance oil | 5.4g |
+By weight: ethanol 83% · water 9% · DPG 2% · oil 6%.
+
+| Ingredient | Per 100g (test batch) | Per bottle (85g) |
+|---|---|---|
+| Ethanol 95% | 83g | 70g |
+| Distilled water | 9g | 8g |
+| DPG | 2g | 2g |
+| Fragrance oil | 6g | 5g |
 
 No polysorbate.
+
+### Why 85g (weight per 1ml)
+
+| Ingredient | g per ml |
+|---|---|
+| Ethanol 95% | 0.81 |
+| Distilled water | 1.00 |
+| DPG | 1.02 |
+| Fragrance oil | ~0.97 (varies 0.95–1.0) |
+
+100g of the mix ≈ 119ml, less a little shrinkage when ethanol and water mix, so 100ml ≈ 84g.
 
 ### How to mix
 
@@ -21,20 +34,20 @@ No polysorbate.
 2. Tare. Add oil.
 3. Tare. Add DPG. Stir 2 min.
 4. Add the water slowly while stirring. Stir 3 min.
-5. Fill each bottle to 90g.
+5. Fill each bottle to 85g.
 
 Whole grams (rounded; ethanol fills the rest so each total is exact):
 
 | Bottles | Ethanol 95% | Oil | DPG | Water | Total |
 |---|---|---|---|---|---|
-| 1 | 75g | 5g | 2g | 8g | 90g |
-| 2 | 149g | 11g | 4g | 16g | 180g |
-| 3 | 225g | 16g | 5g | 24g | 270g |
-| 4 | 299g | 22g | 7g | 32g | 360g |
-| 5 | 373g | 27g | 9g | 41g | 450g |
-| 6 | 448g | 32g | 11g | 49g | 540g |
-| 7 | 522g | 38g | 13g | 57g | 630g |
-| 8 | 598g | 43g | 14g | 65g | 720g |
+| 1 | 70g | 5g | 2g | 8g | 85g |
+| 2 | 142g | 10g | 3g | 15g | 170g |
+| 3 | 212g | 15g | 5g | 23g | 255g |
+| 4 | 282g | 20g | 7g | 31g | 340g |
+| 5 | 352g | 26g | 9g | 38g | 425g |
+| 6 | 423g | 31g | 10g | 46g | 510g |
+| 7 | 493g | 36g | 12g | 54g | 595g |
+| 8 | 564g | 41g | 14g | 61g | 680g |
 
 8 bottles is the most a 1L jar holds.
 
@@ -62,14 +75,14 @@ Whole grams (rounded; ethanol fills the rest so each total is exact):
 
 | Item | Per bottle |
 |---|---|
-| Ethanol 95%, 74.7g (about ₱0.26/g) | ₱19.40 |
-| Fragrance oil, 5.4g (₱5/g) | ₱27.00 |
-| DPG, 1.8g | ₱0.50 |
+| Ethanol 95%, 70g (about ₱0.26/g) | ₱18.20 |
+| Fragrance oil, 5g (₱5/g) | ₱25.00 |
+| DPG, 2g | ₱0.55 |
 | Water | ₱0.10 |
-| **Liquid** | **≈ ₱47** |
+| **Liquid** | **≈ ₱44** |
 | Spray bottle (Soap-a-Holic, 12 Dec) | ₱21.85 |
 | Label | ₱2 |
-| **Total** | **≈ ₱71** |
+| **Total** | **≈ ₱68** |
 
 Spray white cotton from 30cm, let it dry, and check for marks before selling.
 
