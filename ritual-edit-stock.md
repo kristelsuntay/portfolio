@@ -1,6 +1,6 @@
 # The Ritual Edit — Stock & Order Plan
 
-**Updated:** 12/12/2026
+**Updated:** 12/13/2026
 Covers all pending orders due 12/15–12/20 (incl. 5 Holiday Duos, Spruce & Juniper spray + Apple & Cinnamon handwash, due 12/15) plus an Apple & Cinnamon Holiday Trio + 2 sprays (TRE-048, no date yet). Shelf stock is already assigned to the soonest orders and marked made.
 
 ---
@@ -9,9 +9,11 @@ Covers all pending orders due 12/15–12/20 (incl. 5 Holiday Duos, Spruce & Juni
 
 Nothing left to buy.
 
-✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 20 spray bottles + 20 spray boxes (Soap-a-Holic, ₱690, reorder after cancelling the first) · 6 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱509, reorder after cancelling the first; 1 jar + 2 vessels extra for min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147, arrives 12/12–12/16) · Crystal Pine 30ml (Asteria, ₱259, arrives 12/12) · 10 paper bags 22 x 10 x 18 (G Box, ₱149)
+✓ Bought 12/12: CAPB 1L + Glycerin 250g (Homanka, ₱276) · 20 spray bottles + 20 spray boxes (Soap-a-Holic, ₱690, reorder after cancelling the first) · 6 jars 100ml + 4 vessels 200ml + 2 silver lids (EOBN, ₱509, reorder after cancelling the first; 1 jar + 2 vessels extra for min. order) · 10 paper bags 15 x 6 x 20 + 2 shredded paper (TBox, ₱171) · SLES 1kg (Chemscents, ₱147) · Crystal Pine 30ml (Asteria, ₱259, arrives 12/12) · 10 paper bags 22 x 10 x 18 (G Box, ₱149)
 
-Ethanol not needed: ~3.06L left, need 2.35L.
+✓ Delivered 12/13: Homanka CAPB + glycerin · EOBN jars, vessels, lids · TBox bags + shredded paper · G Box bags · Chemscents SLES
+
+✓ Bought 12/13: Ethanol 95% 1L (Homanka, ₱235, arrives 12/14–12/16)
 
 Plus oil for the undecided scent (31g → buy 50g) once picked. Prices are before vouchers and shipping.
 
@@ -43,7 +45,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 
 | Supply | Have | Need | Short | Buy |
 |---|---|---|---|---|
-| 95g jars | 14 (8 + 6 on order) | 13 | – | ✓ bought 6 |
+| 95g jars | 14 (6 received 12/13) | 13 | – | ✓ bought 6 |
 | 150g vessels | 4 | 2 | – | ✓ bought 4 |
 | Soy wax | 1.5kg | 1.42kg | – | – |
 | Beeswax | 500g | – | – | – |
@@ -55,7 +57,7 @@ Per piece: 95g candle 7.0g · 150g candle 11.1g · spray 5.1g · handwash 3.3g (
 | SLES | ~1,800g | 1,148g | – | ✓ bought 1kg |
 | Phenoxyethanol | ~300ml | 83g | – | – |
 | Polysorbate 20 | ~120ml | 25g | – | – |
-| Paper bags 22 x 10 x 18 (sets + 150g in mailer) | 41 (31 + 10 on order) | 36 | – | ✓ bought 10 |
+| Paper bags 22 x 10 x 18 (sets + 150g in mailer) | 41 (10 received 12/13) | 36 | – | ✓ bought 10 |
 | Paper bags 15 x 6 x 20 (loose 95g, 150g in new box, loose handwash) | 17 | 13 | – | ✓ bought 10 |
 | Mailer boxes | 7 | 5 | – | – |
 | 150g candle boxes (new) | 94 | 2 | – | – |
