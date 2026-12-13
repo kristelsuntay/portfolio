@@ -31,7 +31,7 @@ Make one big unscented base, then add each scent to its own bottle.
 | Tick | Have ready |
 |---|---|
 | ☐ | Kitchen scale that reads 0.1g |
-| ☐ | One big bowl or pitcher, at least 3L |
+| ☐ | One big bowl or pitcher, at least 3L. Buckets on hand: 6L (biggest, fits up to 17 bottles) and 4L (fits up to 12 bottles) |
 | ☐ | A silicone spatula (stir with this, not a whisk) |
 | ☐ | 8 small cups, one per bottle, labelled with the scent |
 | ☐ | 8 pump bottles, washed and fully dry |
