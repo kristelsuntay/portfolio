@@ -189,8 +189,9 @@ select{box-sizing:border-box;max-width:100%;min-height:40px}
 .app{display:grid;grid-template-columns:minmax(300px,390px) minmax(0,1fr);gap:20px}
 .side{display:flex;flex-direction:column;gap:16px;min-width:0}
 .disc{display:grid;grid-template-columns:minmax(0,1fr) 64px auto;gap:6px}
-.filters{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
-.filters select{width:auto}
+.filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.filters input{grid-column:1/-1}
+.filters select{width:100%}
 .orders{display:flex;flex-direction:column;max-height:340px;overflow:auto;margin:0 -6px}
 .orow{display:flex;align-items:flex-start;gap:2px}
 .orow .pick{width:auto;margin:11px 4px 0 6px;flex:none;accent-color:var(--accent)}
@@ -700,6 +701,7 @@ body.staff .navrow,body.staff #savebar,body.staff .src a,body.staff #viewOrders,
           <div class="filters">
             <input id="search" type="search" placeholder="Search name, item or TRE number" aria-label="Search orders">
             <select id="filter" aria-label="Show paid or unpaid entries"><option value="all">Paid &amp; unpaid</option><option value="paid">Paid only</option><option value="unpaid">Unpaid only</option></select>
+            <select id="sort" aria-label="Sort orders"><option value="new">Newest order first</option><option value="due">Due date, soonest first</option></select>
           </div>
           <div class="state" id="selInfo" style="font-size:12px"></div>
           <div class="orders" id="orders" role="list"></div>
@@ -1553,6 +1555,9 @@ function renderOrders(){
   const groups = buildGroups();
   const list = groups.filter(g => (f==="all" || (f==="paid") === g.paid) &&
     (!q || [g.no, g.customers.join(" "), ...g.rows.map(x=>x.cur.item)].join(" ").toLowerCase().includes(q)));
+  /* Due date = earliest delivery date among items not yet served. Orders with none go last. */
+  list.forEach(g => { g.due = deliverBy(g.rows); });
+  if($("sort").value === "due") list.sort((a,b)=> (a.due ? a.due.getTime() : Infinity) - (b.due ? b.due.getTime() : Infinity) || noNum(b.no)-noNum(a.no));
   $("orders").innerHTML = list.map(g => { const on = !blank && g.rows.every(x=>selIds.has(x.id)); return `
     <div class="orow" role="listitem">
       <input type="checkbox" class="pick" data-key="${esc(g.key)}" ${on?"checked":""} aria-label="Add ${esc(g.no||"order")} ${g.paid?"paid":"unpaid"} to this summary">
@@ -1560,7 +1565,7 @@ function renderOrders(){
         <span class="no">${g.no ? esc(g.no) : "—"}</span>
         <span class="who">${esc(g.customers.join(", ")||"No name")}</span>
         <span class="amt">${money(g.amount)}</span>
-        <span class="meta">${esc(g.date||"")} · ${g.rows.length} item${g.rows.length>1?"s":""}
+        <span class="meta">${esc(g.date||"")} · ${g.rows.length} item${g.rows.length>1?"s":""}${g.due?` · due ${g.due.getMonth()+1}/${g.due.getDate()}`:""}
           ${g.paid?`<span class="pill paid">Paid${g.method?" · "+esc(g.method):""}</span>`:`<span class="pill">Unpaid</span>`}
           ${g.rows.some(isDirty)?`<span class="pill warn">Unsaved</span>`:""}</span>
       </button>
@@ -1583,6 +1588,7 @@ $("orders").addEventListener("click", e => { const b = e.target.closest(".order"
 $("orders").addEventListener("change", e => { if(e.target.classList.contains("pick")) pickGroup(e.target.dataset.key, e.target.checked); });
 $("search").addEventListener("input", renderOrders);
 $("filter").addEventListener("change", renderOrders);
+$("sort").addEventListener("change", renderOrders);
 
 function autosize(el){ el.style.height = "auto"; el.style.height = el.scrollHeight + "px"; }
 function warnFor(list){
