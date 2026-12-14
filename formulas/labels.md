@@ -15,3 +15,11 @@ Sizes are from Canva (pixels ÷ 96 = inches).
 
 - Print Then Cut area on A4: **6.75 × 9.25 in** (registration marks use the edges).
 - Plan: one A4 sheet per customer order, plus a cut-lines-only SVG.
+
+## Scents
+
+| Scent | Label line | Background | Text |
+|---|---|---|---|
+| Pine & Birchwood | Fresh pine. Green birch. Amber warmth. | Black Spruce `#16291F` | Not picked yet (cream `#F3EDE2` or gold `#C9A96A`) |
+
+Notes for Pine & Birchwood: top pine needle, eucalyptus · middle birchwood, sweet green leaves · base cedarwood, sugar, pine, amber.
