@@ -23,3 +23,12 @@ Sizes are from Canva (pixels ÷ 96 = inches).
 | Pine & Birchwood | Pine needles. Soft birchwood. Warm amber. | Black Spruce `#16291F` | White `#FFFFFF` |
 
 Notes for Pine & Birchwood: top pine needle, eucalyptus · middle birchwood, sweet green leaves · base cedarwood, sugar, pine, amber.
+
+Pine & Birchwood labels in Canva (each its own design, copied from an existing label so fonts and layout match):
+
+| Product | Canva design | Copied from |
+|---|---|---|
+| Candle 150g | Pine & Birchwood 150g Label | Signature Candle Labels, Cedar & Smoke |
+| Candle 95g | Pine & Birchwood 95g Label | Small Candle Label, Apple & Cinnamon |
+| Room spray 100ml | Pine & Birchwood Room Spray Label | 100ml Room Spray (1.75 x 3.75), Spruce & Juniper. Title at 25pt so "Birchwood" fits |
+| Handwash 300ml | Pine & Birchwood Handwash Label | Signature Candle Labels, Spruce & Juniper handwash |
