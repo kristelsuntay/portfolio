@@ -20,6 +20,6 @@ Sizes are from Canva (pixels ÷ 96 = inches).
 
 | Scent | Label line | Background | Text |
 |---|---|---|---|
-| Pine & Birchwood | Fresh pine. Green birch. Amber warmth. | Black Spruce `#16291F` | White `#FFFFFF` |
+| Pine & Birchwood | Pine needles. Soft birchwood. Warm amber. | Black Spruce `#16291F` | White `#FFFFFF` |
 
 Notes for Pine & Birchwood: top pine needle, eucalyptus · middle birchwood, sweet green leaves · base cedarwood, sugar, pine, amber.
