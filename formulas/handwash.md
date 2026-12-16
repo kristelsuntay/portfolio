@@ -107,6 +107,63 @@ The thickness can differ between scents. That's normal.
 3. Leave the caps off, or loosely on, for **24 hours**. The bubbles rise out and it clears.
 4. After 24 hours, screw the pumps on tight.
 
+## Sugar & Peppermint (Candy Cane): fix for not thickening
+
+Updated 16 Dec 2026. Not tested yet: make the 100g test first.
+
+### Why it stays thin
+
+- Candy Cane oil turns milky in water. It doesn't dissolve well, so it breaks up the soap structure that salt builds.
+- 1% oil is high for this scent.
+- Polysorbate 20 thins it a little more.
+- Too much salt also makes it thin again (the salt curve).
+
+### What changed
+
+| | Old | New |
+|---|---|---|
+| Oil | 1.0% | 0.7% |
+| SLES | 12% | 14% |
+| CAPB | 10% | 12% |
+| Polysorbate 20 | 0.3% | none |
+| How the oil goes in | Premixed with Polysorbate 20 | Stirred into the SLES and CAPB first |
+| Salt | about 2.3%, 1% at a time | start at 1%, then 0.25% at a time |
+| pH | 5.5–6.5 | 5.5–6.0 |
+
+### Formula
+
+| Ingredient | % | 100g test | Per bottle (302g) | 6 bottles (1,900g, 5% extra) |
+|---|---|---|---|---|
+| Distilled water | 67.1 | 67.1 g | 202.6 g | 1,274.9 g |
+| Disodium EDTA | 0.1 | 0.1 g | 0.3 g | 1.9 g |
+| Glycerin | 3.0 | 3.0 g | 9.1 g | 57.0 g |
+| SLES (70% gel) | 14.0 | 14.0 g | 42.3 g | 266.0 g |
+| CAPB | 12.0 | 12.0 g | 36.2 g | 228.0 g |
+| Candy Cane oil | 0.7 | 0.7 g | 2.1 g | 13.3 g |
+| Phenoxyethanol | 1.0 | 1.0 g | 3.0 g | 19.0 g |
+| Citric acid | ~0.1 | ~0.1 g | ~0.3 g | ~1.9 g |
+| Salt | ~2.0 | ~2.0 g | ~6.0 g | ~38 g |
+| **Total** | **100** | **100 g** | **302 g** | **1,900 g** |
+
+### Method
+
+1. Bowl 1: water, then EDTA (stir until dissolved), then glycerin.
+2. Bowl 2: SLES and CAPB. Add the Candy Cane oil and stir until it looks clear and even, with no oily streaks.
+3. Pour bowl 2 into bowl 1 slowly. Stir gently along the bottom until there are no lumps (10–20 min).
+4. Add phenoxyethanol and stir.
+5. Citric acid: add a little at a time until the pH strip shows 5.5–6.0.
+6. Salt: start with 1% (1g for the test, 19g for 6 bottles). Stir, wait 2 minutes. Then add 0.25% at a time (0.25g for the test, 4.75g for 6 bottles) until it moves like honey.
+7. Stop at 2.5% salt total (2.5g for the test, 47.5g for 6 bottles). If it's still thin, don't add more salt. Add 2% more CAPB (2g for the test, 38g for 6 bottles) instead.
+8. Rest 24 hours before you judge it. It thickens a little more as the bubbles leave.
+
+If it turns cloudy, add 0.3% Polysorbate 20 (0.3g per 100g). Expect it to get a little thinner.
+
+### To save the failed test
+
+- Don't add more salt.
+- Add CAPB 2g per 100g and stir gently. Wait 10 minutes.
+- If it's still thin, add another 2g CAPB.
+
 ## Cost per gram (from the Purchase Log)
 
 Prices are the final amount paid after vouchers.
