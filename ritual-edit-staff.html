@@ -406,6 +406,14 @@ table.rnt td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
 .ph-tot .gr span:last-child{font-family:var(--font-display);font-size:30px;font-weight:400;line-height:1}
 .ph-foot{margin-top:auto;padding:10px 0 20px;display:flex;justify-content:space-between;font-size:12px;color:var(--p-faint)}
 .phone.tall .ph-foot{padding-bottom:28px}
+/* Big orders: tighter rows first, then one long image so the whole order stays in a single picture. */
+.phone.compact .ph-head{padding-bottom:16px}.phone.compact .ph-title{font-size:28px;margin-top:10px}
+.phone.compact .ph-body{padding-top:12px}
+.phone.compact .ph-row{padding:5px 0;font-size:14px;line-height:1.35}
+.phone.compact .ph-row .s{font-size:12px;margin-top:1px}
+.phone.compact .ph-sec{padding:10px 0 2px}
+.phone.compact .ph-sum{padding-top:10px}
+.phone.long{height:auto}.phone.long .ph-body{flex:none;overflow:visible}
 /* ===== NEW ORDER cart ===== */
 .cart-totals{display:flex;flex-direction:column;gap:2px;background:var(--bg);border-radius:10px;padding:12px 14px;font-variant-numeric:tabular-nums}
 .cart-totals .crow{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
@@ -1808,7 +1816,7 @@ function drawPaper(){
   if(pages.length > 1) pages.forEach((p,i) => p.insertAdjacentHTML("beforeend", `<div class="p-pageno">Page ${i+1} of ${pages.length}</div>`));
   fit();
 }
-/* Phone image (layout 7E): 4:5 page when the whole order fits, else 9:16 pages.
+/* Phone image (layout 7E): 4:5 page when the whole order fits, else 9:16, else 9:16 with tighter rows, else one long image.
    The last page always carries the totals plus at least one item. */
 function drawPhone(){
   const m = meta() || { date:"", bill:"", bill2:"" };
@@ -1851,13 +1859,14 @@ function drawPhone(){
   const end = `<div class="ph-sum">${qr}<div class="ph-tot">${L.map(([a,b,c])=>`<div class="${c||""}"><span>${a}</span><span>${b}</span></div>`).join("")}</div></div>`;
   const foot = `<div class="ph-foot"><span>Thank you for your order</span><span class="pn"></span></div>`;
   const host = $("pages");
-  const build = tall => {
+  const build = (tall, more = "") => {
     host.innerHTML = "";
     const pages = [];
     let pg, body;
-    const newPage = first => { pg = document.createElement("div"); pg.className = "phone" + (tall ? " tall" : "");
+    const long = more.includes("long");
+    const newPage = first => { pg = document.createElement("div"); pg.className = "phone" + (tall ? " tall" : "") + (more ? " " + more : "");
       pg.innerHTML = (first ? head : mini) + `<div class="ph-body">${thead}</div>`; host.appendChild(pg); pages.push(pg); body = pg.querySelector(".ph-body"); };
-    const fits = () => body.scrollHeight <= body.clientHeight + 1;
+    const fits = () => long || body.scrollHeight <= body.clientHeight + 1;
     const tryPut = html => { body.insertAdjacentHTML("beforeend", html + foot); const ok = fits(); body.lastElementChild.remove(); if(!ok) body.lastElementChild.remove(); return ok; };
     newPage(true);
     rows.forEach(r => { if(!tryPut(r)){ newPage(false); body.insertAdjacentHTML("beforeend", r); } });
@@ -1869,7 +1878,7 @@ function drawPhone(){
     pages.forEach((p,i) => { p.querySelector(".ph-body").insertAdjacentHTML("beforeend", foot); if(pages.length > 1) p.querySelector(".pn").textContent = `${i+1} / ${pages.length}`; });
     return pages;
   };
-  if(build(false).length > 1) build(true);
+  if(build(false).length > 1 && build(true).length > 1 && build(true, "compact").length > 1) build(true, "compact long");
   fit();
 }
 function fit(){
