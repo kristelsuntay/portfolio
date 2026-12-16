@@ -114,7 +114,7 @@ Updated 16 Dec 2026. Not tested yet: make the 100g test first.
 ### Why it stays thin
 
 - Candy Cane oil turns milky in water. It doesn't dissolve well, so it breaks up the soap structure that salt builds.
-- 1% oil is high for this scent.
+- 1% oil is high for this scent. Peppermint is strong, so 0.5% still smells.
 - Polysorbate 20 thins it a little more.
 - Too much salt also makes it thin again (the salt curve).
 
@@ -122,7 +122,7 @@ Updated 16 Dec 2026. Not tested yet: make the 100g test first.
 
 | | Old | New |
 |---|---|---|
-| Oil | 1.0% | 0.7% |
+| Oil | 1.0% | 0.5% |
 | SLES | 12% | 14% |
 | CAPB | 10% | 12% |
 | Polysorbate 20 | 0.3% | none |
@@ -134,12 +134,12 @@ Updated 16 Dec 2026. Not tested yet: make the 100g test first.
 
 | Ingredient | % | 100g test | Per bottle (302g) | 6 bottles (1,900g, 5% extra) |
 |---|---|---|---|---|
-| Distilled water | 67.1 | 67.1 g | 202.6 g | 1,274.9 g |
+| Distilled water | 67.3 | 67.3 g | 203.2 g | 1,278.7 g |
 | Disodium EDTA | 0.1 | 0.1 g | 0.3 g | 1.9 g |
 | Glycerin | 3.0 | 3.0 g | 9.1 g | 57.0 g |
 | SLES (70% gel) | 14.0 | 14.0 g | 42.3 g | 266.0 g |
 | CAPB | 12.0 | 12.0 g | 36.2 g | 228.0 g |
-| Candy Cane oil | 0.7 | 0.7 g | 2.1 g | 13.3 g |
+| Candy Cane oil | 0.5 | 0.5 g | 1.5 g | 9.5 g |
 | Phenoxyethanol | 1.0 | 1.0 g | 3.0 g | 19.0 g |
 | Citric acid | ~0.1 | ~0.1 g | ~0.3 g | ~1.9 g |
 | Salt | ~2.0 | ~2.0 g | ~6.0 g | ~38 g |
