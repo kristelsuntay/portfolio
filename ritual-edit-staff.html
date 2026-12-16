@@ -994,7 +994,7 @@ function orderGroups(includeDeleted){
 
 /* ---------- data check ---------- */
 function issues(){
-  const out = [], prod = new Set(catalog().map(p=>nameKey(p.name))), now = new Date(), seen = {};
+  const out = [], now = new Date(), seen = {};
   live().forEach(x => {
     const c = x.cur; if(!c.item) return;
     const d = parseSheetDate(c.date), dd = parseSheetDate(c.served);
@@ -1010,12 +1010,19 @@ function issues(){
     const dv = parseSheetDate(c.deliv);
     if(dv && d && dv < d) out.push({ x, why:`Delivery date (${c.deliv}) is before the order date (${c.date})` });
     if(dv && !c.served && !isShip(x) && dv < new Date(now.getFullYear(), now.getMonth(), now.getDate())) out.push({ x, why:`Delivery was due ${shortDate(dv)} and it hasn't been served`, follow:true });
-    if(products.length && !isShip(x) && !prod.has(nameKey(c.item))) out.push({ x, why:"Item isn't in the Products list" });
     if(!isPaid(c) && d){ const days = Math.floor((now - d)/864e5); if(days > 14) out.push({ x, why:`Unpaid for ${days} days`, follow:true }); }
     const k = [orderKey(c), nameKey(c.item), num(c.price)].join("|");
     if(seen[k]) out.push({ x, why:"Same item listed twice in this order. Combine into one row with a higher qty?" }); else seen[k] = 1;
   });
   return out;
+}
+/* One entry per order, so a 10-line order with one problem counts once. */
+function attnGroups(){
+  const m = new Map();
+  issues().forEach(i => { const k = orderKey(i.x.cur);
+    if(!m.has(k)) m.set(k, { x:i.x, rows:new Set(), whys:new Set(), follow:true });
+    const g = m.get(k); g.rows.add(i.x.id); g.whys.add(i.why); g.follow = g.follow && !!i.follow; });
+  return [...m.values()];
 }
 
 /* ---------- merge suggestions ----------
@@ -1077,7 +1084,7 @@ function renderKpis(){
   const serve = gs.filter(g=>g.toServe);
   const now = new Date(), mStart = new Date(now.getFullYear(), now.getMonth(), 1);
   const month = live().filter(x => { const d = parseSheetDate(x.cur.date); return d && d >= mStart; }).reduce((s,x)=>s+netOf(x.cur),0);
-  const n = loaded ? issues().length + mergeSuggestions().length : 0;
+  const n = loaded ? attnGroups().length + mergeSuggestions().length : 0;
   const f = $("oFilter").value;
   $("kpis").innerHTML = `
     <button type="button" class="kpi" data-k="unpaid" aria-pressed="${f==="unpaid"}"><span class="k">To collect</span><span class="v">${loaded?money(owed):"—"}</span><span class="s">${loaded?`${owing.length} order${owing.length===1?"":"s"}`:"Loading…"}</span></button>
@@ -1092,14 +1099,14 @@ $("kpis").addEventListener("click", e => {
   if(b.dataset.k === "month"){ $("oSearch").value = ""; $("oFilter").value = "all"; renderLog(); }
 });
 function renderAttn(){
-  const iss = loaded ? issues() : [], ms = loaded ? mergeSuggestions() : [];
+  const iss = loaded ? attnGroups() : [], ms = loaded ? mergeSuggestions() : [];
   if(!attnOpen || !(iss.length + ms.length)){ $("attn").hidden = true; return; }
   $("attn").hidden = false;
-  $("attn").innerHTML = `<header><strong>${iss.length + ms.length} thing${iss.length + ms.length===1?"":"s"} to check</strong><button type="button" class="ghost" id="attnClose">Close</button></header>
+  $("attn").innerHTML = `<header><strong>${iss.length + ms.length} order${iss.length + ms.length===1?"":"s"} to check</strong><button type="button" class="ghost" id="attnClose">Close</button></header>
     <ul>${ms.map((m,i) => `<li><button type="button" data-merge="${i}"><span class="pill warn">Merge?</span>
       <span><span class="who">${esc(m.keep.cust)}</span> · <span class="why">${esc(m.keep.no||"no no.")} and ${esc(m.fold.no||"no no.")}</span><br><span class="why">${m.strong?"Same customer, same day. Looks like one order.":"Same customer within 3 days. Possibly one order."}</span></span><span class="go">Merge into ${esc(m.keep.no||"first")}</span></button></li>`).join("")}
     ${iss.map(i => `<li><button type="button" data-id="${i.x.id}"><span class="pill ${i.follow?"warn":"bad"}">${esc(i.x.cur.no||"No no.")}</span>
-      <span><span class="who">${esc(i.x.cur.cust)}</span> · <span class="why">${esc(i.x.cur.item)}</span><br><span class="why">${esc(i.why)}</span></span><span class="go">Open</span></button></li>`).join("")}</ul>`;
+      <span><span class="who">${esc(i.x.cur.cust)}</span> · <span class="why">${i.rows.size > 1 ? i.rows.size + " items" : esc(i.x.cur.item)}</span><br><span class="why">${[...i.whys].map(esc).join("<br>")}</span></span><span class="go">Open</span></button></li>`).join("")}</ul>`;
 }
 $("attn").addEventListener("click", e => {
   if(e.target.id === "attnClose"){ attnOpen = false; renderLog(); return; }
