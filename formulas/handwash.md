@@ -109,7 +109,7 @@ The thickness can differ between scents. That's normal.
 
 ## Sugar & Peppermint (Candy Cane): fix for not thickening
 
-Updated 16 Dec 2026. Not tested yet: make the 100g test first.
+Updated 17 Dec 2026. First 6-bottle batch made 17 Dec: see the batch log below.
 
 ### Why it stays thin
 
@@ -163,6 +163,28 @@ If it turns cloudy, add 0.3% Polysorbate 20 (0.3g per 100g). Expect it to get a 
 - Don't add more salt.
 - Add CAPB 2g per 100g and stir gently. Wait 10 minutes.
 - If it's still thin, add another 2g CAPB.
+
+### Batch log
+
+**17 Dec 2026: 6 bottles (Elisha 5, Marie 1), 1,900g, new formula**
+
+| Step | What happened |
+|---|---|
+| Made | New formula as above. Oil 9.5g (0.5%), stirred into the SLES and CAPB first. No Polysorbate 20 |
+| Color | Stayed clear. The oil mixed in well |
+| Thickness | Too thick. It set like a gel |
+| Scent | Too weak at 0.5% |
+| Fix | Added 1.9g more Candy Cane oil. Total oil 11.4g (0.6%). Mixed on slow 3–5 min until even |
+| Result | Thinned to a good thickness, scent better. No water needed |
+| Rest | Left in the bucket overnight, lid loose. Bottle on 18 Dec |
+
+**What we learned**
+
+- Extra oil thins this base, so oil can fix a gel and the weak scent at the same time.
+- 0.5% oil is too weak for Candy Cane. Use **0.6% (11.4g per 1,900g)** next time.
+- Fix order for a gel: oil first (up to 0.7% total), then distilled water 1% at a time (19g per 1,900g, max 5%), then glycerin 0.5%.
+- Stop adding salt while it's still a little runny. It keeps thickening.
+- Salt used this batch: not recorded. Write it down next time.
 
 ## Cost per gram (from the Purchase Log)
 
