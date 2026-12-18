@@ -5,6 +5,17 @@ Covers all pending orders due 12/15–12/20 (incl. 5 Holiday Duos, Spruce & Juni
 
 ---
 
+## Paper bag rules (one bag per item)
+
+| Item | Bag |
+|---|---|
+| Handwash 300ml | 15 x 6 x 20 |
+| Room spray 100ml | 15 x 6 x 20 |
+| 95g candle | 12 x 5.7 x 16 |
+| 150g candle | 22 x 10 x 18 |
+
+---
+
 ## 1. Shopping list (by shop)
 
 Nothing left to buy.
