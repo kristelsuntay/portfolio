@@ -46,4 +46,9 @@ Goal: keep these prices and lower costs to reach 3.2–3.5×. Fragrance oil targ
 | 95g candle | 12 x 5.7 x 16 |
 | 150g candle | 22 x 10 x 18 |
 
-To confirm: whether a set goes in one 22 x 10 x 18 bag or each item gets its own bag.
+Sets: one bag per set.
+
+| Set | Bag |
+|---|---|
+| Trio (95g candle + spray + handwash) | 22 x 10 x 18 |
+| Spray & Wash | 15 x 6 x 20 |
