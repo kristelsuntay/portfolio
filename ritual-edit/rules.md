@@ -53,13 +53,4 @@ Sets: one bag per set.
 | Trio (95g candle + spray + handwash) | 22 x 10 x 18 |
 | Spray & Wash | 15 x 6 x 20 |
 
-## Outer packaging (on top of paper bags)
-
-Rule: outer packaging costs no more than about 2.5% of the order total.
-
-| Paper bags in the order | Use | Cost each | Worth it from |
-|---|---|---|---|
-| 1–2 | Nothing. Frosted plastic only if courier or rain | ₱3–5 | Any order |
-| 3–4 | Eco tote ES#9 (17 x 17 in, gusset 8 in or more) | about ₱20–25 | ₱1,000 |
-| 5–8 | XXL tote, only if 5–8 bags fit | ₱45 | ₱1,800 |
-| 9 or more (bulk) | Carton box, reused if possible | ₱0–62 | Any bulk order |
+Bulk orders (like Gayle's 20 sets) are delivered in carton boxes, so no plastic bags. Plastic bags (30 x 40 x 10, matte) are only for small orders handed out or sent by courier without a box.
