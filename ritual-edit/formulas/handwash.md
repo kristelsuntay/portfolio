@@ -109,8 +109,9 @@ Too thick the next day: add water 19g at a time, max 95g.
 | Made | Formula above, all in one bowl |
 | Oil | 11.4g (0.6%) |
 | Polysorbate 20 | 14.4g in total: 3.4g planned, then 8g and 3g more because it looked hazy |
-| Result | Hazy right after the oil. Check after resting |
+| Result | Success. Hazy right after the oil, fine after resting. A bit thinner than wanted |
 | Salt used | Not recorded yet |
+| Next time | For more thickness, try 1 or 2 more salt steps (4.75g each), tested in a 100g cup first. The extra Polysorbate 20 likely thinned it, so aim to need less |
 
 **What we learned**
 
