@@ -37,7 +37,7 @@ Goal: keep these prices and lower costs to reach 3.2–3.5×. Fragrance oil targ
 | Handwash 300ml | 302g | 1% standard. Sugar & Peppermint 0.6%. Lower for a batch if asked |
 | Room spray 100ml | 85g (to confirm: 89–90g used on 18 Dec) | 6% |
 
-## Paper bags (one bag per item)
+## Paper bags (one bag per loose item)
 
 | Item | Bag |
 |---|---|
