@@ -52,3 +52,5 @@ Sets: one bag per set.
 |---|---|
 | Trio (95g candle + spray + handwash) | 22 x 10 x 18 |
 | Spray & Wash | 15 x 6 x 20 |
+
+Bulk orders (like Gayle's 20 sets) are delivered in carton boxes, so no plastic bags. Plastic bags (30 x 40 x 10, matte) are only for small orders handed out or sent by courier without a box.
