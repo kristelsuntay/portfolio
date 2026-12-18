@@ -120,6 +120,17 @@ Too thick the next day: add water 19g at a time, max 95g.
 - Haze right after mixing is usually air. Rest it before adding anything.
 - Write down the salt amount every batch.
 
+## Research notes (18 Dec 2026)
+
+- **Order:** formulator guides agree on water → chelator → SLES (slowly, into water) → CAPB → fragrance premix + preservative → pH → salt last, in small steps. The current method matches.
+- **Fragrance changes the salt curve.** It lowers peak thickness and shifts where the peak is, so each scent needs its own salt amount. Map salt with the oil already in.
+- **CAPB contains salt.** As bought it carries about 5% sodium chloride. More CAPB means less added salt is needed (likely why the 17 Dec batch gelled).
+- **Citric acid also changes thickness.** Set pH before salt.
+- **Polysorbate 20** helps clarity but thins the soap and cuts foam. Common starting ratios are 1:1 up to 3–5 parts Polysorbate 20 per part oil. Some oils cloud whatever you use.
+- **More SLES can lower how much oil stays dissolved** (patent), so a stronger base can be hazier.
+- **Vanillin** browns faster at higher pH. pH 5.5–6.0 helps. Stabilizers only slow it.
+- **Philippine FDA:** selling a cosmetic needs a License to Operate and a Cosmetic Product Notification. Hand washes are notified as cosmetics.
+
 ## Cost per gram (from the Purchase Log)
 
 Latest prices paid after vouchers, as of 18 Dec 2026.

@@ -45,6 +45,10 @@ Before answering, read what applies:
 
 Use her real numbers, batch sizes and past batches. Never invent a batch result.
 
+## Research first
+
+Don't just confirm how things are done now. For every question, search for formulator sources (cosmetic chemistry journals, supplier formulation guides, patents, Chemists Corner) and compare them with her current method. Keep what the evidence supports, change what it doesn't, and list your sources. Say when a source is only a forum post or a supplier blog.
+
 ## How to answer
 
 - Short, direct, itemized. Simple words. Use an analogy when explaining why something happens.
