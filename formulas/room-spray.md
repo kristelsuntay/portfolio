@@ -1,6 +1,6 @@
 # Room & Linen Spray: Formula
 
-The Ritual Edit · 100ml room & linen spray · updated 13 December 2026
+The Ritual Edit · 100ml room & linen spray · updated 18 December 2026
 
 ## Formula (use this one): 6% oil, low water
 
@@ -56,14 +56,18 @@ Whole grams (rounded; ethanol fills the rest so each total is exact):
 | Scent | Note |
 |---|---|
 | Vanilla & Cream | 3.5g oil per bottle (only 8.5g of this oil left). Same base |
-| Sugar & Peppermint (Candy Cane) | Turns milky with water. Not tested yet in this formula: test 100g first |
+| Sugar & Peppermint (Candy Cane) | Made and sold in December with this formula |
+| Bergamot & Tea | 5 bottles made 18 Dec at about 89g fill (26.7g oil, 418.3g base) |
 
-## On hand (12 Dec 2026)
+## On hand
 
 | Item | Status |
 |---|---|
-| Sugar & Peppermint, 452.3g in HDPE bottle | Failed batch (cloudy). Not for sale. Studio or home use only |
-| Lavender & Ylang Ylang 9, Spruce & Juniper 5 (filled) | Mixed on the old 4% base with 5.1g oil by mistake. Check after 24 hours, no shaking. Oil layer on top: pour out 2g, add 2g Polysorbate 20, shake |
+| Sugar & Peppermint, 452.3g in HDPE bottle (12 Dec) | Failed batch (cloudy). Not for sale. Studio or home use only |
+
+## To confirm
+
+- Fill weight: this file and the studio use 85g. The 18 Dec batch was filled at about 89–90g.
 
 ## Test every new scent first
 
