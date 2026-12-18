@@ -21,14 +21,7 @@ Rule: wax = candle weight ÷ 1.08, oil = candle weight − wax.
 | 150g | 200ml frosted vessel + lid | 138.9 g | 127.8 g | 11.1 g | 11.1 g |
 | 230g | 320ml frosted vessel + lid | 213.0 g | 195.9 g | 17.0 g | 17.0 g |
 
-## Paper bags
-
-| Candle | Bag |
-|---|---|
-| 95g | 12 × 5.7 × 16cm |
-| 150g | 22 × 10 × 18cm |
-
-Full bag rules for every product are in `ritual-edit-stock.md`.
+Paper bags and prices: see `../rules.md`.
 
 ## To confirm
 
