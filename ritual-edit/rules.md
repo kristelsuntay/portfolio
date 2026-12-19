@@ -34,7 +34,7 @@ Goal: keep these prices and lower costs to reach 3.2–3.5×. Fragrance oil targ
 | Candle 95g | 95g | 8% of the wax: 7.0g oil + 88.0g wax |
 | Candle 150g | 150g | 8% of the wax: 11.1g oil + 138.9g wax |
 | Candle 230g | 230g | 8% of the wax: 17.0g oil + 213.0g wax |
-| Handwash 300ml | 302g | 0.7% standard (2.26g oil per bottle). Sugar & Peppermint 0.6%. Lower for a batch if asked |
+| Handwash 300ml | 302g | 0.6% for every scent (1.94g oil + 0.57g Polysorbate 20 per bottle) |
 | Room spray 100ml | 85g (to confirm: 89–90g used on 18 Dec) | 6% |
 
 ## Paper bags (one bag per loose item)

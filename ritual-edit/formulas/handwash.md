@@ -4,19 +4,19 @@ The Ritual Edit · 300ml handwash · updated 19 December 2026
 
 ## Standard formula (every scent except Sugar & Peppermint)
 
-Fragrance oil is 0.7% since 19 Dec 2026 (was 1.0%). The picture recipe cards use this formula. Each bottle is filled to **302g**. The batch makes about 7% extra per bottle to cover what sticks to the bucket and pump.
+Fragrance oil is 0.6% for every scent since 19 Dec 2026 (was 1.0%). The picture recipe cards use this formula. Each bottle is filled to **302g**. The batch makes about 7% extra per bottle to cover what sticks to the bucket and pump.
 
 | Ingredient | % | Per bottle (batch amount) | 5 bottles |
 |---|---|---|---|
-| Distilled water | 70.6 | 228.31 g | 1,141.6 g |
+| Distilled water | 70.7 | 228.73 g | 1,143.7 g |
 | Disodium EDTA | 0.1 | 0.32 g | 1.6 g |
 | Glycerin | 3.0 | 9.70 g | 48.5 g |
 | SLES (70% gel) | 13.3 | 43.12 g | 215.6 g |
 | CAPB (coco betaine) | 8.7 | 28.04 g | 140.2 g |
 | Phenoxyethanol | 1.0 | 3.22 g | 16.1 g |
 | Citric acid | ~0.1 | ~0.32 g | ~1.6 g |
-| Fragrance oil | 0.7 | 2.26 g | 11.3 g |
-| Polysorbate 20 | 0.21 | 0.67 g | 3.4 g |
+| Fragrance oil | 0.6 | 1.94 g | 9.7 g |
+| Polysorbate 20 | 0.18 | 0.57 g | 2.9 g |
 | Salt | ~2.3 | ~7.5 g | ~37.5 g |
 | **Total** | **100** | **323.46 g** | **1,617.3 g** |
 
