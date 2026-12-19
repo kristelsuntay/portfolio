@@ -1503,15 +1503,17 @@ function buildGroups(){
   const map = new Map();
   live().forEach(x => {
     const c = x.cur; if((!c.item && !c.cust) || isShip(x)) return;
-    const paid = isPaid(c);
-    const key = orderKey(c) + (paid ? "|P" : "|U");
-    if(!map.has(key)) map.set(key,{ key, no:c.no, customers:[], date:c.date, rows:[], methods:new Set(), paid });
+    /* One summary per order: paid and unpaid items stay together and show a balance. */
+    const key = orderKey(c);
+    if(!map.has(key)) map.set(key,{ key, no:c.no, customers:[], date:c.date, rows:[], methods:new Set() });
     const g = map.get(key);
     if(c.cust && !g.customers.includes(c.cust)) g.customers.push(c.cust);
     if(c.method) g.methods.add(c.method);
     g.rows.push(x);
   });
-  const out = [...map.values()].map(g => ({ ...g, method:[...g.methods].join(" / "), amount:g.rows.reduce((s,x)=>s+netOf(x.cur),0) }));
+  const out = [...map.values()].map(g => { const paidRows = g.rows.filter(x=>isPaid(x.cur)); return { ...g, method:[...g.methods].join(" / "), amount:g.rows.reduce((s,x)=>s+netOf(x.cur),0),
+    paid: paidRows.length === g.rows.length, partial: paidRows.length > 0 && paidRows.length < g.rows.length,
+    dueAmt: g.rows.filter(x=>!isPaid(x.cur)).reduce((s,x)=>s+netOf(x.cur),0) }; });
   out.sort((a,b)=> noNum(b.no)-noNum(a.no) || (a.customers[0]||"").localeCompare(b.customers[0]||"") || (b.paid?1:0)-(a.paid?1:0));
   return out;
 }
@@ -1575,13 +1577,13 @@ function renderOrders(){
   if($("sort").value === "due") list.sort((a,b)=> (a.due ? a.due.getTime() : Infinity) - (b.due ? b.due.getTime() : Infinity) || noNum(b.no)-noNum(a.no));
   $("orders").innerHTML = list.map(g => { const on = !blank && g.rows.every(x=>selIds.has(x.id)); return `
     <div class="orow" role="listitem">
-      <input type="checkbox" class="pick" data-key="${esc(g.key)}" ${on?"checked":""} aria-label="Add ${esc(g.no||"order")} ${g.paid?"paid":"unpaid"} to this summary">
+      <input type="checkbox" class="pick" data-key="${esc(g.key)}" ${on?"checked":""} aria-label="Add ${esc(g.no||"order")} to this summary">
       <button class="order" type="button" data-key="${esc(g.key)}" aria-current="${on}">
         <span class="no">${g.no ? esc(g.no) : "—"}</span>
         <span class="who">${esc(g.customers.join(", ")||"No name")}</span>
         <span class="amt">${money(g.amount)}</span>
         <span class="meta">${esc(g.date||"")} · ${g.rows.length} item${g.rows.length>1?"s":""}${g.due?` · due ${g.due.getMonth()+1}/${g.due.getDate()}`:""}
-          ${g.paid?`<span class="pill paid">Paid${g.method?" · "+esc(g.method):""}</span>`:`<span class="pill">Unpaid</span>`}
+          ${g.paid?`<span class="pill paid">Paid${g.method?" · "+esc(g.method):""}</span>`:g.partial?`<span class="pill">${money(g.dueAmt)} due</span>`:`<span class="pill">Unpaid</span>`}
           ${g.rows.some(isDirty)?`<span class="pill warn">Unsaved</span>`:""}</span>
       </button>
     </div>`; }).join("") || `<div class="state">${rows.length ? "No orders match." : "No orders loaded yet."}</div>`;
