@@ -1,6 +1,6 @@
 # Room & Linen Spray: Formula
 
-The Ritual Edit · 100ml room & linen spray · updated 18 December 2026
+The Ritual Edit · 100ml room & linen spray · updated 19 December 2026
 
 ## Formula (use this one): 6% oil, low water
 
@@ -58,6 +58,7 @@ Whole grams (rounded; ethanol fills the rest so each total is exact):
 | Vanilla & Cream | 3.5g oil per bottle (only 8.5g of this oil left). Same base |
 | Sugar & Peppermint (Candy Cane) | Made and sold in December with this formula |
 | Bergamot & Tea | 5 bottles made 18 Dec at about 89g fill (26.7g oil, 418.3g base) |
+| Jug base, 19 Dec | 1,225.6g ethanol + 35.0g DPG + 140.1g water = 1,400.7g base (slightly more water and DPG than the formula; fine to use). 79.9g base + 5.1g oil per bottle, about 17 bottles. 2 go to Elisha's Sugar & Peppermint |
 
 ## On hand
 
