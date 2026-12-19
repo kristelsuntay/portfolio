@@ -1,6 +1,6 @@
 # Moisturizing Handwash: Formula and Cost
 
-The Ritual Edit · 300ml handwash · updated 18 December 2026
+The Ritual Edit · 300ml handwash · updated 19 December 2026
 
 ## Standard formula (every scent except Sugar & Peppermint)
 
@@ -35,9 +35,9 @@ Mixer on **slow** from glycerin onward. If it foams, stop and let it settle. Pre
 | 3 | Glycerin | Slow |
 | 4 | SLES 70% gel | Slow until fully dissolved (10–20 min) |
 | 5 | CAPB | Slow until even |
-| 6 | Phenoxyethanol | Slow |
-| 7 | Citric acid | A little at a time until the strip shows 5.5–6.5 |
-| 8 | Fragrance oil + Polysorbate 20 | Mix the two in a small cup first, then stir in |
+| 6 | Fragrance oil + Polysorbate 20 | Mix the two in a small cup first, then stir in |
+| 7 | Phenoxyethanol | Slow |
+| 8 | Citric acid | A little at a time until the strip shows 5.5–6.5 |
 | 9 | Salt | A few grams at a time until it moves like honey |
 | 10 | Fill | 302g per bottle. Pour slowly down the side |
 
