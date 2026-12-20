@@ -4,7 +4,7 @@ The Ritual Edit · 100ml room & linen spray · updated 19 December 2026
 
 ## Formula (use this one): 6% oil, low water
 
-Set 9 Dec 2026. **Fill is 85g per bottle** (Kristel, 13 Dec). 100ml of this spray weighs about 84g, so 85g is a full 100ml. The studio uses these numbers.
+**Fill is 89g per bottle: 5g oil + 84g base** (set 20 Dec 2026). True 100ml of this spray weighs about 85g (84g on a hot day); 85g looked low in the bottle, so 89g (about 105ml) fills to the shoulder. Oil is about 5.6%. The studio still uses 85g.
 
 By weight: ethanol 83% · water 9% · DPG 2% · oil 6%.
 

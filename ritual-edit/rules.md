@@ -9,7 +9,7 @@ Updated 18 December 2026. The one place for prices, amounts and packing rules. F
 | Candle 95g | ₱300 |
 | Candle 150g | ₱475 |
 | Candle 230g | ₱640 |
-| Room spray 100ml | ₱220 |
+| Room spray 100ml | 89g total (about 105ml, full to the shoulder) | 5g oil + 84g base |
 | Handwash 300ml | ₱180 (1–10) · ₱170 (11–49) · ₱160 (50–99) · ₱155 (100+) |
 | Holiday Duo: room spray + handwash | ₱379 |
 | Holiday Trio: 95g candle + room spray + handwash | ₱649 |
