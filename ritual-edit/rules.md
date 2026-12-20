@@ -13,6 +13,7 @@ Updated 18 December 2026. The one place for prices, amounts and packing rules. F
 | Handwash 300ml | ₱180 (1–10) · ₱170 (11–49) · ₱160 (50–99) · ₱155 (100+) |
 | Holiday Duo: room spray + handwash | ₱379 |
 | Holiday Trio: 95g candle + room spray + handwash | ₱649 |
+| Trio with 150g candle + room spray + handwash | ₱829 |
 | Set: 95g candle + handwash | ₱450 |
 | Set: 95g candle + room spray | ₱490 |
 | Wax melt | 30g ₱115 · 50g ₱160 · 75g ₱220 · 100g ₱280 |
