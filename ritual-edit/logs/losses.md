@@ -1,6 +1,6 @@
 # Losses
 
-The Ritual Edit · materials lost to mistakes · updated 18 December 2026
+The Ritual Edit · materials lost to mistakes · updated 21 December 2026
 
 Costs use the per-gram rates in the Purchase Log and formula notes. Ink is an estimate.
 
@@ -12,7 +12,8 @@ Costs use the per-gram rates in the Purchase Log and formula notes. Ink is an es
 | 5 Dec 2026 | Bought the wrong paper type (QUAFF glossy vinyl, 2 packs) | 40 sheets QUAFF glossy vinyl | ₱338 |
 | 14 Dec 2026 | Label misprint, 10 sheets | Yasen glossy vinyl 10 sheets (₱64), QUAFF matte laminate 10 sheets (₱40). Ink not counted: reimbursed by work | ₱104 |
 | 17 Dec 2026 | Sugar & Peppermint handwash, 6 bottles, turned milky after oil was added at the end | 1,900g of handwash ingredients | ₱190 |
-| | **Total** | | **≈ ₱1,198** |
+| 21 Dec 2026 | 10 laminated labels wasted | Vinyl + laminate, ₱1.16 per label. Ink not counted (reimbursed by work) | ₱12 |
+| | **Total** | | **≈ ₱1,210** |
 
 Not counted: fragrance oil used in the room spray tests, other wasted vinyl and laminate sheets (not tracked), and electricity (under ₱1).
 
