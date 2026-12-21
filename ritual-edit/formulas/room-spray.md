@@ -1,6 +1,6 @@
 # Room & Linen Spray: Formula
 
-The Ritual Edit · 100ml room & linen spray · updated 19 December 2026
+The Ritual Edit · 100ml room & linen spray · updated 21 December 2026
 
 ## Formula (use this one): 6% oil, low water
 
@@ -76,18 +76,24 @@ Whole grams (rounded; ethanol fills the rest so each total is exact):
 2. Check after 1 hour and the next day. It must stay clear.
 3. Only then make the full batch.
 
-## Cost per bottle (6%)
+## Cost per bottle (89g fill: 5g oil + 84g base)
+
+Updated 21 Dec 2026.
 
 | Item | Per bottle |
 |---|---|
-| Ethanol 95%, 70g (about ₱0.26/g) | ₱18.20 |
+| Ethanol / PGA, 74.2g (Homanka 3.5L gallon ₱710 with shipping, about ₱0.25/g) | ₱18.55 |
 | Fragrance oil, 5g (₱5/g) | ₱25.00 |
-| DPG, 2g | ₱0.55 |
+| DPG, 1.8g (₱0.30/g) | ₱0.54 |
 | Water | ₱0.10 |
 | **Liquid** | **≈ ₱44** |
-| Spray bottle (Soap-a-Holic, 12 Dec) | ₱21.85 |
+| Spray bottle (Soap-a-Holic, 20 for ₱420 with shipping, 15 Dec) | ₱21.00 |
 | Label | ₱2 |
-| **Total** | **≈ ₱68** |
+| **Total** | **≈ ₱67** |
+| Spray box (Soap-a-Holic, 20 for ₱295, 15 Dec) | ₱14.75 |
+| Paper bag 15 × 6 × 20 (TBox direct, 21 Dec) | ₱17.64 |
+
+Lavender & Cedar oil costs more: ₱532 for 100ml, about ₱5.60/g, so ₱28 of oil per bottle.
 
 Spray white cotton from 30cm, let it dry, and check for marks before selling.
 

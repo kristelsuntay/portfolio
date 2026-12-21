@@ -1,6 +1,6 @@
 # Moisturizing Handwash: Formula and Cost
 
-The Ritual Edit · 300ml handwash · updated 19 December 2026
+The Ritual Edit · 300ml handwash · updated 21 December 2026
 
 ## Standard formula (every scent except Sugar & Peppermint)
 
@@ -134,7 +134,7 @@ Too thick the next day: add water 19g at a time, max 95g.
 
 ## Cost per gram (from the Purchase Log)
 
-Latest prices paid after vouchers, as of 18 Dec 2026.
+Latest prices paid after vouchers and shipping, as of 21 Dec 2026.
 
 | Ingredient | Last bought | Cost per g |
 |---|---|---|
@@ -149,36 +149,38 @@ Latest prices paid after vouchers, as of 18 Dec 2026.
 | Citric acid | 500 g, ₱130 (2024 stock) | ₱0.26 |
 | Salt | 2 kg, ₱150 (2024 stock) | ₱0.075 |
 
-## Cost per bottle (standard formula)
+## Cost per bottle (standard formula, 0.6% oil)
 
 | Ingredient | Per bottle |
 |---|---|
-| Distilled water | ₱2.61 |
+| Distilled water | ₱2.74 |
 | Disodium EDTA | ₱0.40 |
 | Glycerin | ₱1.77 |
 | SLES | ₱6.60 |
 | CAPB | ₱3.59 |
 | Phenoxyethanol | ₱4.38 |
 | Citric acid | ₱0.08 |
-| Fragrance oil | ₱16.20 |
-| Polysorbate 20 | ₱1.15 |
+| Fragrance oil (1.94 g) | ₱9.70 |
+| Polysorbate 20 (0.57 g) | ₱0.68 |
 | Salt | ₱0.56 |
-| **Liquid** | **₱37.34** |
-| Pump bottle 300ml (₱336 for 12, 13 Dec) | ₱28.00 |
+| **Liquid** | **₱30.50** |
+| Pump bottle 300ml (ECFind, 24 for ₱716, 19 Dec) | ₱29.83 |
 | Label | ₱1.71 |
-| **Total** | **≈ ₱67** |
-| Paper bag 15 × 6 × 20 + gift tag | ₱10.45 |
+| **Total** | **≈ ₱62** |
+| Paper bag 15 × 6 × 20 (TBox direct ₱13 + shipping, 21 Dec) | ₱17.64 |
 
-Fragrance oil is 43% of the liquid cost. Each 0.1% less oil saves about ₱1.60 per bottle.
+The bag is about ₱9.70 when bought on Shopee with free shipping (December average).
+
+Fragrance oil is 32% of the liquid cost. Each 0.1% less oil saves about ₱1.60 per bottle.
 
 ## Against your prices
 
 | Price | Profit per bottle | Price ÷ cost |
 |---|---|---|
-| ₱180 (1 to 10) | ₱113 | 2.7× |
-| ₱170 (11 to 49) | ₱103 | 2.5× |
-| ₱160 (50 to 99) | ₱93 | 2.4× |
-| ₱155 (100+) | ₱88 | 2.3× |
+| ₱180 (1 to 10) | ₱118 | 2.9× |
+| ₱170 (11 to 49) | ₱108 | 2.7× |
+| ₱160 (50 to 99) | ₱98 | 2.6× |
+| ₱155 (100+) | ₱93 | 2.5× |
 
 Bag not included.
 
